@@ -15,11 +15,39 @@
    "asof": "2026-12-02T10:01:12+00:00"
   }
  ],
- "generated_at": "2026-12-02T13:57:55.789399+00:00",
- "stamp": "Updated 7:27 PM IST",
+ "generated_at": "2026-12-02T14:49:14.123186+00:00",
+ "stamp": "Updated 8:19 PM IST",
  "date": "Wednesday, 2 December 2026",
  "feed_errors": [],
  "stories": [
+  {
+   "id": "17e3e6a923",
+   "topic": "ai",
+   "kicker": "AI",
+   "headline": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
+   "sub": "",
+   "card": "The heavy investments in memory manufacturing equipment will be a tailwind for this semiconductor giant in 2027.",
+   "full": [],
+   "why": "",
+   "deck": "The heavy investments in memory manufacturing equipment will be a tailwind for this semiconductor giant in 2027.",
+   "type": "",
+   "details": {},
+   "source": "The Motley Fool, Yahoo Finance (2 Dec, 8:09 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc0gxX3phZk5IaC05WFA0M1JUMmtiMXJjNU15VkplTkdLblprS19DVVQ2R25EYXpqQUMybWFKbGx2UjZscHAtQ0Z6NzNLYmpPR2pleW51QjM3b201d2UxNE5QbmV6ZEpfWUlaTHI2T0dNelFjemNxSmo5RUh6ejZLamhYQWlGNThlZ3d1bFQySWtDSHVjLV9jTU80QThaRm4zZjA0cUVSekdxb0VRSV9vaDdXMDJnNmxiYzNhYnl0T3loS0tXZzZxdnVYVVVnNnNlNmZRUkQ5TFJUOTE3d21xN0NBbXFKUTdCb1l0MWpQczMtRUo5?oc=5"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hheU93NXhBMlhzaU85WmdlaFRabnZCWUVkeUcwLXhrM25BNXJwaFBYZE1BWHg0RFdYNkYxLWFlUWExSnNJN1FKdkVGbVdUX2R1QnU3Y2Nad0tKVDFVSG9Yck54VXRTb250cVVnTjJvNGlMRjg0ZGJEb1ZxWXdsc2lHZXA5R3BUZVRWbXVBN2ZvM0V3RzE2emF4cmlWcnhHSi1fWlg5UkQ?oc=5"
+    }
+   ],
+   "published": "2026-12-02T14:39:02+00:00",
+   "sensitive": false,
+   "score": 6.99
+  },
   {
    "id": "7124c55900",
    "topic": "ai",
@@ -32,16 +60,12 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "Reuters, Dealroom, Bloomberg.com (2 Dec, 6:31 PM IST)",
+   "source": "Reuters, Bloomberg.com (2 Dec, 6:31 PM IST)",
    "label": "multi",
    "sources": [
     {
      "outlet": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUY0OVl1M0Vwa0lqUlZLalQ2ejItZXc3S0JCLTZNM0tNRHF1dEpZcjBDUnQ0YTNZaV90aUlHYjdha3o2M0dXTklVcHlhRXlJeW9tLXRHcjc4QlktTEJ6Sjc4Xzh6R2Rqa0xobEs0NlNXOVZoLXFYOVFZN0dKS2ZjNjlJQzJtRkhuQjhoazEtYkF6WWMtaWQwd1RSZllqdlFxdkl0YVFBb2gtWHBvUGxFelBGQ0NEU0dDZ3BRdDZXcw?oc=5"
-    },
-    {
-     "outlet": "Dealroom",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHNkLWdQMXJKb0ZITVBacUlCNVpLTk8tUjZPVzU4Z0V2aHlhRXhlbHRqaTl5X3dOczJsWTYxOVBKcXBrZk5EX3B0eENxdWpDWVo5M3kwQTZIdGZURkxUQ3dZWkJSeGY0R1NNcEhFZlQwMTMwN0dXWDlTS0p1bUVDRDd2bTZjOHNKUDVYNHdveW8ydDRz?oc=5"
     },
     {
      "outlet": "Bloomberg.com",
@@ -50,123 +74,79 @@
    ],
    "published": "2026-12-02T13:01:51+00:00",
    "sensitive": false,
-   "score": 8.92
+   "score": 6.85
   },
   {
-   "id": "f3085a6c2f",
+   "id": "ba88e02ce7",
    "topic": "ai",
    "kicker": "AI",
-   "headline": "Google Faces Lawsuit From Parents Over AI in Schools",
+   "headline": "Slow AI workforce transition threatens Canadian jobs: report",
    "sub": "",
-   "card": "Parents from eight states filed a lawsuit Tuesday in federal court in Marshall, Texas",
+   "card": "‘Capturing the upside requires redesigning workflows and equipping workers to use AI to make faster, better decisions’",
    "full": [],
    "why": "",
-   "deck": "Parents from eight states filed a lawsuit Tuesday in federal court in Marshall, Texas",
+   "deck": "‘Capturing the upside requires redesigning workflows and equipping workers to use AI to make faster, better decisions’",
    "type": "",
    "details": {},
-   "source": "Deccan Chronicle, Business Standard, The Guardian (2 Dec, 12:53 PM IST)",
-   "label": "multi",
+   "source": "Human Resources Director (2 Dec, 8:14 PM IST)",
+   "label": "single",
    "sources": [
     {
-     "outlet": "Deccan Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelZKdXFOZV92aS0wZ0VJU3F1VXRYckpsX2dnZVhGalVocXlnQnRvQ1BPTEExQzlTOVh1YkZjUWlpMUYxWDRVUGxPaGhXbGpIaXNWX1lxRFI4alZHMkNSZ25KbnBvanhDa3h0N0laeHE2U2VvdUhsRnFzYlo3TE5tcFhjTUE0Yzdya0k4WUd3cnlQWVZ6bkN1bU8yVEV0eS1Rd0M1WjdqcWlhUWV3Njl0NThsRnFKdG56dzM2MtIBvAFBVV95cUxQelZKdXFOZV92aS0wZ0VJU3F1VXRYckpsX2dnZVhGalVocXlnQnRvQ1BPTEExQzlTOVh1YkZjUWlpMUYxWDRVUGxPaGhXbGpIaXNWX1lxRFI4alZHMkNSZ25KbnBvanhDa3h0N0laeHE2U2VvdUhsRnFzYlo3TE5tcFhjTUE0Yzdya0k4WUd3cnlQWVZ6bkN1bU8yVEV0eS1Rd0M1WjdqcWlhUWV3Njl0NThsRnFKdG56dzM2Mg?oc=5"
-    },
-    {
-     "outlet": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjNyQ09PcWl2UjB6ak9oYko5VHhSWU93RnV5ZkZlcDIzb3FVbW9jRlNkNGJtbmN0R2dhc1FoV2Z3OHZLZlNvbzdUaFd2M09USWZ4NXZ2V3RNdjhhZGpnTE5QWnYwZGE1R3lOcHhGOWpHdmZYby1JU1dELTVxNmRVdm52Z2pjYlVla0N5NC1FTVRkb1RZa1p6Y3gzbHhfT3ZIYzdfLVl5R2VLZk4wamZhRUhNaVBzSmROcXE5VVZWWUx2bjRtVkVpRTctTV84UTVwS2dxcWVHemdJR2hLeWVZbkt2Z9IB4wFBVV95cUxNUjNyQ09PcWl2UjB6ak9oYko5VHhSWU93RnV5ZkZlcDIzb3FVbW9jRlNkNGJtbmN0R2dhc1FoV2Z3OHZLZlNvbzdUaFd2M09USWZ4NXZ2V3RNdjhhZGpnTE5QWnYwZGE1R3lOcHhGOWpHdmZYby1JU1dELTVxNmRVdm52Z2pjYlVla0N5NC1FTVRkb1RZa1p6Y3gzbHhfT3ZIYzdfLVl5R2VLZk4wamZhRUhNaVBzSmROcXE5VVZWWUx2bjRtVkVpRTctTV84UTVwS2dxcWVHemdJR2hLeWVZbkt2Zw?oc=5"
-    },
-    {
-     "outlet": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5"
+     "outlet": "Human Resources Director",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQUxZQjV4MUdKTFdEbmYzOW1uUU5YT01NeVRpR3ZiWGg4OHFTNGdySWVyeTlCU0FVVk1iTXI1Z2J4U3pCa2p4bzVjbUhycHU2ZXUwb0I5eHAwZDhrTW5yXzRIbkc4NGhLZElDZXFrVU80eVZnYi14UjNHMVhoR1RrSGdJUDl2YTJHNDNEOVk2anRiR1FuMFBjRnA5eGN4cUFGRVFDTjU5M1pfYXY3R010WVMyb1ZZNmswOUgwekp2cw?oc=5"
     }
    ],
-   "published": "2026-12-02T07:23:50+00:00",
+   "published": "2026-12-02T14:44:27+00:00",
    "sensitive": false,
-   "score": 8.45
+   "score": 4.99
   },
   {
-   "id": "418b61cdbc",
+   "id": "c1c4164451",
    "topic": "ai",
    "kicker": "AI",
-   "headline": "Accenture, Jio to invest $480 million in 50:50 AI joint venture",
+   "headline": "Amazon Embraces Open Model Boom",
    "sub": "",
-   "card": "Accenture and Jio announce a $480 million 50:50 AI joint venture to deliver enterprise-grade autonomous solutions for global clients, targeting U.S. and Europe.",
+   "card": "Read the full report at the source.",
    "full": [],
    "why": "",
-   "deck": "Accenture and Jio announce a $480 million 50:50 AI joint venture to deliver enterprise-grade autonomous solutions for global clients, targeting U.S. and Europe.",
+   "deck": "",
    "type": "",
    "details": {},
-   "source": "The Hindu, Business Standard (2 Dec, 5:08 PM IST)",
-   "label": "multi",
+   "source": "WSJ (2 Dec, 8:08 PM IST)",
+   "label": "single",
    "sources": [
     {
-     "outlet": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeVNheDNkbEx3X210aUZKVVk3Ul9udHYxX1pieE5UNkF2Sm1KMXZzaWUxS3R6eWlKeUs1YVp6OXFKZWt6RUxDTUVzT2xxVjU2N09JbFd1SHJWYTJfaEFiTlkzREpZUjF2eUF5YXRTc3pDN2pkTEtQNkNOU21DZEUxSTNZUEhjMXNXWGJtSDlQNHhDRmZVb3JwOHluWDdQY0FyN1BBcnVMM3RRMkVyeGFXTGE5dlRVRWlOTVBXSlh6b2N2ckJMeUVJ0gHHAUFVX3lxTE55U2F4M2RsTHdfbXRpRkpVWTdSX250djFfWmJ4TlQ2QXZKbUoxdnNpZTFLdHp5aUp5SzVhWno5cUpla3pFTENNRXNPbHFWNTY3T0lsV3VIclZhMl9oQWJOWTNESllSMXZ5QXlhdFNzekM3amRMS1A2Q05TbUNkRTFJM1lQSGMxc1dYYm1IOVA0eENGZlVvcnA4eW5YN1BjQXI3UEFydUwzdFEyRXJ4YVdMYTl2VFVFaU5NUFdKWHpvY3ZyQkx5RUk?oc=5"
-    },
-    {
-     "outlet": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRkRWUnhocVN2MGdEXzhnb21HWUxfNGx2TDJnak1NYXY3VDVLa0lyZnkzLUlVX3gxdU9lb05jLU5fMktwNGx2cUc4Uzd1UE81ZkpWcmxiQWRXZEd4Wk15clYwS1p2ZFNvM01wbmpBVkZqWFBaOHFDOHM0R2dxVEt6STRNRmtydkRVUUdfWHBiTTZLeWF0UEVwVTJ2YjJNd1NlZGhXS21aZDN1RFlrVTVNSEtZZHl1X2xuMU9sdXhSV1lWbXpIMkpka1E2YmQ4SWpzOGd6cTVfUdIB1wFBVV95cUxQRkRWUnhocVN2MGdEXzhnb21HWUxfNGx2TDJnak1NYXY3VDVLa0lyZnkzLUlVX3gxdU9lb05jLU5fMktwNGx2cUc4Uzd1UE81ZkpWcmxiQWRXZEd4Wk15clYwS1p2ZFNvM01wbmpBVkZqWFBaOHFDOHM0R2dxVEt6STRNRmtydkRVUUdfWHBiTTZLeWF0UEVwVTJ2YjJNd1NlZGhXS21aZDN1RFlrVTVNSEtZZHl1X2xuMU9sdXhSV1lWbXpIMkpka1E2YmQ4SWpzOGd6cTVfUQ?oc=5"
+     "outlet": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54NWVfOTFNaWtZRlViMW9NemRYZUpCMUVQTEVTV2JqMHhmcW51MTNDSzd4RFBMd29GYUNSNkhCRDhuVkFUSDZmNzdyWnViOGotRmlLbk5ETWtBSFRCZzZmMGFET0Jzb1VDUVB4b1F0WC1rNkN4LVF5dlAzc3Q?oc=5"
     }
    ],
-   "published": "2026-12-02T11:38:17+00:00",
+   "published": "2026-12-02T14:38:00+00:00",
    "sensitive": false,
-   "score": 6.81
+   "score": 4.98
   },
   {
-   "id": "a958ef623a",
+   "id": "755ef45192",
    "topic": "ai",
    "kicker": "AI",
-   "headline": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
+   "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
    "sub": "",
-   "card": "Jim Cramer says Anthropic has overtaken Nvidia as the key to the AI trade, and he may be on to something.",
+   "card": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
    "full": [],
    "why": "",
-   "deck": "Jim Cramer says Anthropic has overtaken Nvidia as the key to the AI trade, and he may be on to something.",
+   "deck": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
    "type": "",
    "details": {},
-   "source": "The Globe and Mail, Yahoo Finance (2 Dec, 4:22 PM IST)",
-   "label": "multi",
+   "source": "BBC News (2 Dec, 8:06 PM IST)",
+   "label": "single",
    "sources": [
     {
-     "outlet": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORjlsaHc3UUVDa1N0dmFuZFphaTRPX0FlXzZyX3M0YTc5RjEwUEgwY0pnRm1TUFpvQnNINEFGVHVXN1g4bHdHSE05cnN0TklhTTNDYXdhMWtydnAtMzZrN1Eyd1dFZ1ptSlhFMjA3N3JyZnN2TzFhLXYtdVZEeDBEYmNleE9aNzV5bmlFQTQyRV81dXRUYWwzU3FmaHFWaTE0ZFNmX0QxdE9zNVg5YlkxV01zZWdXREQtWXVIU1BFc1lTNWpaWmZPdHdBLWZma0NUV05iclJncllzQXJ6Mlk5NVBoSTY0MUZ3ZzcyNTZXTEV6ZUxGbmg4R1NxOHlZT0pEUjUyUFpaWjBWYm5oYnlkcDlwYUVvRHc?oc=5"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5"
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "published": "2026-12-02T10:52:36+00:00",
-   "sensitive": false,
-   "score": 6.74
-  },
-  {
-   "id": "cac5b96bd1",
-   "topic": "ai",
-   "kicker": "AI",
-   "headline": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
-   "sub": "",
-   "card": "The memory market is accelerating, and production still can't keep up with demand.",
-   "full": [],
-   "why": "",
-   "deck": "The memory market is accelerating, and production still can't keep up with demand.",
-   "type": "",
-   "details": {},
-   "source": "Nasdaq, The Motley Fool (1 Dec, 10:58 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXI5aF9WRkR2Q1VqbE9fM3lLNG5CZWVQQXFIa2tjd2NRdmhwbXV1bm9TbzdPMWJwR0FEWWQxSWtZS3FYMUZVaV82Z2NNUlRkM3NjWkFxWUxTYURXM0drUFg0R0NZWXllQ2ZlUDNIN0FTMDQ2aXFnWFNtRFJIWVA2Y1B3TV96aVFOT3ZRRGlYWDFjTERzS3hmanlYWUZ1UV9kZFFhVUdDTGtJWEZSLXpOOUhB?oc=5"
-    },
-    {
-     "outlet": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1R2VE5sZGQ2ZzJod1R5ZnJvcXc1TENSRFlDZ0txb1lpTi13VkZSdWFPMktuMVZwXzNmYUdQaVpSYzFaaHR0OXVXMVl4X1FWUVhjZ21FWGljX2NIaU0yVnpRVmtMa1FCalVKbkhadU9ZLUVJOF82dHBpUVEzV2ZkdjhHSWZZUzlQNUJUS3E2RlNSS1ZxYkx0SUtfazB1UTBUaUdZNzFYcWtvQXBQZmNoZHBWQ0NEOWhvMDB6dGNtbjFkYjExNEE?oc=5"
-    }
-   ],
-   "published": "2026-12-01T17:28:00+00:00",
-   "sensitive": false,
-   "score": 5.29
+   "published": "2026-12-02T14:36:57+00:00",
+   "sensitive": true,
+   "score": 4.98
   },
   {
    "id": "4fe243bcb1",
@@ -202,7 +182,7 @@
    ],
    "published": "2026-12-02T13:43:16+00:00",
    "sensitive": false,
-   "score": 12.98
+   "score": 12.91
   },
   {
    "id": "c5b9d7fd15",
@@ -230,7 +210,7 @@
    ],
    "published": "2026-12-02T07:46:42+00:00",
    "sensitive": false,
-   "score": 6.48
+   "score": 6.41
   },
   {
    "id": "2f7b1da013",
@@ -254,7 +234,7 @@
    ],
    "published": "2026-12-02T04:40:30+00:00",
    "sensitive": false,
-   "score": 4.23
+   "score": 4.15
   },
   {
    "id": "f8361e0776",
@@ -278,7 +258,7 @@
    ],
    "published": "2026-12-01T16:15:13+00:00",
    "sensitive": false,
-   "score": 3.19
+   "score": 3.12
   },
   {
    "id": "f5b06b66b1",
@@ -302,7 +282,35 @@
    ],
    "published": "2026-12-01T12:03:33+00:00",
    "sensitive": false,
-   "score": 2.84
+   "score": 2.77
+  },
+  {
+   "id": "685e5be707",
+   "topic": "careers",
+   "kicker": "Careers",
+   "headline": "IIT Kanpur gets record 817 job offers on Day 1 of placements",
+   "sub": "",
+   "card": "IIT Kanpur received a record 817 job offers on the opening day of its 2026-27 placement season. The milestone reflected strong recruiter interest, with more than 250 companies seeking graduates…",
+   "full": [],
+   "why": "",
+   "deck": "IIT Kanpur received a record 817 job offers on the opening day of its 2026-27 placement season. The milestone reflected strong recruiter interest, with more than 250 companies seeking graduates across disciplines.",
+   "type": "",
+   "details": {},
+   "source": "The Financial Express, India Today (2 Dec, 5:45 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "The Financial Express",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTW9NYlpzQi15QjhHY2Zxc2hRRnl1N0MtdTIzdzVJNUxKUGJoblUyN3ZtNDZMVU1LOXotc2ZIelJRbkJSRkJzSjUxNlUzZU9jS0g5SjVfUXBqQU1RWExnT2lLRFZnMnVKdDlEaUZRbjdKT2p3VmpCV25yRTBObHhDclAwMUtfNVozWGlTUEpkWmRtenpLYWtUNUZwb2FXZjlqX0VNbm9UUkJacnFCY3lHMVRKVUtvckF1SDdELWd1R3Fvd9IByAFBVV95cUxPUHM4LU90aERsVTBadzRkbkRkaWlIMUo5ZndfVTRsSFI4Y04tcUowZ3FqVnJ2aWxiV0EzN2d3ejZYdkdnQkNPSEx0OTkwaFd5UGFpQWM0MDNHSVQ0NnlPRWVnb1REY3ZSSUlGUGNKdmltNzRSQ0MyZ2dPQldSdHpnczZTRkQtOGpKb2VOTEoydVZPS25qTE8yMEpmRE5QUjVCaURneUp1blBNY0d4cnVNVVBSa0cxZmwzUnlDNEZ1OE1wMURabWJ5OA?oc=5"
+    },
+    {
+     "outlet": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdTYxTHl4ZVlmS0xIVnFYV0JwMnlKRS01U09kV08wb2JTdWJVSG9vbnBfUzRieWJET1JJTXgzSUkwOG00QWhMNml6TFV4cUtUa3BUR3lNN2kwamJlZUdmak0zRGUyNFg1OEYxNG1rWm5xSE1JamRaczlpYlIzOTAxTWpRQ0VhVlZtT0pxSFo1V3BreHpSZUUtd3lYcVhFZUIxUE52X2J1WnZIbGJQMjZfQUZXUGdVbWdlX1Faa3ZKRE9yWkZxMUNnOU5BTmVJSmNBeW1PLUQ4SEdzckFlM0JBaEpqeExoQ0l3NF9pXzZlM1NkYnZ50gH0AUFVX3lxTE91NjFMeXhlWWZLTEhWcVhXQnAyeUpFLTVTT2RXTzBvYlN1YlVIb29ucF9TNGJ5YkRPUklNeDNJSTA4bTRBaEw2aXpMVXhxS1RrcFRHeU03aTBqYmVlR2ZqTTNEZTI0WDU4RjE0bWtabnFITUlqZFpzOWliUjM5MDFNalFDRWFWVm1PSnFIWjVXcGt4elJlRS13eVhxWEVlQjFQTnZfYnVadkhsYlAyNl9BRldQZ1VtZ2VfUVprdkpET3JaRnExQ2c5TkFOZUlKY0F5bU8tRDhIR3NyQWUzQkFoSmp4TGhDSXc0X2lfNmUzU2Ridnk?oc=5"
+    }
+   ],
+   "published": "2026-12-02T12:15:59+00:00",
+   "sensitive": false,
+   "score": 6.79
   },
   {
    "id": "029a83fd4e",
@@ -330,7 +338,7 @@
    ],
    "published": "2026-12-02T10:12:38+00:00",
    "sensitive": false,
-   "score": 6.69
+   "score": 6.62
   },
   {
    "id": "8e1b4d6c7d",
@@ -354,7 +362,7 @@
    ],
    "published": "2026-12-02T19:02:41+05:30",
    "sensitive": false,
-   "score": 4.96
+   "score": 4.89
   },
   {
    "id": "c7f663be4e",
@@ -378,7 +386,7 @@
    ],
    "published": "2026-12-02T18:50:12+05:30",
    "sensitive": false,
-   "score": 4.95
+   "score": 4.88
   },
   {
    "id": "dcecfa5c15",
@@ -402,31 +410,7 @@
    ],
    "published": "2026-12-02T17:55:26+05:30",
    "sensitive": false,
-   "score": 4.87
-  },
-  {
-   "id": "685e5be707",
-   "topic": "careers",
-   "kicker": "Careers",
-   "headline": "IIT Kanpur gets record 817 job offers on Day 1 of placements",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "The Financial Express (2 Dec, 5:45 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "The Financial Express",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTW9NYlpzQi15QjhHY2Zxc2hRRnl1N0MtdTIzdzVJNUxKUGJoblUyN3ZtNDZMVU1LOXotc2ZIelJRbkJSRkJzSjUxNlUzZU9jS0g5SjVfUXBqQU1RWExnT2lLRFZnMnVKdDlEaUZRbjdKT2p3VmpCV25yRTBObHhDclAwMUtfNVozWGlTUEpkWmRtenpLYWtUNUZwb2FXZjlqX0VNbm9UUkJacnFCY3lHMVRKVUtvckF1SDdELWd1R3Fvd9IByAFBVV95cUxPUHM4LU90aERsVTBadzRkbkRkaWlIMUo5ZndfVTRsSFI4Y04tcUowZ3FqVnJ2aWxiV0EzN2d3ejZYdkdnQkNPSEx0OTkwaFd5UGFpQWM0MDNHSVQ0NnlPRWVnb1REY3ZSSUlGUGNKdmltNzRSQ0MyZ2dPQldSdHpnczZTRkQtOGpKb2VOTEoydVZPS25qTE8yMEpmRE5QUjVCaURneUp1blBNY0d4cnVNVVBSa0cxZmwzUnlDNEZ1OE1wMURabWJ5OA?oc=5"
-    }
-   ],
-   "published": "2026-12-02T12:15:59+00:00",
-   "sensitive": false,
-   "score": 4.86
+   "score": 4.8
   },
   {
    "id": "28f7f5e441",
@@ -454,7 +438,31 @@
    ],
    "published": "2026-12-02T11:32:30+00:00",
    "sensitive": false,
-   "score": 6.8
+   "score": 6.73
+  },
+  {
+   "id": "6712442718",
+   "topic": "climate",
+   "kicker": "Climate",
+   "headline": "NIIT University’s 18th Annual Lecture Asks How India Can Grow Without Leaving Anyone Behind",
+   "sub": "",
+   "card": "Environment and Equality Must Go Together, Says Annual Lecture on India’s Future",
+   "full": [],
+   "why": "",
+   "deck": "Environment and Equality Must Go Together, Says Annual Lecture on India’s Future",
+   "type": "",
+   "details": {},
+   "source": "This Week India (2 Dec, 7:27 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "This Week India",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXItZXVEamlVNkVaZ201cjRQM0pFaWx3OVl3UEszVEdEWmdTQzM3YnVuaXNRSkRaei1tQWo4SXo4eUdXSF84VzctZkU4ZEpfWDNPcXl4WWIwSExhdzlod19mR3A1UnFpYXg3ODg1TUd2RWdUS1FSRE51emJoaUpOVTdlbHJJLTFYVDdra1VwOEFRSDVUaHNkTDJDLWQxSk1tN2NNN1pfV0ZYVWIwN1JpVWRBRGpCemlSMVE?oc=5"
+    }
+   ],
+   "published": "2026-12-02T13:57:57+00:00",
+   "sensitive": false,
+   "score": 4.93
   },
   {
    "id": "579df64aa2",
@@ -468,7 +476,7 @@
    "deck": "Climate action cannot succeed while underlying structural inequalities in financial and technological capabilities remain unresolved.",
    "type": "",
    "details": {},
-   "source": "The Diplomat – Asia-Pacific Current Affairs Magazine (2 Dec, 7:11 PM IST)",
+   "source": "The Diplomat – Asia-Pacific Current Affairs Magazine (2 Dec, 7:12 PM IST)",
    "label": "single",
    "sources": [
     {
@@ -476,9 +484,9 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUloQnJmNjlyMDJOTDJ6NHEyay1hZmlvdi1ZMHFUNGpvY2lqYWtPSXBRMllZUU9oRFFKS1dDS2lEcmVPZWxJVkpkOXFyT2ZiMEsxbDBIR3hfbC0wT0g1M1ZrZEhSXzZyeWNTTm5EWGFHV3M3OW9MQTBJbVltcVo5aUNXb2gwa0VoZDloWTJ2MFdJa0FBU19aVWNMV3FVZE84?oc=5"
     }
    ],
-   "published": "2026-12-02T13:41:15+00:00",
+   "published": "2026-12-02T13:42:20+00:00",
    "sensitive": false,
-   "score": 4.98
+   "score": 4.91
   },
   {
    "id": "e5bc764175",
@@ -486,10 +494,10 @@
    "kicker": "Climate",
    "headline": "IIFCL signs $200 mn financing pact with AIIB to support climate mitigation projects",
    "sub": "",
-   "card": "\"The USD 200-million financing from AIIB will enhance IIFCL's capacity to support innovative climate mitigation projects and catalyse investments in sustainable infrastructure. This partnership…",
+   "card": "Read the full report at the source.",
    "full": [],
    "why": "",
-   "deck": "\"The USD 200-million financing from AIIB will enhance IIFCL's capacity to support innovative climate mitigation projects and catalyse investments in sustainable infrastructure. This partnership reflects our shared commitment to advancing India's green transition and building a resilient, sustainable future,\" IIFCL MD Rohit Rishi said. New Delhi: Public sector India Infrastructure Finance Company Ltd (IIFCL) has",
+   "deck": "",
    "type": "",
    "details": {},
    "source": "Asia Insurance Post (2 Dec, 7:09 PM IST)",
@@ -502,7 +510,7 @@
    ],
    "published": "2026-12-02T13:39:56+00:00",
    "sensitive": false,
-   "score": 4.98
+   "score": 4.9
   },
   {
    "id": "adf3ca3c69",
@@ -530,149 +538,129 @@
    ],
    "published": "2026-12-01T12:30:29+00:00",
    "sensitive": false,
-   "score": 4.88
+   "score": 4.81
   },
   {
-   "id": "cfeb6fc6db",
-   "topic": "climate",
-   "kicker": "Climate",
-   "headline": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+   "id": "7e6be6af99",
+   "topic": "courts",
+   "kicker": "Courts & Law",
+   "headline": "West Bengal LoP Row: State Assembly Speaker Calls Both TMC Factions for Meeting on December 3",
    "sub": "",
-   "card": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+   "card": "Earlier, the Calcutta High Court dealt a sharp legal blow to breakaway Trinamool Congress leader Ritabrata Banerjee, setting aside West Bengal Assembly Speaker Rathindra Bose",
    "full": [],
    "why": "",
-   "deck": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+   "deck": "Earlier, the Calcutta High Court dealt a sharp legal blow to breakaway Trinamool Congress leader Ritabrata Banerjee, setting aside West Bengal Assembly Speaker Rathindra Bose",
    "type": "",
    "details": {},
-   "source": "BBC News (2 Dec, 5:01 PM IST)",
-   "label": "single",
+   "source": "Republic World, www.indiagazette.com (2 Dec, 5:46 PM IST)",
+   "label": "multi",
    "sources": [
     {
-     "outlet": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
+     "outlet": "Republic World",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVUhndHFNbTc1MWdfWjFOV3dGMUVNaTJySDhxWWRhaDQzUmo5ekFhOFQzQkdzQkdQU2FteHFVX2lvSFotbVVkXy1ud25OX3ZLSnZQblhFaUZDazdOTGtSZHZzbktHakF6NGJHT3A4QUo3TTZzdWRYVVlXU2REcFhvYk8tSk9WMWwtVGhNU2o4UDYyNE5SVWRRM0hNdWNwQUFYbkVDdm8tSVRaSW8xNU9ueWw2NHFzUmRMQWVJd25sV1JoeE1jd1J6VXhYWldFS3VETV90S0VNbExyd09kTmRCeXR0Y2HSAeQBQVVfeXFMTVVIZ3RxTW03NTFnX1oxTld3RjFFTWkyckg4cVlkYWg0M1JqOXpBYThUM0JHc0JHUFNhbXhxVV9pb0haLW1VZF8tbnduTl92S0p2UG5YRWlGQ2s3TkxrUmR2c25LR2pBejRiR09wOEFKN002c3VkWFVZV1NkRHBYb2JPLUpPVjFsLVRoTVNqOFA2MjROUlVkUTNITXVjcEFBWG5FQ3ZvLUlUWklvMTVPbnlsNjRxc1JkTEFlSXdubFdSaHhNY3dSelV4WFpXRUt1RE1fdEtFTWxMcndPZE5kQnl0dGNh?oc=5"
+    },
+    {
+     "outlet": "www.indiagazette.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYmpyLXg5S1pHa0QwRW5zOVcwUXB0VWFPTC0wY3ZkRGF1OS01M2pIcGNxYVg0ejctUUVHT0s3UWJ0NlJrWFQwWElNUUxWME9vQU9yZnBzaFlkcVZxYi0yNXVDaUtpM3R1U2NLRzBrMjNkYV9BUVlDaF9hdVRidEVpLXA0STNuZXp1dTVsRkFKZ29KbldWOXdaM1UzdE5ieUZHUmpKRUxGSUZiN0p0QmJpd2s2QzFPR0NQOFRUX0ZoS19pSHJGSEI0dTU2b2N5V3M4ZXc?oc=5"
     }
    ],
-   "published": "2026-12-02T11:31:35+00:00",
+   "published": "2026-12-02T12:16:48+00:00",
    "sensitive": false,
-   "score": 4.8
+   "score": 6.79
   },
   {
-   "id": "2d70130f64",
+   "id": "6b4d64ae88",
    "topic": "courts",
    "kicker": "Courts & Law",
-   "headline": "Couple killed as speeding tipper rams parked goods vehicle on Bengaluru outskirts",
+   "headline": "Special Parliament session on delimitation LIVE: We have arrived at a pivotal moment for women's empowerment, says PM Modi in Rajya Sabha",
    "sub": "",
-   "card": "The couple is survived by two young daughters, and the accident has left the family devastated.",
+   "card": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah…",
    "full": [],
    "why": "",
-   "deck": "The couple is survived by two young daughters, and the accident has left the family devastated.",
+   "deck": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:51 AM IST)",
+   "source": "The Hindu (3 Dec, 1:43 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/couple-killed-as-speeding-tipper-rams-parked-goods-vehicle-on-bengaluru-outskirts/article71768908.ece"
+     "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
     }
    ],
-   "published": "2026-12-02T19:21:13+05:30",
-   "sensitive": true,
-   "score": 4.99
-  },
-  {
-   "id": "e72f2ba4cf",
-   "topic": "courts",
-   "kicker": "Courts & Law",
-   "headline": "Rajesh Komath takes charge as Kerala Kalamandalam Registrar",
-   "sub": "",
-   "card": "Rajesh Komath has assumed charge as the new Registrar of Kerala Kalamandalam Deemed University",
-   "full": [],
-   "why": "",
-   "deck": "Rajesh Komath has assumed charge as the new Registrar of Kerala Kalamandalam Deemed University",
-   "type": "",
-   "details": {},
-   "source": "The Hindu (3 Dec, 12:50 AM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/rajesh-komath-takes-charge-as-kerala-kalamandalam-registrar/article71769367.ece"
-    }
-   ],
-   "published": "2026-12-02T19:20:45+05:30",
+   "published": "2026-12-02T20:13:32+05:30",
    "sensitive": false,
    "score": 4.99
   },
   {
-   "id": "1daa609007",
+   "id": "fdc876e865",
    "topic": "courts",
    "kicker": "Courts & Law",
-   "headline": "Keralam CM announces mission for lifelong care for persons with disabilities",
+   "headline": "Telangana plans B.A. programme in space technology, commerce and governance from 2027-28",
    "sub": "",
-   "card": "Named CM Kaaval Mission, it is based on a ‘one person, one record, one care plan’ approach. UDID cardholders will be entitled to free travel in KSRTC…",
+   "card": "Six-semester multidisciplinary programme seeks to tap employment opportunities in the emerging space economy; curriculum to cover satellite applications,…",
    "full": [],
    "why": "",
-   "deck": "Named CM Kaaval Mission, it is based on a ‘one person, one record, one care plan’ approach. UDID cardholders will be entitled to free travel in KSRTC Priyadarshini buses",
+   "deck": "Six-semester multidisciplinary programme seeks to tap employment opportunities in the emerging space economy; curriculum to cover satellite applications, artificial intelligence, space law, finance and entrepreneurship",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:49 AM IST)",
+   "source": "The Hindu (3 Dec, 1:42 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-announces-mission-for-lifelong-personalised-care-for-persons-with-disabilities/article71768399.ece"
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-plans-ba-programme-in-space-technology-commerce-and-governance-from-2027-28/article71769210.ece"
     }
    ],
-   "published": "2026-12-02T19:19:21+05:30",
+   "published": "2026-12-02T20:12:15+05:30",
    "sensitive": false,
    "score": 4.99
   },
   {
-   "id": "902113f1b4",
+   "id": "3d0f2d1d6e",
    "topic": "courts",
    "kicker": "Courts & Law",
-   "headline": "Cultural traditions of indigenous communities provide livelihoods as well as identity: Ranjana Chopra, Secretary, Ministry of Tribal Affairs",
+   "headline": "Following Rohit Pawar, some NCP (SP) office-bearers quit party posts over delimitation bill",
    "sub": "",
-   "card": "Indigenous arts empower identity and livelihoods, as Toda embroidery gains branding and training to boost artisan incomes in Nilgiris.",
+   "card": "The Sharad Pawar-led party's decision to back the delimitation bill has triggered internal dissent, with several functionaries resigning in protest over the…",
    "full": [],
    "why": "",
-   "deck": "Indigenous arts empower identity and livelihoods, as Toda embroidery gains branding and training to boost artisan incomes in Nilgiris.",
+   "deck": "The Sharad Pawar-led party's decision to back the delimitation bill has triggered internal dissent, with several functionaries resigning in protest over the last couple of days",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:49 AM IST)",
+   "source": "The Hindu (3 Dec, 1:41 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/Coimbatore/cultural-traditions-of-indigenous-communities-provide-livelihoods-as-well-as-identity-ranjana-chopra-secretary-ministry-of-tribal-affairs/article71768557.ece"
+     "url": "https://www.thehindu.com/news/national/maharashtra/following-rohit-pawar-some-ncp-sp-office-bearers-quit-party-posts-over-delimitation-bill/article71769893.ece"
     }
    ],
-   "published": "2026-12-02T19:19:13+05:30",
+   "published": "2026-12-02T20:11:14+05:30",
    "sensitive": false,
    "score": 4.99
   },
   {
-   "id": "ef8e6e846c",
+   "id": "05748a02e8",
    "topic": "courts",
    "kicker": "Courts & Law",
-   "headline": "Abheejit Kumar Sinha assumes charge as DRM of Mysuru Division",
+   "headline": "Cultural activists protest restrictions at Manaveeyam Veedhi",
    "sub": "",
-   "card": "Abheejit Kumar Sinha, a 1998-batch batch Indian Railway Accounts Service (IRAS) officer, assumed charge as the Divisional Railway Manager (DRM) of Mysuru Division, South Western Railway, on Wednesday.",
+   "card": "Artists and cultural activists from Manaveeyam Veedhi, the capital city’s cultural corridor and the State’s first ‘nightlife’ hub, on Wednesday submitted a memorandum to the Leader of the Opposition…",
    "full": [],
    "why": "",
-   "deck": "Abheejit Kumar Sinha, a 1998-batch batch Indian Railway Accounts Service (IRAS) officer, assumed charge as the Divisional Railway Manager (DRM) of Mysuru Division, South Western Railway, on Wednesday.",
+   "deck": "Artists and cultural activists from Manaveeyam Veedhi, the capital city’s cultural corridor and the State’s first ‘nightlife’ hub, on Wednesday submitted a memorandum to the Leader of the Opposition Pinarayi Vijayan seeking intervention against the “restrictions” imposed by Thiruvananthapuram Corporation Mayor V.V. Rajesh on artistic and cultural activities.",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:48 AM IST)",
+   "source": "The Hindu (3 Dec, 1:40 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/abheejit-kumar-sinha-assumes-charge-as-drm-of-mysuru-division/article71769466.ece"
+     "url": "https://www.thehindu.com/news/national/kerala/cultural-activists-protest-restrictions-at-manaveeyam-veedhi/article71769712.ece"
     }
    ],
-   "published": "2026-12-02T19:18:19+05:30",
+   "published": "2026-12-02T20:10:02+05:30",
    "sensitive": false,
    "score": 4.99
   },
@@ -702,7 +690,31 @@
    ],
    "published": "2026-12-02T13:30:00+00:00",
    "sensitive": false,
-   "score": 6.96
+   "score": 6.89
+  },
+  {
+   "id": "13be394477",
+   "topic": "cricket",
+   "kicker": "Cricket",
+   "headline": "India A Cricket Team matches, scorecards, news and statistics",
+   "sub": "",
+   "card": "Read the full report at the source.",
+   "full": [],
+   "why": "",
+   "deck": "",
+   "type": "",
+   "details": {},
+   "source": "Cricbuzz (2 Dec, 6:27 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUkl6UEQ4R1lGV1pGanR4dlBOcjh2b0QxRXc2N0t5dlFSbWFtY1E4RktLS0R4dWJ3OElKSDF2aXNyX3FkOTR6ZFJJaDlTT2h4WTlBcXhGRkY4XzBiNEliblhsLVJTLWtN?oc=5"
+    }
+   ],
+   "published": "2026-12-02T12:57:42+00:00",
+   "sensitive": false,
+   "score": 4.85
   },
   {
    "id": "adc7e4cdf3",
@@ -726,7 +738,7 @@
    ],
    "published": "2026-12-02T12:48:43+00:00",
    "sensitive": false,
-   "score": 4.9
+   "score": 4.83
   },
   {
    "id": "a2ccb2fa21",
@@ -750,7 +762,7 @@
    ],
    "published": "2026-12-02T12:37:00+00:00",
    "sensitive": false,
-   "score": 4.89
+   "score": 4.82
   },
   {
    "id": "f5da1c4fb3",
@@ -774,31 +786,7 @@
    ],
    "published": "2026-12-02T12:19:10+00:00",
    "sensitive": false,
-   "score": 4.86
-  },
-  {
-   "id": "8ab530d93b",
-   "topic": "cricket",
-   "kicker": "Cricket",
-   "headline": "Pakistan vs India Match Confirmed as Women’s U19 Asia Cup 2026 Schedule Announced",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "ProPakistani (2 Dec, 5:22 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "ProPakistani",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yeENnblZYTlUxZzdGdVNsOG1xOXdHcklyeThfNS1QVlEwb1hZZjlQTEhpLVJDUmlJbzhMSnBZTTkxSjNFdmhUbXBn0gG8AUFVX3lxTFBSY2pTbDZtT2hPd212dks3alUtSk9GekVwNk9uRHZSYmlaSTlPb0RNSWFLM0FnVjEtNTkwOFJ4b1FkTlI5S25sR2IwWG93MVZoWGhhc21kbEF0cGthMXZ3UkZKNTNZQlJ4Z3hzckQwVTMtMkQ2emcwQ2o5TjJQMVYtMXFwOU5ZSkVjczItVmJJNXJzeXY4aVZSWmx6dmRlcUgwZ200cE45eExWTFVjZUdKVFNteUVwbHdsWlVw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T11:52:57+00:00",
-   "sensitive": false,
-   "score": 4.83
+   "score": 4.79
   },
   {
    "id": "ca4ee5a348",
@@ -830,7 +818,7 @@
    ],
    "published": "2026-12-02T06:50:06+00:00",
    "sensitive": false,
-   "score": 8.41
+   "score": 8.33
   },
   {
    "id": "d7ecd789b4",
@@ -862,7 +850,7 @@
    ],
    "published": "2026-12-02T00:29:46+00:00",
    "sensitive": false,
-   "score": 7.88
+   "score": 7.81
   },
   {
    "id": "db9e4d462f",
@@ -890,7 +878,7 @@
    ],
    "published": "2026-12-02T11:33:56+00:00",
    "sensitive": false,
-   "score": 6.8
+   "score": 6.73
   },
   {
    "id": "f05bd6052e",
@@ -918,7 +906,7 @@
    ],
    "published": "2026-12-02T08:52:21+00:00",
    "sensitive": false,
-   "score": 6.58
+   "score": 6.5
   },
   {
    "id": "50cd57486b",
@@ -946,7 +934,7 @@
    ],
    "published": "2026-12-02T08:15:56+00:00",
    "sensitive": false,
-   "score": 6.53
+   "score": 6.45
   },
   {
    "id": "e8f71d32ce",
@@ -960,12 +948,16 @@
    "deck": "Crisil estimates nominal GDP growth to strengthen to around 13.5 per cent in FY27, compared with 8.6 per cent last fiscal, reflecting a firmer price environment alongside continued real economic expansion.",
    "type": "",
    "details": {},
-   "source": "bfsi.economictimes.indiatimes.com, INSIGHTS IAS, Fortune India, ET Retail (2 Dec, 5:02 PM IST)",
+   "source": "cfo.economictimes.indiatimes.com, bfsi.economictimes.indiatimes.com, INSIGHTS IAS, Fortune India (2 Dec, 6:41 PM IST)",
    "label": "multi",
    "sources": [
     {
+     "outlet": "cfo.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEZFYkdWT1VEZGlqLTFuN2tMeGp5NzQyYlZUTE50cnRROFVabjZpYWZ3bEppVXZiU2NDeF83Z3cxQ3laTG5OUmxQb1UzN2FnVi0tX3BsekdJR1pZN2lyNFB1LVhNVnFuVUVzQ1Z4c2o1LS05azlsUFd4WV9hVVJaeGxpSnh3c2l6S3NoZ0VKdDVVYWdiWW5RcFFsX05uQUZDRjlVNHlHdVRfVGhxX1hQVEpIT0ZsZ2vSAbwBQVVfeXFMTUFhU1p5NHQxa3BGTWtJeVFjNGlRa0pYcnFTNmJjNmlqa2NjWUNIZXFDSGxObkhqN2hWWEEySDVwREVkd2FHU0J5aXUwVUszRlQtM3dKSWp4eG45RDNEZmJjeGFKVERUTW93VXBBVVZqTFR4aUZYbUh2MnZpRXoycF81SWpPaFBnaHZNMnFuTmhLRUF4Z29YS1JoNklvWG5wNVJITldCQnQwR2lNdHU0UTRiOXZ0Mmp2c0ZEMmo?oc=5"
+    },
+    {
      "outlet": "bfsi.economictimes.indiatimes.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmltTmltS29EQ3F0eDExVVVDaFQtM29RbUJlaVU5bHhSOGVYUy1Cel9nazh6NzN2a2JQbUdqSS1ERFVVeGJhTVVfOEZXallIQ3liVDlCYnBZTmVKVWhpQ1dHQjVaakRIc2Jhc0xKSW5fMmJ1eXRfTUNPS3F6blM4NExaRFR5Mzk5T2FmUHJ1MGRZeEtWdUQ1cERja0lHa3U2WjVqTWZrR1IzZlRhZERUT3FYb9IBuAFBVV95cUxOZTRQdHdmNlVtZDZvcUNMMWFzb0NyLTl1YXZqY3Zzclg3Ymh6N01wdEhwR1NGQ3ViYVVkSEtsb3JnMi1xMFN5MEJmd2sydnNIcko2OF9lUTJMVXRYOTladE1RUHZxZUt6RElhakVOWjNKS3BRYTR5YWhiYURvOWpadV9VeVRxVk4tVEw4X3c0c21PSTVNSXlyNHV3R2p4TlJ1NUNKMFc3clRlU0hqWV91OWdzU3QtQy05?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMGZKLWFxTjhGWTF6NVdEa2R3THNKUUpTajVQcUNTVjhhSHFKRjhldkhmbXpCZm5SR0t1M0JxUFdDUWpYV3FfeTE3dmY2aGZNc0ZJUlBmUWFUazBVaVh1RnRzWC1DS3pHelhITjg5cC1KZ1YxY2thWlNHbXozMzhIZ2J0ZWhxNXpiM2oyMGdoby05R01UMU8wc0k5aTFJQlB0VVM1NFpuNU45bWVMV3Z5SEZ2MjVtb2ltN0lpWURKc1cta182Nk91UnB6MXVWZjd5M3lVMlI1ZUJlTFQzaWh0c0Q2VTJSTnBLNktFctIBuAFBVV95cUxOZTRQdHdmNlVtZDZvcUNMMWFzb0NyLTl1YXZqY3Zzclg3Ymh6N01wdEhwR1NGQ3ViYVVkSEtsb3JnMi1xMFN5MEJmd2sydnNIcko2OF9lUTJMVXRYOTladE1RUHZxZUt6RElhakVOWjNKS3BRYTR5YWhiYURvOWpadV9VeVRxVk4tVEw4X3c0c21PSTVNSXlyNHV3R2p4TlJ1NUNKMFc3clRlU0hqWV91OWdzU3QtQy05?oc=5"
     },
     {
      "outlet": "INSIGHTS IAS",
@@ -974,15 +966,11 @@
     {
      "outlet": "Fortune India",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFBtaXFLVll2N1FPOW9iNzJHTmF4a19TaG9rblVSdmJHY3pqdEZ1cjh0aElGekJIT0hYR1pJWG1udGRkenlqMXpVMlVRMzg0UGxOSzNYWUtBMXRmMGZOelVhaDhFamhtUy1mVE1fb3BHdWs4WEFYUzdJdzNITVdZdnBGelBnSndaQmpZVllFdlJScE1CQUFXZEQwR21GSnMyaW1zRUZfWFBwYXhpS1F0SHB5X2tWSGlBUnZDYTA5TdIBzAFBVV95cUxQdUhtNmx0dlhwM2xLdWQ4YmlMYXlST1h5UkEzNUYxelZKbGt2WC1aa0lXSHdEbGNCTVB2czQ0dHV1b2JNdVRVYmk5SlBmeG00UEdqRkxBcHRVb3lubF9mYnM2YXBMMVVhSElKMHVQRzAyZjY2aGZDRFNMTzhBNDdzY2dnQkJjeExIUjN0LVZETDZtSnUxaThJZ3pMdjNNeUlTdWVWUlhXNFFob2xheUFuamZSaHBWcmVlZTd4QlJyQWE4eDBHYmg2SDhpSnI?oc=5"
-    },
-    {
-     "outlet": "ET Retail",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3ExaHhQdlhtUms2c3RfUi1ra0p2UGJ6V19UbWhUcUQ5d2t6cUJrWXZsWTZwdmtyLU1NdS1EN1ZCclV4RlJSekNaeW1neFpZYUtndFJNUVhuZEMyajVrZENHdmthclBmRFhrbG1FUDBGcGp4Y0FrZTBpUDV5R3RGeDQ1ZmVweVJsQVBMTUczU195ZUhpUzdKQ3ZIYklMMlNiV0pDeFNUbmJSQklwZWVmZXI1aVRsNE5CRGdRUTU3bm1XMzc4cUHSAcYBQVVfeXFMT19xMWh4UHZYbVJrNnN0X1Ita2tKdlBieldfVG1oVHFEOXdrenFCa1l2bFk2cHZrci1NTXUtRDdWQnJVeEZSUnpDWnltZ3haWWFLZ3RSTVFYbmRDMmo1a2RDR3ZrYXJQZkRYa2xtRVAwRnBqeGNBa2UwaVA1eUd0Rng0NWZlcHlSbEFQTE1HM1NfeWVIaVM3SkN2SGJJTDJTYldKQ3hTVG5iUkJJcGVlZmVyNWlUbDROQkRnUVE1N25tVzM3OHFB?oc=5"
     }
    ],
-   "published": "2026-12-02T11:32:48+00:00",
+   "published": "2026-12-02T13:11:10+00:00",
    "sensitive": false,
-   "score": 16.8
+   "score": 18.86
   },
   {
    "id": "38d443229a",
@@ -1014,7 +1002,7 @@
    ],
    "published": "2026-12-02T12:17:34+00:00",
    "sensitive": false,
-   "score": 8.86
+   "score": 8.79
   },
   {
    "id": "13bfa9426b",
@@ -1042,7 +1030,7 @@
    ],
    "published": "2026-12-01T12:27:00+00:00",
    "sensitive": false,
-   "score": 4.87
+   "score": 4.8
   },
   {
    "id": "65e473f502",
@@ -1066,7 +1054,7 @@
    ],
    "published": "2026-12-02T10:05:18+00:00",
    "sensitive": false,
-   "score": 4.68
+   "score": 4.61
   },
   {
    "id": "1c813bc165",
@@ -1090,7 +1078,7 @@
    ],
    "published": "2026-12-01T15:00:33+00:00",
    "sensitive": false,
-   "score": 3.09
+   "score": 3.02
   },
   {
    "id": "467ca9af41",
@@ -1122,7 +1110,7 @@
    ],
    "published": "2026-12-02T13:05:46+00:00",
    "sensitive": false,
-   "score": 8.93
+   "score": 8.86
   },
   {
    "id": "a47564ac0f",
@@ -1150,7 +1138,7 @@
    ],
    "published": "2026-12-02T09:22:20+00:00",
    "sensitive": false,
-   "score": 6.62
+   "score": 6.55
   },
   {
    "id": "81a735e17d",
@@ -1178,7 +1166,31 @@
    ],
    "published": "2026-12-02T07:21:36+00:00",
    "sensitive": false,
-   "score": 6.45
+   "score": 6.38
+  },
+  {
+   "id": "c57f6314d6",
+   "topic": "elections",
+   "kicker": "Elections",
+   "headline": "Gagan Narang Set For Unopposed Election As Next IOA President After Rajeev Mehta, Virendra Sachdeva Withdraw",
+   "sub": "",
+   "card": "Gagan Narang is set to become the next Indian Olympic Association president after Rajeev Mehta and Virendra Sachdeva withdrew, paving the way for his unopposed election and ending PT Usha’s four-year…",
+   "full": [],
+   "why": "",
+   "deck": "Gagan Narang is set to become the next Indian Olympic Association president after Rajeev Mehta and Virendra Sachdeva withdrew, paving the way for his unopposed election and ending PT Usha’s four-year tenure",
+   "type": "",
+   "details": {},
+   "source": "Outlook India (2 Dec, 7:29 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMFRLcTZoMVRsbFZBRzktNzM1anh5eEpNVFZyVlNFUllvc1ZEUllzRWtIb0ZuRWRpbnFLSzVBMTB0MTJ0emRucHNwa2tMdTY2bG9QTWVEVXFNWUk2d1RvWXQ4b0pzUjFBYzJnaUk2NklmT1hEZEQ2Q2lPdXM1Undta3EwOENuS1p0eEgtU29lTkF2ZXBiRjFFN21TUDRZU0N5LU5QTGp0SHJnR201MEtGOVAwRGtONURBUTRMdi02aVdtc053TTlN0gHUAUFVX3lxTFBxNzJDRkRXV0RzN0FReHVTZnlDNlBuaTdPUHhkNFVtZExCOGVJaUh1X0U5V2QzUzhjVXVqVUl1UmV5eGRMeEdvUkxWa1oyal9HbHJLSVUyY29qZUpqVkx0UzFrOTVZVXVTb3NEeDVVdVViZzdMR0stZHdnamZIaWhOOFNfOW5wYk1fU1M5a2NqODR0Rno3NFhUakI1cTZFN3NsWE5KcFZHNmFMRnV4ZGdHbXJLa3NXelZ0bWRPa0w5RlloUTVKNFZBWE8zbGVJbkFadG5y?oc=5"
+    }
+   ],
+   "published": "2026-12-02T13:59:19+00:00",
+   "sensitive": false,
+   "score": 4.93
   },
   {
    "id": "3d85733ad4",
@@ -1202,35 +1214,7 @@
    ],
    "published": "2026-12-02T13:32:44+00:00",
    "sensitive": false,
-   "score": 4.97
-  },
-  {
-   "id": "b4b59f56ca",
-   "topic": "elections",
-   "kicker": "Elections",
-   "headline": "'2 traitors within TMC': Mahua Moitra accuses Sajda Ahmed, Kirti Azad of betrayal on delimitation vote",
-   "sub": "",
-   "card": "NEW DELHI: TMC MP Mahua Moitra called out 2 \\\"traitors\\\" in her party amid the voting on the delimitation Bill in the Lok Sabha on Tuesday.",
-   "full": [],
-   "why": "",
-   "deck": "NEW DELHI: TMC MP Mahua Moitra called out 2 \\\"traitors\\\" in her party amid the voting on the delimitation Bill in the Lok Sabha on Tuesday.",
-   "type": "",
-   "details": {},
-   "source": "The Times of India, India Today (1 Dec, 6:59 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN0VPZDZxNi1HNUFUVlpIT25ncUhiRV9LMXNDT1FWWkN5b1Y2RjhSVWtxbS1kNk9OQXJ5RUNkZUF5RjVhN1lmZWl6TzJ5TC1oSWN2TS02elZ3OXZtWkZBRWxUd1FVVW0ySEJjTHVGTEFGVUpQakpCZ08wVjI5T3pLNVBBN2xmQTBnUkJZY1RyMWc1Vk0xcElLN25IbjNoWlJuQmdOUHpsWkpweG9fTmZOZlhhaWc0WHdtbXVreE5JcXdubThFQmlDT2hsNFBiTE9wMXBOU09NT0JlU1c3VDR0RmRYb0FNS05kX3dYUmlXQzd2NDZmekxZY1NR0gH_AUFVX3lxTE9veTVjaHJHZzBINVNZbUczVmQzVlVleE9uU2VodjVuN3oyMzdlNERFSDU3eU5Ya0xnSmlkU0U0ZXM0LVpsVHN5cFgwc1A3NERVMktWUVNzeGhhVzVOR0tNSEJ6R1VvT0p4SUQxd3l2Z2FIVF8wTzNXd1cxMnlSVWNhN0xXRUNUZ1ZLS3diSU5DbldqNm1FS3E2LUhaSVVHbThkVkpycEpsbW5LVUxZUTRLYnNnTTR4TkZNRlZTUkktQUFfUHJnTW1ZQzBZaXVfQTdmaEhPZGlIVWJJMWRJZHlvbDdPSXZuRFRCM2V4QlJ1RE5xZ2V6MXoxVW5RVzZDWQ?oc=5"
-    },
-    {
-     "outlet": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ1VjWXNKYWlCZzJsR3BUSW5uZDh0RGk2Y05YWkdfbk1ocUZtWV9pWGxNa1BONjAwUU56RGdyRDNWLS1SN09Jb2FNWjV3MUtVY3dCMXk3aHV0cUVUWDVudmVuenZNUUpOZ1F2TUV2aHRJRVJKbUJyQk9hdVFwVUUwcGkyUWNHUWlIdllkVmhkVVg3NHh1SUoyODQwWmFWZ296SzA0WUctYXNqVDd1UmsyR0FuQ1h3b2Q0YWx4cFY1RXQ3bE9UX1A0Y1Vwa2Z4blJXelRWUtIB2gFBVV95cUxNbzFrWUJqbnBtbFpCU0hReWxBMkNEcW01dGl3WThwYzJTXzFOU3U4ZVp0T3ZvSWlza2pINlZpZU95UVJrM2ZUaUZ0NVYwN3ZEU1p2QXU3MWRnQ01CUDZxSEZzNnlZUk1aWlJXd25EMjRQbGZTMzhsc2Zta1lmbFBoYWwyYi1xei1waC15OHVZeHd2b1FtNTBUZXVQVVItWjdreTlYMV9La3ZUa0xJd21zVDlycGZhVXVMV05pZDQ4Z0dDR000bThoNTA4dDAwOGh4QWVqbVItMDloZw?oc=5"
-    }
-   ],
-   "published": "2026-12-01T13:29:00+00:00",
-   "sensitive": false,
-   "score": 4.96
+   "score": 4.89
   },
   {
    "id": "c6a8e32e28",
@@ -1254,7 +1238,7 @@
    ],
    "published": "2026-12-02T19:02:41+05:30",
    "sensitive": false,
-   "score": 4.96
+   "score": 4.89
   },
   {
    "id": "29fa67685c",
@@ -1278,7 +1262,7 @@
    ],
    "published": "2026-12-02T18:50:12+05:30",
    "sensitive": false,
-   "score": 4.95
+   "score": 4.88
   },
   {
    "id": "75cb1f4037",
@@ -1302,7 +1286,7 @@
    ],
    "published": "2026-12-02T17:55:26+05:30",
    "sensitive": false,
-   "score": 4.87
+   "score": 4.8
   },
   {
    "id": "334698eb1a",
@@ -1326,7 +1310,7 @@
    ],
    "published": "2026-12-02T17:26:22+05:30",
    "sensitive": false,
-   "score": 4.83
+   "score": 4.76
   },
   {
    "id": "7aeb4dceac",
@@ -1350,39 +1334,7 @@
    ],
    "published": "2026-12-02T15:47:02+05:30",
    "sensitive": false,
-   "score": 4.69
-  },
-  {
-   "id": "9a924292b7",
-   "topic": "f1",
-   "kicker": "Formula 1",
-   "headline": "The Lewis Hamilton Mercedes F1 record Kimi Antonelli can match at Abu Dhabi GP",
-   "sub": "",
-   "card": "Kimi Antonelli needs victory in Abu Dhabi to match Lewis Hamilton",
-   "full": [],
-   "why": "",
-   "deck": "Kimi Antonelli needs victory in Abu Dhabi to match Lewis Hamilton",
-   "type": "",
-   "details": {},
-   "source": "Crash.net, Formula Live Pulse, Sportscape Magazine (2 Dec, 5:56 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "Crash.net",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVVdNeno0QjMtcm8xWFJhYVpGUFVGLWNXT3MtWlQxTnZjRC1teHV6Q0o3dmxMaUZhQ2IwbkN3SmtyQVZ2U2RqdVhfSE5Fb01BME5sbHJlT3h6QWwtbkYzVnE4Z0ZkRXRHbGd6WEN5LWp3ZDNKbVdza2hKQVlnZ2YxT2RLMHF6dVNQVGRzUUJtajUtUTlkWVBrR09FSGJQdDZlMjdiaDJVN2FBYjFhaUhnTA?oc=5"
-    },
-    {
-     "outlet": "Formula Live Pulse",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlR2cEdPanBRZzcydW1WZ3NtVjVCd25zR0dLaEUxUF9iYVVrVE1yRjVMRi1jLTdEcUkyc0p0RkNYOUVSVWJ4emY2enFJd2I3UDdMUk8xWmdWT1ZXeHQyNUdVRUtmLUo2UTBKd0RFOEdkZV9MWE5BeUR2SVZKM2k3bEVucXlXUkY0dkh6emtpQVhoaEhrdFhj?oc=5"
-    },
-    {
-     "outlet": "Sportscape Magazine",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTng4SWw5NnlBejhVTzY0YVU5d2xZMnpuWXJNYWpCVHhIVl9NMHdOdU1yd29Kak41OXB1TWVVWHZ1U2IzT29YOGhjRzdKVWtmcFdndTU3cFZ3ajJ2ZmRwcVRIa3BUa1p2N0hOWE5fMG9RM2dpQVhNZDhrRGVaUDBKa0FCS0xDQk9hRGlsWXNYUFVLLVJ0VExUZThRQk5uZw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T12:26:35+00:00",
-   "sensitive": false,
-   "score": 8.87
+   "score": 4.62
   },
   {
    "id": "8057a3485d",
@@ -1414,7 +1366,7 @@
    ],
    "published": "2026-12-02T12:03:00+00:00",
    "sensitive": false,
-   "score": 8.84
+   "score": 8.77
   },
   {
    "id": "76b2903b76",
@@ -1442,7 +1394,7 @@
    ],
    "published": "2026-12-02T11:32:52+00:00",
    "sensitive": false,
-   "score": 6.8
+   "score": 6.73
   },
   {
    "id": "a168c80177",
@@ -1470,7 +1422,31 @@
    ],
    "published": "2026-12-02T10:46:51+00:00",
    "sensitive": false,
-   "score": 6.73
+   "score": 6.66
+  },
+  {
+   "id": "aa4986a5f8",
+   "topic": "f1",
+   "kicker": "Formula 1",
+   "headline": "GP star Max Verstappen: Clear goal for the Formula 1 season finale in Abu Dhabi",
+   "sub": "",
+   "card": "In Qatar, Max Verstappen narrowly missed out on the podium. In Abu Dhabi, the Red Bull Racing star is determined to return to the podium. Not least because he’ll be going into the race with a clear…",
+   "full": [],
+   "why": "",
+   "deck": "In Qatar, Max Verstappen narrowly missed out on the podium. In Abu Dhabi, the Red Bull Racing star is determined to return to the podium. Not least because he’ll be going into the race with a clear goal in mind.",
+   "type": "",
+   "details": {},
+   "source": "SPEEDWEEK.com (2 Dec, 8:00 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "SPEEDWEEK.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbi1LeXZSRDcxaFhsTUhIazZSUWJyZ3A1M290MmpOdktfSjMwdmZDbVVOM0VXVjdLVW9uV3VHNi1RTnA5SXIzS08xRUdsbWR5eVl2VThxQ1BvdWFvSU45RVd4NGFSVlQ2b1gtc28wVVRoeXJ4eFJFRHNsX1M0bTlJS2tfTGNkbEFJVzl4Tg?oc=5"
+    }
+   ],
+   "published": "2026-12-02T14:30:02+00:00",
+   "sensitive": false,
+   "score": 4.97
   },
   {
    "id": "75de582c29",
@@ -1494,7 +1470,7 @@
    ],
    "published": "2026-12-02T13:46:40+00:00",
    "sensitive": false,
-   "score": 4.98
+   "score": 4.91
   },
   {
    "id": "5ae7896e94",
@@ -1517,12 +1493,12 @@
     },
     {
      "outlet": "ET Retail",
-     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUGMxQUtUcFF6Vm5PR3NmRlg4OXVTYURIRlpJVWFDeHlWak5COFIxZ01YVkNlVl90YzZUVV9VcVpqQ1c2Sk9JRXJtd0dhMmNXd3VUSnVUU0pZMlk2VXBqM2l3RkM0UURHSk5YZG9IbFB5aDhKMm01dHJpSjZWVTRFMWUtQ3JhQ1hUR3g1TzBRYm9yR3Rhc2g3Ml81VXc5Ukk4V0tONVRfTWRnRjNsQXRUVTdNLVdrTDlReDVxcG1KNzYzSWk1OVF4ZEc1bVZJREl4U0l4RWdKZ3htRHV6RUJEYzdxcjhCWjlRd3JxcU9WZjB5NVdwYTk4Z0JkbFhjRndfQm1ibVJwLUc0eGJGWnpjd0JVTTgtcHVMZXk5TjFJZm5SV0RpY05IMTVQQkxPZnFv0gH8AUFVX3lxTE9pbHFGczVuTXVaSnd2YzlOWDd3eXNLMWRwaXI0Rkc1V21SVkd5RnU0OG5PQ2N2M1ptUzFzb0YtWm9qajhoVDREYldiWXJha3BVbGI0emhVMHZQUFczclBnRU1sc1NOd1NDa2ZNdFRnUEpJbFpEYUt3ZnAxbU5TZm5mLWN6Qm9zRTJtZUJOVWRBNEJKTl9EMVFGY3IwNUI1bk9aMC1RdWRETTBYX3hVTndzX0J5cndfYzNzMnNUMklwa2Ffd3ktUXpkRkN2UHBVSHRNbVcyLVBTdXJ5b1NacnlFWWVJUG1JTURPQk5SVUQtYzh6ZE5GU2FNYzh0eA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWxxRnM1bk11Wkp3dmM5Tlg3d3lzSzFkcGlyNEZHNVdtUlZHeUZ1NDhuT0NjdjNabVMxc29GLVpvamo4aFQ0RGJXYllyYWtwVWxiNHpoVTB2UFBXM3JQZ0VNbHNTTndTQ2tmTXRUZ1BKSWxaRGFLd2ZwMW1OU2ZuZi1jekJvc0UybWVCTlVkQTRCSk5fRDFRRmNyMDVCNW5PWjAtUXVkRE0wWF94VU53c19CeXJ3X2MzczJzVDJJcGthX3d5LVF6ZEZDdlBwVUh0TW1XMi1QU3VyeW9TWnJ5RVllSVBtSU1ET0JOUlVELWM4emRORlNhTWM4dHjSAfwBQVVfeXFMT2lscUZzNW5NdVpKd3ZjOU5YN3d5c0sxZHBpcjRGRzVXbVJWR3lGdTQ4bk9DY3YzWm1TMXNvRi1ab2pqOGhUNERiV2JZcmFrcFVsYjR6aFUwdlBQVzNyUGdFTWxzU053U0NrZk10VGdQSklsWkRhS3dmcDFtTlNmbmYtY3pCb3NFMm1lQk5VZEE0QkpOX0QxUUZjcjA1QjVuT1owLVF1ZERNMFhfeFVOd3NfQnlyd19jM3Myc1QySXBrYV93eS1RemRGQ3ZQcFVIdE1tVzItUFN1cnlvU1pyeUVZZUlQbUlNRE9CTlJVRC1jOHpkTkZTYU1jOHR4?oc=5"
     }
    ],
    "published": "2026-12-01T15:52:34+00:00",
    "sensitive": false,
-   "score": 5.16
+   "score": 5.09
   },
   {
    "id": "89e2d3c60a",
@@ -1546,7 +1522,7 @@
    ],
    "published": "2026-12-02T13:31:01+00:00",
    "sensitive": false,
-   "score": 4.96
+   "score": 4.89
   },
   {
    "id": "40dd1bac80",
@@ -1570,7 +1546,7 @@
    ],
    "published": "2026-12-02T11:08:33+00:00",
    "sensitive": false,
-   "score": 4.76
+   "score": 4.69
   },
   {
    "id": "670fa8af2c",
@@ -1584,17 +1560,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "businessnewsthisweek.com (2 Dec, 4:10 PM IST)",
+   "source": "Business News This Week (2 Dec, 4:10 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "businessnewsthisweek.com",
+     "outlet": "Business News This Week",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORklVcFc4aVNfd3VaQkxZYm5sVWJLWHpXN3pka1ZkZEFYUDU1WXRlWjgwcGx3bll3eHpZdkpMaFNOZkRsVUxjbzRWc1Z0S05COGFMUnM0dEV2YmIyQk9iQTZYNXFDdnF4NHN4eEtjdTIxTTJPNG0zbU96d0hPSjdQcTcxY2FCR05EMjZMdWppWWFLMThiZzJGb2lZX0RXbnY1V1dFdTNEdUR2MEZybENyTnN5N0pTN3BSZVRPQ0FORzUtUXJwa0Y2RjhXUEU4cUp6Q3oyT09FaC1QVkE?oc=5"
     }
    ],
    "published": "2026-12-02T10:40:44+00:00",
    "sensitive": false,
-   "score": 4.73
+   "score": 4.65
   },
   {
    "id": "75d44bad28",
@@ -1618,7 +1594,7 @@
    ],
    "published": "2026-12-02T09:50:08+00:00",
    "sensitive": false,
-   "score": 4.66
+   "score": 4.58
   },
   {
    "id": "e0a50a4c7e",
@@ -1650,7 +1626,7 @@
    ],
    "published": "2026-12-02T12:45:59+00:00",
    "sensitive": false,
-   "score": 8.9
+   "score": 8.83
   },
   {
    "id": "4d882fba2b",
@@ -1678,7 +1654,7 @@
    ],
    "published": "2026-12-01T14:23:43+00:00",
    "sensitive": false,
-   "score": 5.04
+   "score": 4.96
   },
   {
    "id": "9f2f30f46b",
@@ -1706,55 +1682,55 @@
    ],
    "published": "2026-12-01T14:18:33+00:00",
    "sensitive": false,
-   "score": 5.03
+   "score": 4.96
   },
   {
-   "id": "d98a1cc216",
+   "id": "a44162430e",
    "topic": "finance",
    "kicker": "Personal Finance",
-   "headline": "Rupee falls for second straight session as RBI partially eases forex curbs",
+   "headline": "Private Banks Lead RBI Ombudsman Complaints in FY26",
    "sub": "",
-   "card": "Read the full report at the source.",
+   "card": "RBI report reveals private banks topped Ombudsman complaints in FY26, driven by loan & credit card issues. NBFC grievances surged. Total complaints up 24%.",
    "full": [],
    "why": "",
-   "deck": "",
+   "deck": "RBI report reveals private banks topped Ombudsman complaints in FY26, driven by loan & credit card issues. NBFC grievances surged. Total complaints up 24%.",
    "type": "",
    "details": {},
-   "source": "Business Standard (2 Dec, 6:53 PM IST)",
+   "source": "Rediff Money (2 Dec, 7:33 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSGl6bUh5UWFxOXo3ZlV2dDRMREpfT2NrZHE3S01BZjZOaTNKS0d2RzBqTWcxVTVDYjNZWVlRb1FuTzZyemtaQXZtUF9ncTVSZ01yeEdrMFc5NEp6b1RoRVlYRlYzUFVPSmFINHpqcGxnV2FCbnRIang4anYzd2oyQlUzd3JwbG5SUWNEVWxzeUdpNXIxeWFnQjdheWQtU0RHY3lMcHAwSmFZV2c0OEEzdU1XM3l0MTlBZjZxcXZLQXhTc3ZKY2JHZVJQaEl2aWdMMUJ6TS1oejnSAd4BQVVfeXFMT2lVUEF2M0xxYnctU01SR2lyclh4SGx3aE5mUDVQSlVvSk9Hc01JVWptUGh2UGxVc1FibC1jTG5FYzBNMEdIZDB2dGhFVXc5cGhsbkt0N2R5TUhDSWhHTGR4RDRUdV9wd0VBY2w2Ty1wVGxvZHdFdk5UaFBsSDhNX3hDXzNWT185RktjZkE0OUFGMHdpSG55Um1OaE1sSVhnTXRIWkdwU01ESUV5cFpOdFRkb0p0U2FoZVA3UEFoTHZVNFlTQ0loWElVcGRETHRKUzJ3VllTRUJCdEthX1Z3?oc=5"
+     "outlet": "Rediff Money",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmhmRFBfQ2ZIVUFqNmsydkdibXpTRUVpWUIyNUN3M2JCNGN4eVR0emRSWHlCa1l6UGZnTGw5VG8tVUNtM1NpSXZsLWg2SHFPRUFCc19naUtzdHlBNGppU2ljQXpwZjBjX0ExU3NtZ2w1NnN3QnpRSVkxcW9tRXVkWktzOGVZbkNMRVFDY0Q0c1hhV3VKRnQtbHlDS1ZMR1IxVEIxc3FB0gGrAUFVX3lxTE9qdmYyemgxNVRHdkVXQXJUTzdSNDNtSEJWTVV4VE5lY1RwT0hoTG10NWVsNjFlZDlZdjBjLUNwZm1fbWFxQUNNcjRNcDI2bDRhN0YwRkRFWGt3TGg2N3R0X0ZKT1hydXZWaHg3dU9TMW9WUWNBZ09vYlJrV256REcxbHlJbE1Eb0ZNY3BTZ2RHUm5manBkczBGYkU4Q25hSWNERFRpVGtjTFdOVQ?oc=5"
     }
    ],
-   "published": "2026-12-02T13:23:10+00:00",
+   "published": "2026-12-02T14:03:45+00:00",
    "sensitive": false,
-   "score": 4.95
+   "score": 4.94
   },
   {
-   "id": "685d320a04",
+   "id": "6d28e5ea72",
    "topic": "finance",
    "kicker": "Personal Finance",
-   "headline": "Lowest home loan interest rates ahead of RBI MPC meeting on December 4: Check cheapest offers from SBI, HDFC Bank, BoB and other banks",
+   "headline": "Grievances against private banks, NBFCs surge; half of the complaints RBI received are related to loans an",
    "sub": "",
-   "card": "The Reserve Bank of India (RBI), in its Monetary Policy Committee (MPC) on Friday (December 4, 2026) is set to announce its decision on the repo rate. If the RBI increases the repo rate, interest…",
+   "card": "Private banks received 1.43 lakh crore during the reporting year, accounting for 39% of the total complaints received by the RBI",
    "full": [],
    "why": "",
-   "deck": "The Reserve Bank of India (RBI), in its Monetary Policy Committee (MPC) on Friday (December 4, 2026) is set to announce its decision on the repo rate. If the RBI increases the repo rate, interest rates for floating rate home loans linked to the External Benchmark Lending Rate (EBLR), such as the repo rate, can increase. A higher interest rate means a higher home loan equated monthly instalment (EMI) for borrowers.…",
+   "deck": "Private banks received 1.43 lakh crore during the reporting year, accounting for 39% of the total complaints received by the RBI",
    "type": "",
    "details": {},
-   "source": "The Economic Times (2 Dec, 6:48 PM IST)",
+   "source": "The Economic Times (2 Dec, 7:29 PM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOYjhYNl9VWmhEc05JODBLYU5IdkNLUmhmTmZBLV9qYk9IU1lpdUx5QjdGRVF5RlFkR0xPZ3hLLWlibjJqNEtfQ1NlRGtKUG1XUXpybEtoVHJqTzJUUUVLYkFEel9aWWNlYXpOQ3FPSDE3NUNmYmc1OVhOQUZnNTlXSjJocU81V0UtTkw2MGN5S3c0ay13TDJNRTZhLUlDUTYzZXR0TWo0NUNzblVUV3pCWDRqc3E3aU52YWpQRzZ0OXZjTnVhd0N1dC1hYUZqZzhZR2c2UXp3cFF3aDY3SGZiOUVrMEU3ZU05U0UyTVNCS05HZ2Fwd2k4c1c2NWgxQ25NN2ttTjlUR1RCaWEwcmJUb0VsdURzNXNwWFdPQzhSMEZaMFpSSGlVekhaWXFtekFGamZveTctSnplNEd5WFljSlduRGJPMW1QNHpIQlV4dG9FNFpNa3d5Ti0ydXdPVU5p?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTXZkT29IbzlibFdoUVZHTXJHTUNVb0lvR1daXzdwSGpyMUZnMVp2WkYxZHFCcTBJa2dyaV9NNTFFa3BGODhReHBDa3dtU0dEUW5iN0IwMXdzMlo3LWZQeTRsOHAtMVBCY2pmYnJnOGJmLWVYUEo3dU0xTHNaUURVamZlT2lCUFRscXlxekhrQTA5NUJsbi1LMklNYmpXMUF5X1hWdVpUc1JaS3ZCS1YzZjRaSV9zUVhBVjNWdmxCWTY4bUE1bVBYYjBCc3p0b3QzZWVQMF9hYVZSSGxHTjdmTDlmNWo2UHo5QUtOYVZNODFWUUFialZBUHk3aE5Ocjc2MEtBbmNjeF9IazVIeFhXMF9UeU04aHBjcm5LNENBWUgxZmPSAagCQVVfeXFMTmhmcVNmdHdGYnIyNEFMbFd5LXZzaUtDcGxCNk93azR6VmtGSmNJYVYyTUVSZkpsYTdKX2VJMHR4cmM2ZG85SWQyWjhqbGRYTXZsWEtVVkdaWGxuckVrdjNxbDYyQnAwSXZhem42T0h4NnpyNVM3TXdZN2ljMVVXenUyQWF0Tkd4QUg1aXdPU3AweDliZHFYdUlIbEJYUW9RUnh0eUwzX3BzM1dKSFZkMUc4SjMyeGFJNmIyNUpOUkNDZWRqT3NCNHN5UkdQMXREalZTY1ZRb1R2ZXZXU3lWRTQ4TGIydl9taFFTNmJWb0tzelhTWTM4em4ySTllQ3NxdXhHNm5waEdjeVlMckozYXlGMGk3MUR2VmU0bFJNUDFna1czLUs1dUk?oc=5"
     }
    ],
-   "published": "2026-12-02T13:18:45+00:00",
+   "published": "2026-12-02T13:59:09+00:00",
    "sensitive": false,
-   "score": 4.95
+   "score": 4.93
   },
   {
    "id": "25e8a246d8",
@@ -1782,7 +1758,7 @@
    ],
    "published": "2026-12-02T11:03:55+00:00",
    "sensitive": false,
-   "score": 6.76
+   "score": 6.69
   },
   {
    "id": "ff401480c1",
@@ -1806,7 +1782,7 @@
    ],
    "published": "2026-12-02T13:30:11+00:00",
    "sensitive": false,
-   "score": 4.96
+   "score": 4.89
   },
   {
    "id": "90736f8b45",
@@ -1830,7 +1806,31 @@
    ],
    "published": "2026-12-02T13:12:57+00:00",
    "sensitive": false,
-   "score": 4.94
+   "score": 4.87
+  },
+  {
+   "id": "c4757d5244",
+   "topic": "fitness",
+   "kicker": "Fitness",
+   "headline": "‘Fitness, to me, is a part of my life’: Sania Mirza reunites with Maria Sharapova in Dubai for a rooftop",
+   "sub": "",
+   "card": "Read the full report at the source.",
+   "full": [],
+   "why": "",
+   "deck": "",
+   "type": "",
+   "details": {},
+   "source": "The Times of India (2 Dec, 6:34 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQMll1UWJPX0dHbU1RVVE2RDQtdGxqS2V1X0tCQ1hXaDdwRGpTdENZYW13NkFVdDhVUy1OdDhwSXJmanE4YXhaUlJ0Z2xhYjlBN3ZDZmZXOWdpTWJidm1UR2czdGp3Zzh3UVFIVGZjR0N3bzNDZmpHekhGei1TQnl5WlVGTHA4cHJzb1dCTkt0aFVnekVTU0dIbGY1VGFLVEh1a2hNUWFSVklnR19wUTBDSks3ZDdpWjBmMkxNRmd4OTl5cW1XZmdrbUhxNUlIbTRjNm05VnJJdnkyUG9RYkNLdDRReGM0ZmV0TlBuSUcwRnZIS1V3SlQyeDN2RngxSWZLbjlLWDBjVUV5R3RyOGdyeGR3T29XLUVGSWUtT1NYQXpVMlAyWHVFMHJSODJWeU3SAbQCQVVfeXFMTm9PS193bnpwOG9WS1ZvMk1DWlU3dVoybUVzZFdhUC0zNEVxZ1NHenhxUWpXQXZjTzJLak5hOU1lM3A4YjBoUlBNeTJQbTFBNmlYWS1vcXE3eThEYVhtZWF0bGwtd08zcmU2N25fMW5tVGxjYVJteS1pU005UkRtdm5qV3lVSHJvSlhzR0YtYjc1ekMxMmE1SzNRcnhRZUluVFMzUHQzZXF4SHpkX214VEFYLTkwcDV1VENRNUVmUEk5MHNVVjVsQU1Sd0tUUTBMcEsyQzZiUnhLQ01QV2xuM3VzTWZuQ2tod01rd0o2NEdIZzR1ZWROMTZ3R1Z3YzcwZFd0SUQtclBkR29EbmJRU05WNEg4d012OFEtbThrcFg1RVZfUWo1X1pjSjN1OENaTkVHdEs?oc=5"
+    }
+   ],
+   "published": "2026-12-02T13:04:00+00:00",
+   "sensitive": false,
+   "score": 4.85
   },
   {
    "id": "3729554719",
@@ -1854,31 +1854,7 @@
    ],
    "published": "2026-12-02T12:35:27+00:00",
    "sensitive": false,
-   "score": 4.89
-  },
-  {
-   "id": "89ebc6c67b",
-   "topic": "fitness",
-   "kicker": "Fitness",
-   "headline": "India ranks No. 1 in global fitness survey: 73% exercise often, but does that mean Indians are fit?",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "Firstpost (2 Dec, 5:24 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "Firstpost",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1BmOHpwejBGOTQwcHpydUl6UGFxaTRPSEJIOEZ1bGhYSWx5SXRtXzAtZnFlM1hGblBCQ2dEUVVxSUtCVWJza0NXSGNveFBJelk1a2dGUkdla3ZIOFluZF9zM0N2OGp1aUhCaEczdW1wdVJHM3hha1laTGpQSVo2T09sMHpnTDZUZlhqZmo0UDZ0TlVVVVprNzFmX0F6LXo1azFMTU4xNGlsSUnSAasBQVVfeXFMTk9QZjh6cHowRjk0MHB6cnVJelBhcWk0T0hCSDhGdWxoWElseUl0bV8wLWZxZTNYRm5QQkNnRFFVcUlLQlVic2tDV0hjb3hQSXpZNWtnRlJHZWt2SDhZbmRfczNDdjhqdWlIQmhHM3VtcHVSRzN4YWtZWkxqUElaNk9PbDB6Z0w2VGZYamZqNFA2dE5VVVVaazcxZl9Bei16NWsxTE1OMTRpbElJ?oc=5"
-    }
-   ],
-   "published": "2026-12-02T11:54:25+00:00",
-   "sensitive": false,
-   "score": 4.83
+   "score": 4.81
   },
   {
    "id": "55d1205509",
@@ -1902,7 +1878,7 @@
    ],
    "published": "2026-12-02T13:38:32+00:00",
    "sensitive": false,
-   "score": 4.97
+   "score": 4.9
   },
   {
    "id": "77063fe718",
@@ -1926,7 +1902,7 @@
    ],
    "published": "2026-12-02T13:18:45+00:00",
    "sensitive": false,
-   "score": 4.95
+   "score": 4.87
   },
   {
    "id": "850d8d1440",
@@ -1950,7 +1926,7 @@
    ],
    "published": "2026-12-02T09:26:22+00:00",
    "sensitive": false,
-   "score": 4.62
+   "score": 4.55
   },
   {
    "id": "32f02567e8",
@@ -1974,7 +1950,7 @@
    ],
    "published": "2026-12-02T08:40:21+00:00",
    "sensitive": false,
-   "score": 4.56
+   "score": 4.49
   },
   {
    "id": "e8f5777c14",
@@ -1998,7 +1974,55 @@
    ],
    "published": "2026-12-02T05:52:45+00:00",
    "sensitive": false,
-   "score": 4.33
+   "score": 4.25
+  },
+  {
+   "id": "ff0dca3092",
+   "topic": "football",
+   "kicker": "Football",
+   "headline": "How many points do you need to stay in the Premier League?",
+   "sub": "",
+   "card": "BBC Sport's Ask Me Anything team looks into the number of points needed to avoid relegation from the Premier League",
+   "full": [],
+   "why": "",
+   "deck": "BBC Sport's Ask Me Anything team looks into the number of points needed to avoid relegation from the Premier League",
+   "type": "",
+   "details": {},
+   "source": "BBC Sport (2 Dec, 8:10 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjrj2p1zg3eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "published": "2026-12-02T14:40:59+00:00",
+   "sensitive": false,
+   "score": 4.99
+  },
+  {
+   "id": "68bd91f33c",
+   "topic": "football",
+   "kicker": "Football",
+   "headline": "Dynamo Kyiv vs Livyi Bereh: Ukraine Premier League stats & head-to-head",
+   "sub": "",
+   "card": "Follow live text commentary, score updates and match stats from Dynamo Kyiv vs Livyi Bereh in the Ukraine Premier League",
+   "full": [],
+   "why": "",
+   "deck": "Follow live text commentary, score updates and match stats from Dynamo Kyiv vs Livyi Bereh in the Ukraine Premier League",
+   "type": "",
+   "details": {},
+   "source": "BBC (2 Dec, 8:08 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZ05IMURzTml6emxEV3ZvZU5BYWFjQjlzSm5jMnhWVTR1T3Y3UVh6c2l2WW5tb0lock9NTW5fUE9FSjA3ZFRlU1NLQ1dPMk5CN2J3VHRJNE9nUHZWVzdwZk9GZw?oc=5"
+    }
+   ],
+   "published": "2026-12-02T14:38:33+00:00",
+   "sensitive": false,
+   "score": 4.99
   },
   {
    "id": "2146fbd22b",
@@ -2022,7 +2046,7 @@
    ],
    "published": "2026-12-02T13:26:56+00:00",
    "sensitive": false,
-   "score": 4.96
+   "score": 4.89
   },
   {
    "id": "7b43410c95",
@@ -2046,13 +2070,13 @@
    ],
    "published": "2026-12-02T12:26:28+00:00",
    "sensitive": false,
-   "score": 4.87
+   "score": 4.8
   },
   {
-   "id": "68bd91f33c",
+   "id": "9cdc0950a6",
    "topic": "football",
    "kicker": "Football",
-   "headline": "Dynamo Kyiv vs Livyi Bereh: Ukraine Premier League stats & head-to-head",
+   "headline": "Mauritania 2022 results: every match and score | All Football",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -2060,65 +2084,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "BBC (2 Dec, 5:34 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aOU9vNnVKWWtZdmFTaGNWNVVoUzJNN1o0d1JTdmlheVo4ZmJXcUNNNEZmT2ZrZmFpbHJUWUF1ZzBZNkJoNlM5RXNWY19oVDg4MUx5NHR5UWlmd3libk84N1VwaHp0UQ?oc=5"
-    }
-   ],
-   "published": "2026-12-02T12:04:23+00:00",
-   "sensitive": false,
-   "score": 4.84
-  },
-  {
-   "id": "7f71ffa991",
-   "topic": "football",
-   "kicker": "Football",
-   "headline": "American dream: The growing MLS influence in the Championship",
-   "sub": "",
-   "card": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
-   "full": [],
-   "why": "",
-   "deck": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
-   "type": "",
-   "details": {},
-   "source": "BBC Sport (2 Dec, 5:33 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "published": "2026-12-02T12:03:09+00:00",
-   "sensitive": false,
-   "score": 4.84
-  },
-  {
-   "id": "105353bcf6",
-   "topic": "football",
-   "kicker": "Football",
-   "headline": "Southern District 2016/17 results: every match and score | All Football",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "懂球帝 (2 Dec, 4:48 PM IST)",
+   "source": "懂球帝 (2 Dec, 5:45 PM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QV2hGakt5WGRERkJJSUxCTUFaY2pSUEVqdTlxTmhHUkdOWVVvR2EtTXNDUVJrOG10UDQtRnNyQlZuZDc4eVYtT1RPZ25mdHB2TzZmNGR3aHlwckFh?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uRHo4b0NzdU5DVUZjek5NaEgwV2g3RnBQN1ZGa09yNG1sV0I0dlJRLWpFYUl4c3VWbTk0c3RHSm05dVZCdktiM3FTYTlERFp3V1NDOFVhM1g?oc=5"
     }
    ],
-   "published": "2026-12-02T11:18:08+00:00",
+   "published": "2026-12-02T12:15:24+00:00",
    "sensitive": false,
-   "score": 4.78
+   "score": 4.79
   },
   {
    "id": "8c2b44895c",
@@ -2154,7 +2130,7 @@
    ],
    "published": "2026-12-02T06:37:24+00:00",
    "sensitive": false,
-   "score": 12.39
+   "score": 12.32
   },
   {
    "id": "19a89d8d91",
@@ -2190,7 +2166,7 @@
    ],
    "published": "2026-12-02T09:49:10+00:00",
    "sensitive": false,
-   "score": 10.65
+   "score": 10.58
   },
   {
    "id": "76112d11b9",
@@ -2222,7 +2198,7 @@
    ],
    "published": "2026-12-02T08:04:17+00:00",
    "sensitive": false,
-   "score": 8.51
+   "score": 8.44
   },
   {
    "id": "69e29372f0",
@@ -2250,7 +2226,7 @@
    ],
    "published": "2026-12-02T11:38:28+00:00",
    "sensitive": false,
-   "score": 6.81
+   "score": 6.74
   },
   {
    "id": "9b40083276",
@@ -2282,7 +2258,7 @@
    ],
    "published": "2026-12-01T11:25:22+00:00",
    "sensitive": false,
-   "score": 6.79
+   "score": 6.72
   },
   {
    "id": "f0777e3da8",
@@ -2306,7 +2282,7 @@
    ],
    "published": "2026-12-02T11:52:08+00:00",
    "sensitive": false,
-   "score": 4.83
+   "score": 4.75
   },
   {
    "id": "f86b2ddb01",
@@ -2330,7 +2306,7 @@
    ],
    "published": "2026-12-02T10:35:46+00:00",
    "sensitive": false,
-   "score": 4.72
+   "score": 4.65
   },
   {
    "id": "c55404e1d5",
@@ -2354,7 +2330,7 @@
    ],
    "published": "2026-12-02T10:03:02+00:00",
    "sensitive": false,
-   "score": 4.67
+   "score": 4.6
   },
   {
    "id": "9abbc8499c",
@@ -2378,7 +2354,7 @@
    ],
    "published": "2026-12-02T08:45:22+00:00",
    "sensitive": false,
-   "score": 4.57
+   "score": 4.49
   },
   {
    "id": "01bfb2314d",
@@ -2402,43 +2378,43 @@
    ],
    "published": "2026-12-02T06:53:00+00:00",
    "sensitive": false,
-   "score": 4.41
+   "score": 4.34
   },
   {
-   "id": "c5bb6651c6",
+   "id": "c0c41628de",
    "topic": "gold",
    "kicker": "Gold",
-   "headline": "Gold Rate Today, December 2: Check 24K, 22K Gold and Silver Prices in Delhi, Mumbai, Chennai and Other Cities",
+   "headline": "Gold Rate Today, December 2, 2026: 24K Gold at ₹1.24 Lakh, Silver at ₹1.51 Lakh; Check City-Wise Prices",
    "sub": "",
-   "card": "Gold and silver prices remained volatile in India on Wednesday, December 2, as investors tracked international bullion trends, currency movements and glob…",
+   "card": "Check 2 Dec 2026 gold & silver rates in Delhi, Mumbai, Noida & major cities.Slug: gold-silver-rates-today-2-dec-2026-india",
    "full": [],
    "why": "",
-   "deck": "Gold and silver prices remained volatile in India on Wednesday, December 2, as investors tracked international bullion trends, currency movements and glob…",
+   "deck": "Check 2 Dec 2026 gold & silver rates in Delhi, Mumbai, Noida & major cities.Slug: gold-silver-rates-today-2-dec-2026-india",
    "type": "",
    "details": {},
-   "source": "theopenpress.in, Speaks Media, BusinessLine, News18 (2 Dec, 6:50 PM IST)",
+   "source": "theopenpress.in, jeevanutsahnews.in, The Economic Times, Mathrubhumi English (2 Dec, 7:56 PM IST)",
    "label": "multi",
    "sources": [
     {
      "outlet": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUtPTWkwc0lEQkI5Wl9wczNvRVMxMWFTTDQ3ci1hM2Z0OC1DQWkzb3pCcnU5U0ZZckZiWUNJd1hrRDBmX2lXUzVfQzdhd0JZWlFkMFdoUFNSMk8wajFmWXpCSTliSzhkZGIzWGduVGRjTlU1TEM5RzU3amVCeFdGaV9ZUkJtSGF3Z1Fndw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSndBZTBTTEZMa3d5TVpxT1hGVDNWbThSZEd2ZzZjZC0zYU1QTGVBeUthMzM0TVgwNlZVZ3JwZmpQdndxeHNYWm9PX0ZNUTNTZ2thTm12cnNOcmlvVi1fV1VRa3JLeFRMRGVhRWdXMzBRTzRVNWJOWURvdHpGSnVhMElLQ0l4cnkxTEw2VldQZnJrWTZVVWhnOE1PV3ExMDlMSTh3RUZRTHJXTEpkLUQ1YnNDSDZUM2VYSnFOcEpndjRRTHFvbmx5TVp4MVgxUWc?oc=5"
     },
     {
-     "outlet": "Speaks Media",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbDU3eWN6NE5xaWF0VmNCaWpjM2k3Sm5YU3Z5NTl4UXdJZ2FxZnRYRGgtZ3BXVXNGQmU0eGJuQkxDRmYwd3Q3RWZEdHByN1o0dFlhSnY0LTE3T2pMQlFlWmg3UHNUZ0JuTTFqMnVPOWNFM0t5clBQNU5fUm9VZ1ZTOFlWYmhDbC1OT0NadzkteHBwY1QzYWpjelM2TmowRVktNlByN2lsbGZxRXpDTFRhRzBYYlEyUQ?oc=5"
+     "outlet": "jeevanutsahnews.in",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZmlPOEJaTDNERjNVMm4wTlNHNjZjLWZjVXdFbEMyYmVrbmdEdllsRHN1NENDb0cyeDVBTUZacDN4U2gybUJtY2JJeXVKWWFGQnhYUGR3enZXVE9wbmhSb1owQzlzUVJmeFFnejJQRWtrZm1LQ1o0SDRpU0xrS2hTTEl3?oc=5"
     },
     {
-     "outlet": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSnJ4cnJqbGZLc3A2WS10ZWx0MkxmQWdmUDVrWG14T2VaSFdTMUZ5eGlxYXZLejVhTGZDWTBmWnZlQy01OTRYMWN2YkJYbmdKem83OXdrS0VxSGR2THNrLUpPM2Zyd1JYbXVHbFNKZ2RvdXVMSEdDdmFxQjQ4YUtuRV9XVGFPYkVNNWdXUE5XbkJuWUhSR1VkM29tUU9GSGZUbXhDSEllMUNSSmNzTDNHTXlSZEJFWlZ4VUZqTzZvN1V1ckdwc09oT1pqWmhVWVR4eGpYUG1tVl9ndDItbHNpT2doNEZ2dks5aUx6RkUzRVJ4NHBsZlkwSmYxNnExVktfMjhaQk1VcmU4Z2UtRHJySGE4R0hkRE5qUEgwZWFpX1dpNGlSNFp6WtIBqAJBVV95cUxQSnJ4cnJqbGZLc3A2WS10ZWx0MkxmQWdmUDVrWG14T2VaSFdTMUZ5eGlxYXZLejVhTGZDWTBmWnZlQy01OTRYMWN2YkJYbmdKem83OXdrS0VxSGR2THNrLUpPM2Zyd1JYbXVHbFNKZ2RvdXVMSEdDdmFxQjQ4YUtuRV9XVGFPYkVNNWdXUE5XbkJuWUhSR1VkM29tUU9GSGZUbXhDSEllMUNSSmNzTDNHTXlSZEJFWlZ4VUZqTzZvN1V1ckdwc09oT1pqWmhVWVR4eGpYUG1tVl9ndDItbHNpT2doNEZ2dks5aUx6RkUzRVJ4NHBsZlkwSmYxNnExVktfMjhaQk1VcmU4Z2UtRHJySGE4R0hkRE5qUEgwZWFpX1dpNGlSNFp6Wg?oc=5"
+     "outlet": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNQ2o4ZlFNMlVJUlJNQ0pXaXFDR19CX0x6bXVUVE92WmMzdlpzMWxwU2g0SjNyWS1lMDZMY1pKdGNPNVdTZjM0S1BOTVl4UXluXzNHenhxVkwyNWFaTEhnTmppVHMzbHVyOWVSZkptUnB2U0wyckFQZ1lyVWpZY2lRMFZfRXdKTTZac2xGeHVCT2FIcTA2ejg5aDh3cXN5cThpOVNpSk9ZbW9yMmw5UUlwMUI3djg0S21MeTlYTGZybXFNSV8xaGRnb2RhRzRUcVhoc0hJckVPb0FSWDlnTlhvc19UU0dSZzFsemFndkxsdHRoZHI0Nm80QmxqRmZ2ZEVfQkxBYy1vNVdwdlplc0F1alhkRFN4cnBnZ3hTa0tFdzhrRFNxNThIZ2RKQWZYRlhJQ0dIbnRJNHRZX050S1NCODU0OGZ6VS1HWnlTTWdtUTTSAdYCQVVfeXFMT0pCVjA3ZEpmcXFYdFVCRVNtR0tIdWh1ZTFmYkpCdlVMRXp3ZGFqUExWdnRta2V5eUdIQUVwYW1yU3R3SGRZV09CdE1VRzhHQ0tlcGk0VWM4bFRPVGpva1VwdkE1dHBNa1FTaXhVbTNiMW12NVh2SHA1a3I1VlVQeTZNR3lGSGZHWmZDaWlpc2t0MDFJWWlkTG1nWWFYT2c3MU1TMUFLZXV6ZFAwMC1EekdZY01sTlRDTUhpX0ZjdGpzQ0tZaXIxcU9YSjNOM3JoZ3hUNnFtUkxFQ0ZQMzdET3dmTDZoQVYwU3VzeVREbkJHaGhMLWVjdDJFeHJRckhtMGtUeTM3enM1WDVpM1lzNzRzTVAza1BLMjRKekJMSkZTWFhWZ1dMSm5tbjRTblczX0x4TDdyMlhkdnpQakpOTThEUkhhYXJXRlhqdmpaMXhBaWo5a01B?oc=5"
     },
     {
-     "outlet": "News18",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUzBNOFpkV1JaVmkyaUhDS05NZmJxbVJQanljWW1fbThodzRLY3kycVNsdEF5SGpWTTU5d2RfVlo1MUVxbHE1TzlaYXJKQkFTQkM0LXpJM1dGM0FOLXNuZV9rTTdtTGNmRnRrU3VDVnJnY0tJakstbDhYUFpzTy1WYzljTFluVTdGVjhITnVva3NKTHQ2aG53VUJWWUdpMEF4ZUpYaW9VQ3I0RWNMWHhRMmY5V1N5WmV4NmZPVnZlaVVKQWpySkJVaXlQcWdBUVE4ZkRhaFBTNE5LZVVOVjdsTFZIS3d2SUlydHJRU283Y19TZXJvZFdyckRfS1JreEZoNXdGR9IBigJBVV95cUxONlBLcGstUE9mdi1DcnFLa0JDUGdXeTJmbTdMZm4xaDhnUklscjN6UEhJQVNVeWhjblpRbUVtTGxIcU5qQmF4U3hIWmRiaHBqZ3IxN0FLQk41bV9iUFh2alVmN1BJY2hpRXIzTlVKX1g5RnNpLXBjdDdQU0NHQ3NOME1Xb0Iwcjl6Zkk1TW5tWm10UXFNRklhSEY1M1RRcS1Nd1VmYmZzVy16UmgwOFdZYlRWZHBlNjl6LTMzNUR5Z3UxbVdvUjhLV0l0YWlyX2c2SkVpV0R1dUQ5UDhKQ21GOXlpR0dqYm5UbFhVUG92SVVFUXk3YXBaTU94ZHV3YXo5dlZTUG16Uldzdw?oc=5"
+     "outlet": "Mathrubhumi English",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGQtUmFLOVJPY0hyd1FyeWpSMlNQZkFJbWQwY3JrdGlhZU9TUHZjTkpsYVREam1ySUlsM3pFMFluUGR0NENtUm85UG5LOXJtUjhnOC1nMTVxOWUwZmR2RDAzdEozdmZLQ0pYS3RBejFucDhET3E2TlJmMWtEVG5FMXhnbnBOQUlGNkZxdkFjR1k0Sl9MVnY5dEE1N0UwTkdjNFNUamwxUkIyRm1RY1F0OTY5WlFOaHlacGfSAb8BQVVfeXFMUHFUeW01c2xoa3c4UkR3ZXBpcUp2eGJIRHVHZ2RiUnZmWGJma0xqUFQ3MFlmazlrNzFNWUZKQVhRSjE2YUhpR0M4bDRiZmttZ3hCSnhXNkpBSDlEeGVRVlVTUjVwWVBPa1lYcUdxSmJkSG1uRGI4SHJ2bjJKVlJ1WDAtXzdIMmpnT1RxSDB6OWc4OE1qYnp0ZG9KUloxNzVQUV9MZ01tMUJoRGVqTG4tcUhGZDNmcjBscEttUXkwazg?oc=5"
     }
    ],
-   "published": "2026-12-02T13:20:47+00:00",
+   "published": "2026-12-02T14:26:39+00:00",
    "sensitive": false,
-   "score": 28.95
+   "score": 14.97
   },
   {
    "id": "30a43c10c0",
@@ -2462,7 +2438,7 @@
    ],
    "published": "2026-12-01T08:18:59+00:00",
    "sensitive": false,
-   "score": 2.53
+   "score": 2.46
   },
   {
    "id": "33e4af7b4c",
@@ -2498,7 +2474,7 @@
    ],
    "published": "2026-12-01T17:34:00+00:00",
    "sensitive": false,
-   "score": 13.3
+   "score": 13.23
   },
   {
    "id": "92783671c0",
@@ -2534,7 +2510,7 @@
    ],
    "published": "2026-12-01T16:28:09+00:00",
    "sensitive": false,
-   "score": 13.21
+   "score": 13.14
   },
   {
    "id": "db61f584f3",
@@ -2562,7 +2538,7 @@
    ],
    "published": "2026-12-02T12:06:45+00:00",
    "sensitive": false,
-   "score": 6.85
+   "score": 6.77
   },
   {
    "id": "beaaef7149",
@@ -2590,7 +2566,7 @@
    ],
    "published": "2026-12-01T13:49:35+00:00",
    "sensitive": false,
-   "score": 4.99
+   "score": 4.92
   },
   {
    "id": "92c1c22a72",
@@ -2614,13 +2590,13 @@
    ],
    "published": "2026-12-02T13:02:00+00:00",
    "sensitive": false,
-   "score": 4.92
+   "score": 4.85
   },
   {
-   "id": "c18d424051",
+   "id": "75b3395491",
    "topic": "ipos",
    "kicker": "IPOs",
-   "headline": "Monomark Engineering (India) IPO Subscription Status Day 1: Issue Subscribed 8.06 Times",
+   "headline": "Monomark Engineering (India) IPO Subscription Status: 8.06x Day 1",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -2628,7 +2604,7 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "HDFC Sky, The Financial Express (2 Dec, 5:19 PM IST)",
+   "source": "HDFC Sky, The Financial Express, Univest (2 Dec, 5:19 PM IST)",
    "label": "multi",
    "sources": [
     {
@@ -2638,39 +2614,15 @@
     {
      "outlet": "The Financial Express",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeTdyZlJKTmtjWURTUVkxOXotd2RhRVg3VUp6YndlRnAtRFJDS0hQeHFleTRjLW5aTkU4dW9TN2FHU3JYbDY4eWgxY05fakNmM2lyNnRxTm5vQWl3UjJXaHBjczRlWjF2Yl91UkZoMW1QMzFYWC1fdkMzN0NsUHdsVjdrSV9BeFZWS2pZNFQ5VEhHd1U3VDJEdms2a1J2TUdKV0dDdU5CLVRicTJrRnZTeEVMTUxQbGo4NUhMbjQzMzE3VDV1UmJfeUxIVmgtbnFMTGRJ0gHaAUFVX3lxTE1VbkU3bldtWXVFaVFqSkZtazE5cDI1cU1sLXd2OHNMMFB6V01SeDJTMHBvMVRYc2lSQ2ZnNmVWTlRUeE9qdVBvUXlEalU2M2U4Z0NBZFpTRk95cFExSVJ2RFYxYkM2MURURUIyelh6V0ZuVW5hb08xdTBzSXZWUmlya2dWRUp5XzFVemlJaVd0SU51SmtIbHlSTHpBRVZmaXZUSTk2TjRmLXl2OWotdkJmLXdLMEhfbDJ0ZVpDUjhmbWNWN2xFQWx4ZGxlUWVKVGNVZmlRM0N5UWlR?oc=5"
+    },
+    {
+     "outlet": "Univest",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTU9mSVd1ampiVFkxbTBBZjBKM1JYdDBKNS03Q2ZtNW5CWkFYMTkxQThwQThsT1NjSUtpT0Vzb1Zick1CZnpNTkNRbUVtVFlzVjdubTIwclM1ZUg3NFR6ZXh6VG1VTkdJaEhXeHhodmRIMVBENnVFUTdZRV9MMVBUZ0M4YURhcklvTG9hOWk1NzNtRHNOQ3pfQ3lZOTYwVG1JQ3ZUUWJYZw?oc=5"
     }
    ],
    "published": "2026-12-02T11:49:03+00:00",
    "sensitive": false,
-   "score": 6.82
-  },
-  {
-   "id": "bcd6153d89",
-   "topic": "ipos",
-   "kicker": "IPOs",
-   "headline": "Swara Baby Products IPO Subscription Status: Subscribed 0.18x",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "HDFC Sky, Kotak Neo (2 Dec, 5:17 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "HDFC Sky",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Cc2VGdlpMZ3UxVGVJSFEzWEZNWmgxVVRHTDVTU2ZNUmc2MjNFN0M5ZkFlc2RZeTZIOUNWZXhIZWR3UXc0T2JpRG1sMG8tRXVTTXoxSndOS1NJdUt2eVgzUDBBek5PNDBtdW1vUk16RVJLbHlDM3NfeGZ6dWhyeXc?oc=5"
-    },
-    {
-     "outlet": "Kotak Neo",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPal9UQ1RLUVBROV9JendnVy1PQnQ3c3dJbGlqVWlxZ1pOOGkzbWFqZUIyRU01TE0zeE1fbWRKbzBIM2R4UUZENWgzXzl6OUlPZUgzZUZ1T0ZkQUd3S2RsUTZPdWY4R09UeDlMak1lTVdCcHp5d0pOY2lrYmdBcGZvYWx6S01xZw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T11:47:08+00:00",
-   "sensitive": false,
-   "score": 6.82
+   "score": 8.75
   },
   {
    "id": "c6ad564fed",
@@ -2684,12 +2636,16 @@
    "deck": "The ₹175.50 crore Monomark Engineering IPO is exclusively a fresh issuance of 2.70 crore shares, with no offer for sale (OFS) component, according to the red herring prospectus (RHP).",
    "type": "",
    "details": {},
-   "source": "Upstox, India Infoline (2 Dec, 9:11 AM IST)",
+   "source": "Upstox, Dailyhunt, India Infoline (2 Dec, 9:11 AM IST)",
    "label": "multi",
    "sources": [
     {
      "outlet": "Upstox",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWg5Slp4eWpvVmV3cHdBMDlaTVkzbmNHVGhqMVdRbzRqZUdJVlVteVZuaF9HV0dKNHdZcS1aZENDd1F1M3lVdmNjeUpGN0xEV1R0TTVhSllCemlOYjlZYXFfeHBYT1BmRHNCSlN1aFdORW1rMnVuR3FYOEk0ei14MGlaaEtTVXgtcUVvcnlEaTlIQ3hkRjdtb25rSjV6Nk9IVmtMVWVSZW9IODZkVUdmMXZLdWpLTWE2RUNlek42RmdUZzNkUzYxRV84dHp5NWxIYXlUSThzQUNjS2NwRHg4?oc=5"
+    },
+    {
+     "outlet": "Dailyhunt",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNV21FWWd3M2F6ZG01ams5WVBXdVA4bEE2b0d4dUtMTk92cFhIQW5wcTZvcjhiS29oQXc5VzJiSWROc0NrSkNpR04yVW9rRnhZdFFESnFnZkFvRDVTelpFZkZ3Q3hwMS1LZjR1YW5mTVhfOWN0TXBWNHdMQXJLcWJVZ1ZYOE41OXdiU2lGbGRnMTRsWGdWeVFqLWpUNDFJamJVSENjQTdWZmFxd01RVzRFbnpvZi1qcXY1X2kwVF91bHhhcU9CME02dnN4aEpPbmJ4MEdaeEZEVzJRX05tSG5PTkstVE9QLUVMNGYtM1VfSzVBeFhpbnl2aVJ1YzdtLXloSjJzRm5R?oc=5"
     },
     {
      "outlet": "India Infoline",
@@ -2698,37 +2654,41 @@
    ],
    "published": "2026-12-02T03:41:44+00:00",
    "sensitive": false,
-   "score": 6.14
+   "score": 8.07
   },
   {
-   "id": "b3dfecf95a",
+   "id": "586883b525",
    "topic": "ipos",
    "kicker": "IPOs",
-   "headline": "Yogiraj Powertech Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+   "headline": "Swara Baby Products IPO subscribed 3% so far on opening day; should you subscribe?",
    "sub": "",
-   "card": "Read the full report at the source.",
+   "card": "Swara Baby Products IPO seeks to raise ₹799.88 crore via fresh issuance of 4.50 crore shares totalling ₹499.88 crore and an offer for sale (OFS) of ₹300 crore by promoters Brainbees Solutions and…",
    "full": [],
    "why": "",
-   "deck": "",
+   "deck": "Swara Baby Products IPO seeks to raise ₹799.88 crore via fresh issuance of 4.50 crore shares totalling ₹499.88 crore and an offer for sale (OFS) of ₹300 crore by promoters Brainbees Solutions and Anadya Bon Merchari LLP.",
    "type": "",
    "details": {},
-   "source": "Moneycontrol.com (2 Dec, 3:17 PM IST)",
-   "label": "single",
+   "source": "Moneycontrol.com, Upstox (2 Dec, 12:24 PM IST)",
+   "label": "multi",
    "sources": [
     {
      "outlet": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ocE9LU3VOM2oyclNXbHFMTmZkN2RRczRxdzhXRmpXVkZZdjh1dnBLMms3UVBEMHlFZFBxbGZMc2EydjRMemU3MGJwV3dYc1ZNTzZ6VFEtRE1JemJnODZPVHY0NHlBSVdTNUFYTzhKSWUzbEtCaGlz?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbk1OeGZ1bEFhUDdZZGtBX2h5RldUN3UxcmZ3RlREX28xVGt4bG1MOGo3Rlo3Uk9TeUNfaFl5N1VkdHNvVkZEbFRzUkoyM1VoTHhpNzZQX2JHRnRldnhsTUxIYkpJOHI0dGNEZW9FNEFPak53STUwZzg5QTNZdFBFTmUtQzcwNXFlaDd3dUgzbnJZSmphUlN0NmJjd3hYd3RfbjVJb0xXcHhDUTVXZ1otY09iMDIwRjF0RDQ0elN1Rkp3ZjFDZjdLYkZnLUV4R3ZzQnVXa0l2Z9IB3AFBVV95cUxPSUJHRHBhbmpfZ1c2eUhZNC1qM3NQY3FZNHhuN2FiVmFDQjh4Znpmc0lNdE5EZjI1bWtJR08xN0ItVmxqWjJJSkNJVFduWDhOQUlnaVluUHNvMFNqNHVnUVNGa0lDWm4zUktBNS1PWV9odjBBd2RoZWNGZ19CR2VFOGdIa283RDRqd0N2OUZ2bnlBbkIySHBIYzZ5VDJzRUJjOG8yRk1yeVVLeXp2SktoQ01NVkZlYkd0bjd4bkFqTWEzZ18tN3VCY2dSVVdaX1ZKTnAyMzhQVW8yaGZC?oc=5"
+    },
+    {
+     "outlet": "Upstox",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc25PR3VZUXI1cVRYc2hZMDNCbWNKUDNmWVc4SHJNNjdLTlNvZkM0THVRNU43MVVtZnFRZ3lZd29vWXItQldRU1d0TzNUN1Y4VUZCTURKMUdIYTRGS2x5c0Uya0ZDSVk4c1BNcEJ0Rl9hRXB5RGlkSkhxZkhyTFFYdlp2aEhXY19keE9ZZDhyaTNLR2hwbXBzWjZXN0FKcTNtazRaUEQyOWpiOU5hVm1KTDBfbGtfNHNPQXN5S3VldWhsSzJmcldrVWotUmljdE1GajF5bWhPeTFlZDBCV1E?oc=5"
     }
    ],
-   "published": "2026-12-02T09:47:26+00:00",
+   "published": "2026-12-02T06:54:42+00:00",
    "sensitive": false,
-   "score": 4.65
+   "score": 6.34
   },
   {
-   "id": "56ead2c476",
+   "id": "b16ad59c0f",
    "topic": "ipos",
    "kicker": "IPOs",
-   "headline": "Cloud Interiors IPO: IPO dates set for December 2026; financial details pending",
+   "headline": "Airpro Technology IPO subscription status: over 1.6x on closing day, price ₹99",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -2736,17 +2696,49 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "scanx.trade (2 Dec, 1:01 PM IST)",
-   "label": "single",
+   "source": "Business Upturn, HDFC Sky (1 Dec, 6:31 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVUZNOGNKbEJ5VTNkQm13dFVCcV9PVzc2XzZEdElrRTdRWjFqZ283UUxrLWp1NDdHY3dPcGlrUXJsdmI5bTdMZXBCTk9PMjdjLV9Vd01EVkgtZDNiVnJwdWxwRnUyTFR0U3d5STcwNjBGVjd3akUwNlJueTdiNjkwdTdoQkxJOXlCdzNHZkZpR2ZUVnhiLUpwVzIwbkZyREZWWTh3eEdmVGEtNFRPNXFhNW5zWXBCYkM5ZnV3YmF2cS0tUFdVTTFiM0wtbm5Cdklx?oc=5"
+    },
+    {
+     "outlet": "HDFC Sky",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEJ5RGNiNXN0eEJEbWZmemp3RjZRRFVZV1dNUGpiSE5ocEFmSkNrT3FqMHJHV3lkQ09ZMmltd2paY2lKQWRHSkprckxXc0kydGc4VnkzQVpSYXoyaTFxTGR3RFRyUDNmNFpuYjFvdVQ3aHgwcFRKR285MS0zU0lBRUlxUUI?oc=5"
+    }
+   ],
+   "published": "2026-12-01T13:01:17+00:00",
+   "sensitive": false,
+   "score": 4.85
+  },
+  {
+   "id": "3460550a32",
+   "topic": "ipos",
+   "kicker": "IPOs",
+   "headline": "Foodlink F&B Holdings IPO Day 2: Subscribed 1.47x; Retail demand surges to 3.95x",
+   "sub": "",
+   "card": "Read the full report at the source.",
+   "full": [],
+   "why": "",
+   "deck": "",
+   "type": "",
+   "details": {},
+   "source": "scanx.trade, ET HospitalityWorld (1 Dec, 6:26 PM IST)",
+   "label": "multi",
    "sources": [
     {
      "outlet": "scanx.trade",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYkxCQ0tFeC1peXd0YlF6NUFwVnhtc0c0REJIcDJBTVdxU3BpYWhKWGNWVTBrVUp0X1dpS2lOdzMycVFsNlhON1U4TWZMbmVid0RFVmZlOEJFMkJHdU5rYzhJRjAtVl9WYWEzSG96V2xrMllMV0pSRFNobTJUMlZXdmw5TTN6WVJLSktmZlFhWG42VHZTLXpWVmdTZE14SVBhZWxONnNvZWtlOUtXUENMSXltZFNkTkdWdGtWUkgyNDYxUHhjMlRuRVdtZHR2ODFXSlQwaVdB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnBUaUJ1SVZJWFhocXQyLUhiY0lUVnNFVTdwZWRGbzlDcl96c245ay13YndsWDIwTGF0dXBmNlNwWWF2V2dOSzQ0WmtTTGRRRnhibmJvdThiYjQwSXVwclV2Zm11QVR5Z1FLcUxUZV9adXhzOFgzdXNRUGJ0N19TR0hQOXZLbXJ5bnI1cnpzS3VweUl1c0JjUVgxb0hCV29TdHQ4a0I3TDNoOWVEUEtzQnRUa0dRd0ZiYlRiem1odVNCWGFoOWxDTzh1R0tIeEV0VVN2TTQwNXNBdw?oc=5"
+    },
+    {
+     "outlet": "ET HospitalityWorld",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUZjMWFHcW1zVHozaGxnM0Q5b0hkSjZJYU1MN1hpWk5zcW50ZjJwbzhUaDRiang3cG1KTGJKcVZuYlJUTnVlU1dBZWMxeXdEcEdabVpBOWgyanZDRTJYeHdRendQRGlRNlFQS05tVGJOSEJQc0dEVEpkMkZOMW9pYmdvUm9VLTdwVzZ6SHphZHlhT0dSaWtRaFdSeVVzeV9KcWZpX1p1VXI4SF8xXzdfU3JZS2wxNndoaVpsTVJpTVE0ZVhKZV9pOUxGbXbSAdIBQVVfeXFMT1AtSzVJdUQxbW5KZUl5TXplbUd3UlByWDUzQUZaZTdYUmtVQ1lkU0JHSXF0OHpFanBXSm1HbW9BejRoZmxLM2NaNmQwUXJzcDBRZDA5UXVZbGZCQ2Ytakh6NDQ1SmVWcDlOVnk4WjYwdi1wMTJkckJXSEFWNjA3SkY2d084Ym1kU3RHRWRTcWZRQ1U1R3ZqWkc4YUVIZWhiSExwOHNuTWtmYjlVQVFGLS1xRmF5TEotTkE4S3ZIVi05cG1GV2VXWTBwdWRPcmZkc3pR?oc=5"
     }
    ],
-   "published": "2026-12-02T07:31:23+00:00",
+   "published": "2026-12-01T12:56:50+00:00",
    "sensitive": false,
-   "score": 4.46
+   "score": 4.84
   },
   {
    "id": "1d3ae9158e",
@@ -2778,7 +2770,7 @@
    ],
    "published": "2026-12-02T05:30:00+00:00",
    "sensitive": false,
-   "score": 8.29
+   "score": 8.22
   },
   {
    "id": "8134f59e49",
@@ -2810,7 +2802,7 @@
    ],
    "published": "2026-12-02T04:41:17+00:00",
    "sensitive": false,
-   "score": 8.23
+   "score": 8.16
   },
   {
    "id": "c399d25535",
@@ -2834,7 +2826,7 @@
    ],
    "published": "2026-12-02T10:23:03+00:00",
    "sensitive": false,
-   "score": 4.7
+   "score": 4.63
   },
   {
    "id": "a663a26da1",
@@ -2870,7 +2862,43 @@
    ],
    "published": "2026-12-02T08:40:13+00:00",
    "sensitive": false,
-   "score": 14.56
+   "score": 14.49
+  },
+  {
+   "id": "041d4bcbea",
+   "topic": "movies",
+   "kicker": "Movies",
+   "headline": "Ranveer Singh’s Dhurandhar 2 Leads India Box Office 2026",
+   "sub": "",
+   "card": "Ranveer Singh’s Dhurandhar: The Revenge continues to lead India net collections in 2026 despite Ramayana’s massive box-office run.",
+   "full": [],
+   "why": "",
+   "deck": "Ranveer Singh’s Dhurandhar: The Revenge continues to lead India net collections in 2026 despite Ramayana’s massive box-office run.",
+   "type": "box_office",
+   "details": {},
+   "source": "The Filmy Charcha, Koimoi, FlipItMoney, IMDb (2 Dec, 7:23 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "The Filmy Charcha",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanQ3NV9LVjA1VWZHbHV3M1BFNkJUOGZwWkM1bVJvRWR5V3l0RHRIdGRCdmhCNjd2SkRLTTlQRl81b201allOWFVNRERVNHhxdk5TakdDcW45ckF3TTBzQUlkZ0hTNXBSeDFzT05TTTNyRFdtTmxqSjZQdlNiZVY4NjFyYkN4bTIybmxmeWRrNEFON0NyMF9zMnFtY3BoN1lBWTlvaQ?oc=5"
+    },
+    {
+     "outlet": "Koimoi",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT1pIRE5NaUpJRW5mSUxRMkhnbVBUY2VWcU9Wd3NyN2xvY0ctWi1BVEtoRkF2bTYwdGYySU1NWjV0ak5YNTZ4S3pzZGpuRHUxdkJlcFREQW4tM0g2Wk9rYi1XOVZEaU5USC1fa24ta3VDYTB5RnRVNkNMRTRDcFptT1JkUkFybF9pX0tKTUdBZzNxWG8zQzFid1gyNUthVDVfNF9Lcm1ibUhubWVLd0Q3ZTlnMFdUR09SWW9BbEZ4Zkx6WGFTMF8tUU1faFNId0JleXNpdw?oc=5"
+    },
+    {
+     "outlet": "FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGM2QU5wRGYwYXdjVDNsb1d3aXNRbUx1RVByZnVGa3VWbVh4bnNfd3dhYktmbjRReTNqZ1U3NlhyNlY3dDhvamdEa0g2ZkxreGE5d0QzX0NyUmFIRUFodjI4X05LODJLSlRnWlhvWTRZUkM3RmJVUWhBU2tsMzVDc0ZKbWs1Y1VEY2tpMUJrMGppSVVOMEZOOEpGNWZZT28?oc=5"
+    },
+    {
+     "outlet": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnbi05ZGZPVjhHVTdYVjBIcXFfMVRISUZQXzNrU0FGWXhlR0tVZS1HY0lIUTcyaUs5WlFTNE5Zc1Z1TFZLUzR1aWppLVdOb29rWnVTcFFUZEhncFZEc28zMmNXMVRZY3FlMXVj?oc=5"
+    }
+   ],
+   "published": "2026-12-02T13:53:47+00:00",
+   "sensitive": false,
+   "score": 12.92
   },
   {
    "id": "d3a744f3d0",
@@ -2902,7 +2930,7 @@
    ],
    "published": "2026-12-02T11:55:43+00:00",
    "sensitive": false,
-   "score": 8.83
+   "score": 8.76
   },
   {
    "id": "3e6e3bc2f7",
@@ -2934,39 +2962,7 @@
    ],
    "published": "2026-12-02T09:24:12+00:00",
    "sensitive": false,
-   "score": 8.62
-  },
-  {
-   "id": "2f27b0e7b4",
-   "topic": "movies",
-   "kicker": "Movies",
-   "headline": "2026 Box Office Bids Grand Farewell With Hits Like ‘Vrushakarma’ and ‘Dada’",
-   "sub": "",
-   "card": "December 2026 offers a packed movie lineup with major Telugu releases like Vrushakarma, Alcohol, Dada, and King 100, as well as Bollywood titles Matrubhoomi and",
-   "full": [],
-   "why": "",
-   "deck": "December 2026 offers a packed movie lineup with major Telugu releases like Vrushakarma, Alcohol, Dada, and King 100, as well as Bollywood titles Matrubhoomi and",
-   "type": "box_office",
-   "details": {},
-   "source": "FlipItMoney, IMDb, Koimoi (2 Dec, 2:21 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "FlipItMoney",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGM2QU5wRGYwYXdjVDNsb1d3aXNRbUx1RVByZnVGa3VWbVh4bnNfd3dhYktmbjRReTNqZ1U3NlhyNlY3dDhvamdEa0g2ZkxreGE5d0QzX0NyUmFIRUFodjI4X05LODJLSlRnWlhvWTRZUkM3RmJVUWhBU2tsMzVDc0ZKbWs1Y1VEY2tpMUJrMGppSVVOMEZOOEpGNWZZT28?oc=5"
-    },
-    {
-     "outlet": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnbi05ZGZPVjhHVTdYVjBIcXFfMVRISUZQXzNrU0FGWXhlR0tVZS1HY0lIUTcyaUs5WlFTNE5Zc1Z1TFZLUzR1aWppLVdOb29rWnVTcFFUZEhncFZEc28zMmNXMVRZY3FlMXVj?oc=5"
-    },
-    {
-     "outlet": "Koimoi",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGc2S3FXZVRlWDJ0cTgwUmowVlJBTHV1VlZjdDhvQ3J6b2VNS0syUHBGTVZFTEtieHhVV193dlJDcHY1Q3hFeHMzWXNyeWZkSURXbjdnWk5fLTJBeDQtWmlZVGE0LUZfUDdrSXA3N3JxX3RONzg4QU8wVXdLT1ZRRDFUV1BzVEJydXBXQXJTbw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T08:51:58+00:00",
-   "sensitive": false,
-   "score": 8.58
+   "score": 8.55
   },
   {
    "id": "c0eafd0b14",
@@ -2998,7 +2994,7 @@
    ],
    "published": "2026-12-02T07:18:20+00:00",
    "sensitive": false,
-   "score": 8.45
+   "score": 8.37
   },
   {
    "id": "462e5ce540",
@@ -3006,22 +3002,18 @@
    "kicker": "Music",
    "headline": "Arijit Singh tops Amazon Music's most-streamed artists list in India, ‘Dhurandhar’ leads album charts",
    "sub": "",
-   "card": "Arijit Singh has been named India’s most-streamed artist on Amazon Music for 2026, while the album Dhurandhar claimed the top spot",
+   "card": "Arijit Singh becomes India's most-streamed artist on Amazon Music in 2026, while Dhurandhar tops the platform's most-streamed album list.",
    "full": [],
    "why": "",
-   "deck": "Arijit Singh has been named India’s most-streamed artist on Amazon Music for 2026, while the album Dhurandhar claimed the top spot",
+   "deck": "Arijit Singh becomes India's most-streamed artist on Amazon Music in 2026, while Dhurandhar tops the platform's most-streamed album list.",
    "type": "",
    "details": {},
-   "source": "bdnews24.com, English Bombay Samachar, ETV Bharat, NDTV (2 Dec, 1:48 PM IST)",
+   "source": "bdnews24.com, ETV Bharat, NDTV (2 Dec, 1:48 PM IST)",
    "label": "multi",
    "sources": [
     {
      "outlet": "bdnews24.com",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zWG9Hdm1sZUJlLU1ZVmlscjgwTGtHdExCMlFueGVubHNMM3ppNHU4VVI1U0wtRzhRNklKaDFYbWNLQTdSWXJxczBzSjU4OWNhOVJ1MThtWGs?oc=5"
-    },
-    {
-     "outlet": "English Bombay Samachar",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWUNhczVJeGtVTEJ6NDFpWU5YYm5hdXRteEcyM1hjdW9TRmFmV0VYTF8wQzdBSm5Hc1pyQVktYnJ2Y3VuT2RYS21SOGs2cHU1ck1Ydjl2ZkFYTXB2ZnJuLW9oNzJOWUQ1TlFVYXRHdUZfSi0xajUzeExZczQwdExuLUdQRHpXSms?oc=5"
     },
     {
      "outlet": "ETV Bharat",
@@ -3034,7 +3026,7 @@
    ],
    "published": "2026-12-02T08:18:00+00:00",
    "sensitive": false,
-   "score": 10.53
+   "score": 8.46
   },
   {
    "id": "1c04493c0b",
@@ -3058,7 +3050,7 @@
    ],
    "published": "2026-12-02T13:00:01+00:00",
    "sensitive": false,
-   "score": 4.92
+   "score": 4.85
   },
   {
    "id": "d00b574ac8",
@@ -3082,7 +3074,7 @@
    ],
    "published": "2026-12-02T10:00:16+00:00",
    "sensitive": false,
-   "score": 4.67
+   "score": 4.6
   },
   {
    "id": "28eb3dac28",
@@ -3106,13 +3098,13 @@
    ],
    "published": "2026-12-02T07:56:01+00:00",
    "sensitive": false,
-   "score": 4.5
+   "score": 4.43
   },
   {
-   "id": "5090261aa9",
+   "id": "5b2a43919c",
    "topic": "music",
    "kicker": "Music",
-   "headline": "Polish jazz band Tomasz Chyła Quintet to tour eight Indian cities",
+   "headline": "Diljit Dosanjhs Bengaluru concert: BookMyShow gets notice over songs and childs onstage interaction​",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -3120,17 +3112,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "The Hindu (2 Dec, 11:14 AM IST)",
+   "source": "mirchi.in (2 Dec, 12:14 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT0xqWHpxTmMyR2pxeklralJGSXNxb0NOSXpybnJpQWVWNjJiQjNXUkRmVE9FYUliRUE0d3FjVnp6UW93TFpIUUxCM1pEdTd4UGhpS21PNGdyOV9mcU1yRW93MUEycGREWWNxdVRySk5LSzFVR3IxTWg2azRzdXRDa0hRcktoSmo5cmVudm1HLWxJVWRPNjZScmZuX3Q5NFJlc3BrbXB2QmlJOGJNU1d4RWZZTUI3Z2l5MHc5bTN6NHVMd2dUSlRFVDJ30gHQAUFVX3lxTE9jMkYxZ0NYQWM2UnF0a2Z2allmZ3E5N19TNlU2YndJWlprMHY1V1dwMVdsSnJfT1ZReFA4U1FKejlLZG9MS1p3cS1jaXNYRkIzVlltT20xaUNsTzNRdU5nYkZpVVFkdFB4cXpLTzBOZ2p2Z0ZvdTVGbXJkT0JLM0ZTU0JSNkFwQWpCeFJZNEs2ejdXdDFSUUxuZzJucTZJNlh2Z2VfWDhRRVNQZTFRaXJkdWp6TUNpMGo4YV9aakw0bUJQdm1PdEtxTzdOZjdSeWI?oc=5"
+     "outlet": "mirchi.in",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUZwYzZ4bC1DWWE1dTF3ZGxUNVdhejFja0tUc2Jzd2liRTBqeHJOVGYzVnlvaWloS254SS0wVmU4UTJfOFAtUHItLWwwVTdrd0NEMnlzRTJYZnpVMnVnbWNwWUp5VU9QanZwWWFublZjWElhbm5lbjhmZjRGNExaUkNMOUVUdkxMWXZuaVdyVFdobzJRN1FXWDdRa0NOZ1hoRGxKblpaRk1fMV9vVnViWVJCRWtPbDVUamZkV2lJcTVub1IwUUstVXZ5Qk0yVkxPaG9QNjZwU0ZseUhI?oc=5"
     }
    ],
-   "published": "2026-12-02T05:44:26+00:00",
+   "published": "2026-12-02T06:44:39+00:00",
    "sensitive": false,
-   "score": 4.31
+   "score": 4.33
   },
   {
    "id": "4c7a8cc44a",
@@ -3154,7 +3146,7 @@
    ],
    "published": "2026-12-02T08:05:47+00:00",
    "sensitive": false,
-   "score": 4.51
+   "score": 4.44
   },
   {
    "id": "3fa90a8ef6",
@@ -3182,7 +3174,7 @@
    ],
    "published": "2026-12-02T13:34:52+00:00",
    "sensitive": false,
-   "score": 6.97
+   "score": 6.9
   },
   {
    "id": "2473dde8e0",
@@ -3190,10 +3182,10 @@
    "kicker": "Olympics",
    "headline": "Ayushmann Khurrana Teams Up With Mirabai Chanu, Sheetal Devi, Smriti Mandhana For India’s Inaugural Olympic Film",
    "sub": "",
-   "card": "Actor Ayushmann Khurrana joins Mirabai Chanu, Sheetal Devi, and Smriti Mandhana in India's first Olympic film launched in Pune to back the 2036 Olympics bid.",
+   "card": "Union Sports Minister Dr. Mansukh Mandaviya launched the film at Pune’s 100th Fit India Sundays on Cycle, kicking off India’s #IndiaReady4Olympics campaign",
    "full": [],
    "why": "",
-   "deck": "Actor Ayushmann Khurrana joins Mirabai Chanu, Sheetal Devi, and Smriti Mandhana in India's first Olympic film launched in Pune to back the 2036 Olympics bid.",
+   "deck": "Union Sports Minister Dr. Mansukh Mandaviya launched the film at Pune’s 100th Fit India Sundays on Cycle, kicking off India’s #IndiaReady4Olympics campaign",
    "type": "",
    "details": {},
    "source": "Outlook India, News Live, Hindustan Times (1 Dec, 7:06 PM IST)",
@@ -3214,7 +3206,31 @@
    ],
    "published": "2026-12-01T13:36:38+00:00",
    "sensitive": false,
-   "score": 6.97
+   "score": 6.9
+  },
+  {
+   "id": "5ebcab975f",
+   "topic": "olympics",
+   "kicker": "Olympics",
+   "headline": "Gagan Narang Set to Become First Olympic Medallist to Head Indian Olympic Association",
+   "sub": "",
+   "card": "Read the full report at the source.",
+   "full": [],
+   "why": "",
+   "deck": "",
+   "type": "",
+   "details": {},
+   "source": "Revsportz (2 Dec, 6:47 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "Revsportz",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzA1dlFUbmRmY0RRWm5zNk9UY0xxcWRKdEtUaDNUaTlOTHJiYk5lajloU0xHay1VSWhUUW5xaFVpY25jR2ZHTWJJMmlyUW9xTEtpU1JqdklHZkdpYlNRZGY2MFRZVkxOS2pVWWJDeUVNN0RwaDhSbFpqSWVtWEVjREFRakN6Uk5XV1JMeFdhdzVVNldDT0N1bDRzal83UDNSWW9ZQzF5MTVUS1lzQnRLQ0RXRdIBswFBVV95cUxObzA1dlFUbmRmY0RRWm5zNk9UY0xxcWRKdEtUaDNUaTlOTHJiYk5lajloU0xHay1VSWhUUW5xaFVpY25jR2ZHTWJJMmlyUW9xTEtpU1JqdklHZkdpYlNRZGY2MFRZVkxOS2pVWWJDeUVNN0RwaDhSbFpqSWVtWEVjREFRakN6Uk5XV1JMeFdhdzVVNldDT0N1bDRzal83UDNSWW9ZQzF5MTVUS1lzQnRLQ0RXRQ?oc=5"
+    }
+   ],
+   "published": "2026-12-02T13:17:21+00:00",
+   "sensitive": false,
+   "score": 4.87
   },
   {
    "id": "d27f306c99",
@@ -3222,13 +3238,13 @@
    "kicker": "Olympics",
    "headline": "50,000 Cyclists, 100 Olympians And One Dream: India Takes A Step Towards 2036 Olympics",
    "sub": "",
-   "card": "More than 50,000 cyclists and 100 Olympians gathered in Pune for the 100th Fit India Sundays on Cycle, celebrating Indias fitness movement and 2036 Olympic hosting ambitions.",
+   "card": "Read the full report at the source.",
    "full": [],
    "why": "",
-   "deck": "More than 50,000 cyclists and 100 Olympians gathered in Pune for the 100th Fit India Sundays on Cycle, celebrating Indias fitness movement and 2036 Olympic hosting ambitions.",
+   "deck": "",
    "type": "",
    "details": {},
-   "source": "myKhel, EventFAQs, The Shillong Times (1 Dec, 3:36 PM IST)",
+   "source": "myKhel, EventFAQs (1 Dec, 3:36 PM IST)",
    "label": "multi",
    "sources": [
     {
@@ -3238,15 +3254,11 @@
     {
      "outlet": "EventFAQs",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2Jmbzc2eEpUOF9BYmxxR1phblhoV1dzTzVIb0k4RTZaTjJ5WUFUYnhTaE5qNXZDNzJGTUxNRmstN2ZxOFJDNElCUHRLQ1loSUljRG9WMUJBczMxamUwMmtfZU4xanBLUm1YX2h6Y0ZyVGhLaXViRDRjVFpCYktXa3Z5STBoUXFaNE5ZWkdnWm1LTUQtYVowNE5NaGxtaUQtY2JYaHg5eDdIc1pWNTc1YldEcXc5YURQeVlKUks4WnNzdmFXLUF2Nno2M0ZiYmx0Z2c?oc=5"
-    },
-    {
-     "outlet": "The Shillong Times",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHZqVzRvSUIyb3hKeDFmZGFEWjh6RmdOV0Ixd1BmRUFuVHRkZ2ptX3hrVWliQzRoSzhXY1U3aTNGQVMtYnRyamZGbWxoNWpna3Vkb0N3UkRwUHFQV1JTbm00cS1ibXZjZENLTlIxcGJZV3FJbzAzNmdoTENxY1YzelpwUWhOU2hDVHJ4dHRXV0FmNWdITTZnYjI1bThFNmI1V1F5Y2MwWlhFdlBMdmpHOA?oc=5"
     }
    ],
    "published": "2026-12-01T10:06:59+00:00",
    "sensitive": false,
-   "score": 6.68
+   "score": 4.61
   },
   {
    "id": "8bcf03f801",
@@ -3260,41 +3272,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "pib.gov.in (2 Dec, 7:45 AM IST)",
+   "source": "www.pib.gov.in (2 Dec, 7:45 AM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "pib.gov.in",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkXzhGbHNuYUU3R1BveWNfYUF4TDY5alMtVlhybmFPZEpDTFNGSG1SdjY2LTVWMkp6QkltRXh6ZVV0Yy1GV2J6WHRzcjZKdVJvT3g4Z0tvcFRXMDdfc25BNmZtSHlRVXNtUE1r?oc=5"
+     "outlet": "www.pib.gov.in",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Z3E4aTJ0dnRvSW0tOHI5b3lGd0FNdkZNTDdhQ0lvZ2U4MzY4c1pyTlNEbDJYRTVES0VlWEhNN0w4RVZCMWl0OC1kODRVYzRlNUF0UDI0czVpaWJjUHZ2OG8xck1YVjQ2UWRDeGJqdC0?oc=5"
     }
    ],
    "published": "2026-12-02T02:15:00+00:00",
    "sensitive": false,
-   "score": 4.02
-  },
-  {
-   "id": "32721e4622",
-   "topic": "olympics",
-   "kicker": "Olympics",
-   "headline": "Olympic champion Doug Gjertsen dies at 59 after cancer battle, leaving behind remarkable coaching legacy",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "The Times of India (2 Dec, 12:00 AM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMTlOWXRhamNGZTNscERLRk5Ebk9kYV9RYlRnVmxMc3J5MEZtbjg1M1lidTJwcVB3QWgway16MVIzYU0zT2E0eW42YWNLNjdhbGpDYmpONVRxNnMtRjdyVVptMm9OdHZaQ3dmSTgwbnpNeG5SM3prYWlZOE5HZGV0YlBmNWxJUDJ1WFhlU2g3NUN3a3BPS3hvZkU5RGdZTzUtV1J0RDdxX2ExVExicHAtVHpXUU9HVTNhMXlqd3lWTHdOZ2RYTVpoN3FKMkRXY1lIcG51bFBSYTNUX0Qta2VwYUNfNFpWMUpiQm1HTm8tTTRrc3l1WWx4dklpUnRTY3gyQk9ENU8ybUJkZkRSQTBySUgtemp4LThtZW1VWmJ30gGjAkFVX3lxTE1OZ2NxU1JUcGF6NDRPeHZXRmxqLXUtSnVWNGpmY2VOZzJWNzBHZkpuVWw2T1RBVkN3Um5KSzNmd3RrWkhpYVhZTE9MUGNfUDI4dl9ESjlxVGdQUEU5V1R3X0JSMTBtUlliUlMxY0tMWEE5cnhFdzllRkpCWFczNEs4T3ZaMHdLbklUSnZwMVA5d3lTYWJGOWh6Smp1MXBvUXV1Vy1IUEtoRWdZdkVtMFR2bVhJemNxZEVQR2FoZUJyamJrVURXelk1YVNSTlkta1FfdjNOSzFra0tqRjBFcTlKUVlEMGhvQk81WmRtVC0zcGZXMTBKYTJsUWxOYkRzNGZ5TGhyUV9kM05rUUlvY0tCeUV1cG5vbzlSejhFYmhEdVpzQQ?oc=5"
-    }
-   ],
-   "published": "2026-12-01T18:30:00+00:00",
-   "sensitive": false,
-   "score": 3.38
+   "score": 3.95
   },
   {
    "id": "aa217a13d3",
@@ -3330,7 +3318,7 @@
    ],
    "published": "2026-12-02T13:30:51+00:00",
    "sensitive": false,
-   "score": 20.96
+   "score": 20.89
   },
   {
    "id": "c1d4d04b75",
@@ -3362,7 +3350,7 @@
    ],
    "published": "2026-12-01T17:18:10+00:00",
    "sensitive": false,
-   "score": 7.28
+   "score": 7.21
   },
   {
    "id": "8a15cdf646",
@@ -3390,7 +3378,7 @@
    ],
    "published": "2026-12-02T02:26:36+00:00",
    "sensitive": false,
-   "score": 6.04
+   "score": 5.97
   },
   {
    "id": "8bb05dc6fe",
@@ -3418,125 +3406,125 @@
    ],
    "published": "2026-12-02T00:57:07+00:00",
    "sensitive": false,
-   "score": 5.92
+   "score": 5.84
   },
   {
-   "id": "fea857115a",
+   "id": "f04044fc68",
    "topic": "ott",
    "kicker": "OTT & Series",
-   "headline": "New OTT Release Movies In Malayalam This Week",
+   "headline": "Scam 2010 OTT Release Date: Hansal Mehta’s New Series to Premiere on Sony LIV on January 15, 2027",
    "sub": "",
-   "card": "Read the full report at the source.",
+   "card": "Hansal Mehta’s Scam 2010, starring Siddharth Bodke, premieres on Sony LIV on January 15, 2027. Check the streaming date, cast and series details.",
    "full": [],
    "why": "",
-   "deck": "",
+   "deck": "Hansal Mehta’s Scam 2010, starring Siddharth Bodke, premieres on Sony LIV on January 15, 2027. Check the streaming date, cast and series details.",
    "type": "ott_release",
    "details": {},
-   "source": "Filmibeat (2 Dec, 5:00 PM IST)",
+   "source": "Kerala TV (2 Dec, 7:46 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "Filmibeat",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5"
+     "outlet": "Kerala TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1laktuOWFhSVZwc2kzMy1JSGdKZDJUeUMzMC1hR0RGbjkzNFNmVVBGdndiOWE1QnRxSXlZTERGOFU4QndvSmRCT1g0UF9seGhteG5TcTBCdG05TVFYS2NyX3BPQjBRZ2liS0lF0gFwQVVfeXFMTzdLUEI5VFNUVW5ORkdiVlFzb3I3YmVMdVEwa2ZiRHRvT0NFaHltQzlqYnhzVWdzcXNycGs5UWw3M09DXzRJSExGX2cwZVJqSTFCUGlqQnVoT0I5UTJ2ZGl1OUpZU2Zld0NyRmhjMThKaw?oc=5"
     }
    ],
-   "published": "2026-12-02T11:30:10+00:00",
+   "published": "2026-12-02T14:16:26+00:00",
    "sensitive": false,
-   "score": 4.79
+   "score": 4.95
   },
   {
-   "id": "eaa5223be3",
+   "id": "a21e9c2075",
    "topic": "policy",
    "kicker": "Policy",
-   "headline": "Couple killed as speeding tipper rams parked goods vehicle on Bengaluru outskirts",
+   "headline": "Special Parliament session on delimitation LIVE: We have arrived at a pivotal moment for women's empowerment, says PM Modi in Rajya Sabha",
    "sub": "",
-   "card": "The couple is survived by two young daughters, and the accident has left the family devastated.",
+   "card": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah…",
    "full": [],
    "why": "",
-   "deck": "The couple is survived by two young daughters, and the accident has left the family devastated.",
+   "deck": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:51 AM IST)",
+   "source": "The Hindu (3 Dec, 1:43 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/couple-killed-as-speeding-tipper-rams-parked-goods-vehicle-on-bengaluru-outskirts/article71768908.ece"
+     "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
     }
    ],
-   "published": "2026-12-02T19:21:13+05:30",
-   "sensitive": true,
-   "score": 4.99
-  },
-  {
-   "id": "5d19035c5c",
-   "topic": "policy",
-   "kicker": "Policy",
-   "headline": "Rajesh Komath takes charge as Kerala Kalamandalam Registrar",
-   "sub": "",
-   "card": "Rajesh Komath has assumed charge as the new Registrar of Kerala Kalamandalam Deemed University",
-   "full": [],
-   "why": "",
-   "deck": "Rajesh Komath has assumed charge as the new Registrar of Kerala Kalamandalam Deemed University",
-   "type": "",
-   "details": {},
-   "source": "The Hindu (3 Dec, 12:50 AM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/rajesh-komath-takes-charge-as-kerala-kalamandalam-registrar/article71769367.ece"
-    }
-   ],
-   "published": "2026-12-02T19:20:45+05:30",
+   "published": "2026-12-02T20:13:32+05:30",
    "sensitive": false,
    "score": 4.99
   },
   {
-   "id": "a16bca94df",
+   "id": "d0195a1c9c",
    "topic": "policy",
    "kicker": "Policy",
-   "headline": "Keralam CM announces mission for lifelong care for persons with disabilities",
+   "headline": "Telangana plans B.A. programme in space technology, commerce and governance from 2027-28",
    "sub": "",
-   "card": "Named CM Kaaval Mission, it is based on a ‘one person, one record, one care plan’ approach. UDID cardholders will be entitled to free travel in KSRTC…",
+   "card": "Six-semester multidisciplinary programme seeks to tap employment opportunities in the emerging space economy; curriculum to cover satellite applications,…",
    "full": [],
    "why": "",
-   "deck": "Named CM Kaaval Mission, it is based on a ‘one person, one record, one care plan’ approach. UDID cardholders will be entitled to free travel in KSRTC Priyadarshini buses",
+   "deck": "Six-semester multidisciplinary programme seeks to tap employment opportunities in the emerging space economy; curriculum to cover satellite applications, artificial intelligence, space law, finance and entrepreneurship",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:49 AM IST)",
+   "source": "The Hindu (3 Dec, 1:42 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-announces-mission-for-lifelong-personalised-care-for-persons-with-disabilities/article71768399.ece"
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-plans-ba-programme-in-space-technology-commerce-and-governance-from-2027-28/article71769210.ece"
     }
    ],
-   "published": "2026-12-02T19:19:21+05:30",
+   "published": "2026-12-02T20:12:15+05:30",
    "sensitive": false,
    "score": 4.99
   },
   {
-   "id": "339ad9860c",
+   "id": "b62d2fa555",
    "topic": "policy",
    "kicker": "Policy",
-   "headline": "Cultural traditions of indigenous communities provide livelihoods as well as identity: Ranjana Chopra, Secretary, Ministry of Tribal Affairs",
+   "headline": "Following Rohit Pawar, some NCP (SP) office-bearers quit party posts over delimitation bill",
    "sub": "",
-   "card": "Indigenous arts empower identity and livelihoods, as Toda embroidery gains branding and training to boost artisan incomes in Nilgiris.",
+   "card": "The Sharad Pawar-led party's decision to back the delimitation bill has triggered internal dissent, with several functionaries resigning in protest over the…",
    "full": [],
    "why": "",
-   "deck": "Indigenous arts empower identity and livelihoods, as Toda embroidery gains branding and training to boost artisan incomes in Nilgiris.",
+   "deck": "The Sharad Pawar-led party's decision to back the delimitation bill has triggered internal dissent, with several functionaries resigning in protest over the last couple of days",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:49 AM IST)",
+   "source": "The Hindu (3 Dec, 1:41 AM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/Coimbatore/cultural-traditions-of-indigenous-communities-provide-livelihoods-as-well-as-identity-ranjana-chopra-secretary-ministry-of-tribal-affairs/article71768557.ece"
+     "url": "https://www.thehindu.com/news/national/maharashtra/following-rohit-pawar-some-ncp-sp-office-bearers-quit-party-posts-over-delimitation-bill/article71769893.ece"
     }
    ],
-   "published": "2026-12-02T19:19:13+05:30",
+   "published": "2026-12-02T20:11:14+05:30",
+   "sensitive": false,
+   "score": 4.99
+  },
+  {
+   "id": "1c2d9a7edb",
+   "topic": "policy",
+   "kicker": "Policy",
+   "headline": "Cultural activists protest restrictions at Manaveeyam Veedhi",
+   "sub": "",
+   "card": "Artists and cultural activists from Manaveeyam Veedhi, the capital city’s cultural corridor and the State’s first ‘nightlife’ hub, on Wednesday submitted a memorandum to the Leader of the Opposition…",
+   "full": [],
+   "why": "",
+   "deck": "Artists and cultural activists from Manaveeyam Veedhi, the capital city’s cultural corridor and the State’s first ‘nightlife’ hub, on Wednesday submitted a memorandum to the Leader of the Opposition Pinarayi Vijayan seeking intervention against the “restrictions” imposed by Thiruvananthapuram Corporation Mayor V.V. Rajesh on artistic and cultural activities.",
+   "type": "",
+   "details": {},
+   "source": "The Hindu (3 Dec, 1:40 AM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/kerala/cultural-activists-protest-restrictions-at-manaveeyam-veedhi/article71769712.ece"
+    }
+   ],
+   "published": "2026-12-02T20:10:02+05:30",
    "sensitive": false,
    "score": 4.99
   },
@@ -3552,7 +3540,7 @@
    "deck": "Abheejit Kumar Sinha, a 1998-batch batch Indian Railway Accounts Service (IRAS) officer, assumed charge as the Divisional Railway Manager (DRM) of Mysuru Division, South Western Railway, on Wednesday.",
    "type": "",
    "details": {},
-   "source": "The Hindu (3 Dec, 12:48 AM IST)",
+   "source": "The Hindu (3 Dec, 1:39 AM IST)",
    "label": "single",
    "sources": [
     {
@@ -3560,7 +3548,7 @@
      "url": "https://www.thehindu.com/news/national/karnataka/abheejit-kumar-sinha-assumes-charge-as-drm-of-mysuru-division/article71769466.ece"
     }
    ],
-   "published": "2026-12-02T19:18:19+05:30",
+   "published": "2026-12-02T20:09:02+05:30",
    "sensitive": false,
    "score": 4.99
   },
@@ -3598,85 +3586,85 @@
    ],
    "published": "2026-12-02T12:13:40+00:00",
    "sensitive": false,
-   "score": 14.86
+   "score": 12.78
   },
   {
-   "id": "f972d10ab8",
+   "id": "f4b6f3e936",
    "topic": "science",
    "kicker": "Science",
-   "headline": "Europe Moves to Build a Single Market for Research and Innovation",
+   "headline": "Kennesaw State hosts record-setting Southeastern physics conference",
    "sub": "",
-   "card": "Read the full report at the source.",
+   "card": "Kennesaw State University recently hosted the 93rd annual Meeting of the Southeastern Section of the American Physical Society (SESAPS 2026), welcoming more than 450 participants from across the…",
    "full": [],
    "why": "",
-   "deck": "",
+   "deck": "Kennesaw State University recently hosted the 93rd annual Meeting of the Southeastern Section of the American Physical Society (SESAPS 2026), welcoming more than 450 participants from across the Southeast for physics research and new collaboration opportunities.",
    "type": "",
    "details": {},
-   "source": "IBG News (2 Dec, 7:00 PM IST)",
+   "source": "Kennesaw State University (2 Dec, 7:32 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "IBG News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGlUYi1lcnpLY3lHXzBGUzVad25SaVM1c3BqemFpZkZxRVkxRGtrd0RWZk9vWXlKbzNmZW56cnlpcFFfc3k0cVozSjdrOW51YW9wT2ZmMUlqcDg5cGVzOFdGYUVYemczQzN5MEV0bmhxRzgwUDZmTVd5NGluSklVekZGLVBJcFVYODduSHpZY1dYRl9qbGlqNjM2SVZQUQ?oc=5"
+     "outlet": "Kennesaw State University",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUNCd2V1Mkt0WmdGY2E5aUpWWVM4alZWTWdzeXpYZk05enc4X2xVYVBfb1l0Y0xtaU9KQllLMmhEdGtPR1RTOUcwd2N4S0hGdzRkV0RFbFZ3dU1qd0RvdlE3eE1YWk1EWUQ4M082N0xPVFJZb2xnYXJRV3B1azFadTBLVDBZX3FHaFZZbG1rLWJXWm5S?oc=5"
     }
    ],
-   "published": "2026-12-02T13:30:12+00:00",
-   "sensitive": false,
-   "score": 4.96
-  },
-  {
-   "id": "44db0e129b",
-   "topic": "science",
-   "kicker": "Science",
-   "headline": "New explanation for how human cells communicate",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "UC Riverside (2 Dec, 6:34 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "UC Riverside",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNW5pRVdHVTZBOVpZQ1hiMF9pVlJJeGltUjJmQWFtNUR5ZVA3TUxQWXhLVmd1MHYxc1YtMk9FUHZlaVNmcVlMbDMycnVWV3Z6TnIyekdxLVpTenR1djlKczFCYl8zN3FfMVdEZDVXeEwxWENPUTVEMlNzdnpfQVBqUW1oQU1ncldTNUZEcQ?oc=5"
-    }
-   ],
-   "published": "2026-12-02T13:04:29+00:00",
+   "published": "2026-12-02T14:02:16+00:00",
    "sensitive": false,
    "score": 4.93
   },
   {
-   "id": "d8de46cd34",
+   "id": "8ecc8397cb",
    "topic": "science",
    "kicker": "Science",
-   "headline": "Faculty of Science photography competition winners announced",
+   "headline": "Can an Entire Research Field Fit into One Context Window? Einsia AI Open-Sources InsightPro for AI Scientists",
    "sub": "",
-   "card": "Read the full report at the source.",
+   "card": "/PRNewswire/ -- Einsia AI today announced the open-source release of InsightPro, a structured knowledge infrastructure designed to help AI agents understand...",
    "full": [],
    "why": "",
-   "deck": "",
+   "deck": "/PRNewswire/ -- Einsia AI today announced the open-source release of InsightPro, a structured knowledge infrastructure designed to help AI agents understand...",
    "type": "",
    "details": {},
-   "source": "UCT News (2 Dec, 5:43 PM IST)",
+   "source": "PR Newswire (2 Dec, 7:32 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "UCT News",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjNIcldIOGJqbThGTnd0UjJUMEwtYVVOV2VUS2VEaEdVazRrSFk2U3p3a2UtYXFrTklfbEV5NVZDNDdzQ0JvTGNGaDdLUEY3bEc5QmVtZHFWdk90QTRQZzhqbDIwQjRNZlBEWGtxek5QcEJYTk5XakV1MUZNN29heFMwUlgzbmxXRVFLdVJMcHJuRnhnaG8wSENhRzYxU1dFMjBSYkM3SlZ0MnM?oc=5"
+     "outlet": "PR Newswire",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcEo5UG5xNVAxY1d3LVYtOXlqN1pkZ0x0WVg3ak1CV1hmNHFMR1l1Y2VfZTlRY2twb1NCQy05OUdfMkpoQklBY3pKV0R0R3VCNjhBZkVGRE1qRnVuc04zdTFmXzE5dVlCbXBPQTdnQV9uVVBsNkk4bE9ZRlNleXFtYWs0RmdDYWpOS3lQSFpfeDFEZlJ3WVdYQm1FMHJDM2RlMVl3NDMtTFNwV3otcDY3S3BkQnlTZHl5M2s5LW13ZVN4VHZjZWVkaGk5Unc3eDUyT0dYV21zc0lURXk1cFlKNG9NdlJJQ01rOXoyQmx5enlaZzVFQ1VV?oc=5"
     }
    ],
-   "published": "2026-12-02T12:13:07+00:00",
+   "published": "2026-12-02T14:02:00+00:00",
    "sensitive": false,
-   "score": 4.85
+   "score": 4.93
   },
   {
-   "id": "525989f253",
+   "id": "a89111cfcc",
    "topic": "science",
    "kicker": "Science",
-   "headline": "Trillion-Dollar AI Giant Anthropic Bets Big on Biology: Is AI/ML the Next Big Career for Biologists?",
+   "headline": "Novo Nordisk’s $250 Million Waltham R&D Facility Begins Operations",
+   "sub": "",
+   "card": "Novo Nordisk opened a US$250 million research and development facility in Waltham, Massachusetts, on December 2, 2026, according to the company’s announcement. The 200,000-square-foot facility…",
+   "full": [],
+   "why": "",
+   "deck": "Novo Nordisk opened a US$250 million research and development facility in Waltham, Massachusetts, on December 2, 2026, according to the company’s announcement. The 200,000-square-foot facility includes an autonomous “Lab of the Future,” and Novo also chose Waltham as the first location for its newly launched global incubator program, Novo Horizon. The laboratory integrates robotics, automation, […]",
+   "type": "",
+   "details": {},
+   "source": "Securities.io (2 Dec, 7:31 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "Securities.io",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTBnOFpsVFZLYnZmNUhkUFhYWGcxMGxnem4xa1pGek0ybEotQ3BtOUlaVk5hbC05ZTZET0lobjRZb2k3ak9obWl2UW9NOXY4WnVnZUJTckhfRGhjUWNGZ3prV2RBYlZ3ekVWcWU5dF80aTlpU09RSlE3aHZNVEtuRFZ0aGRVN0dwQ1BuNXRtYTVsM2tzNm1OZEQ4dw?oc=5"
+    }
+   ],
+   "published": "2026-12-02T14:01:45+00:00",
+   "sensitive": false,
+   "score": 4.93
+  },
+  {
+   "id": "ad4ca35d48",
+   "topic": "science",
+   "kicker": "Science",
+   "headline": "Misophonia Research Fund Announces Inaugural Consortium and New Impact Awardees",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -3684,17 +3672,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "BioTecNika (2 Dec, 5:32 PM IST)",
+   "source": "GlobeNewswire (2 Dec, 7:30 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "BioTecNika",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4WEZNWUZlbTNwcW11Yk55ZTRmQnp3eTRRNXc2NGx0SnJudEh5S2ZtNEVYRDhkWmNWTFlHRlFZTVJpNWdzeWJOVTRlNzhFdXdyMFRMNHZYekhpWjJvcFVNdnlHcDd4M0lRMHZLblhaNjc?oc=5"
+     "outlet": "GlobeNewswire",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcVlCaUo3eFdtWG1lS1BLOW4zQTJxck9LVmR6MmVkT1lJOUlUOTBnVHloZFd0MGkwV2VKNXl3Y2hJVlp3aUR3aWpVVUVFSjhpTlN0M1dpbFhXei1DNVQ1bU9hbG12ZjRmdWRId3U0cWV4RWJaeW85bFBsRDBmX0VURWhDc0hrLXpUWUk0OTRPZlRwa1k4X3BpLXR3ZEpUYnpsSHdmbDV6U1JUZ0hUSXozMWlxdDZIOHRWZkJhOWpmeVpPXzF4bE9vUWQxT25ucjBmMnpsWUpiQWhJTGJQcnF6N2U2MHVndw?oc=5"
     }
    ],
-   "published": "2026-12-02T12:02:11+00:00",
+   "published": "2026-12-02T14:00:00+00:00",
    "sensitive": false,
-   "score": 4.84
+   "score": 4.93
   },
   {
    "id": "8dc823f2b7",
@@ -3718,7 +3706,7 @@
    ],
    "published": "2026-12-02T08:34:21+00:00",
    "sensitive": false,
-   "score": 4.55
+   "score": 4.48
   },
   {
    "id": "279d0a2eb9",
@@ -3742,7 +3730,7 @@
    ],
    "published": "2026-12-02T06:17:36+00:00",
    "sensitive": false,
-   "score": 4.36
+   "score": 4.29
   },
   {
    "id": "12859735bc",
@@ -3766,7 +3754,7 @@
    ],
    "published": "2026-12-02T00:29:22+00:00",
    "sensitive": false,
-   "score": 3.88
+   "score": 3.81
   },
   {
    "id": "f485b5dc25",
@@ -3790,7 +3778,7 @@
    ],
    "published": "2026-12-01T09:37:53+00:00",
    "sensitive": false,
-   "score": 2.64
+   "score": 2.57
   },
   {
    "id": "af0b158bc0",
@@ -3814,7 +3802,43 @@
    ],
    "published": "2026-12-01T08:00:00+00:00",
    "sensitive": false,
-   "score": 2.5
+   "score": 2.43
+  },
+  {
+   "id": "ab249365b0",
+   "topic": "startups",
+   "kicker": "Startups",
+   "headline": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
+   "sub": "",
+   "card": "Bengaluru-based Soket AI is developing an open AI stack for the world. The company has raised USD 27 million in a seed round to build frontier AI in India. The round was led by the IndiaAI Mission…",
+   "full": [],
+   "why": "",
+   "deck": "Bengaluru-based Soket AI is developing an open AI stack for the world. The company has raised USD 27 million in a seed round to build frontier AI in India. The round was led by the IndiaAI Mission under the Ministry of Electronics and Information Technology (MeitY), Government of India, with participation from Finserv Intelligence through […]",
+   "type": "",
+   "details": {},
+   "source": "CXOToday.com, Business Standard, BW Disrupt, OfficeChai (1 Dec, 10:30 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "CXOToday.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVM5UDBuczJFQVZLM2RuVE9hQVlEaXlXTnRtTEo5OWs4VERYYVBabVVwM1QybWNnZHhxeHFxSDhjZ2poQ0diSzBYdHZsM3RTWHBEdzhtc1hvWHFDLVE2czg2SDJsR19HMXVkZFJRTG52SzNhM0ZpMlZxcUc4Nm1XX0JkRWhiRTAxaVNlSnRHLXN0dm1zMTlweXo3d0l3N2EySGsyb0JNZjhEM2JSeWc0SFFwaHNjTGdhRjlCY194V09wb3ZXTWc2QXBR?oc=5"
+    },
+    {
+     "outlet": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamRCMmZlU2VjUXZiWlBGakEwR01wVmN0cVdVdnp3X0FId24xc2xNdEJOVVNiNkNUV1FXaHB4WXQ0TmNoWG1nNVNZb1plOEhxSnN1Z1ltZmhBb0plRjZ0X18xM2MtMld5a1NNdE1XSmNuZ2hXclNFYXRFTHBTWEtQb09sLXE2d0pnODV0M09nU2g5a3JRWFVXY0NUNDNtSzZJYnZCOGN5R2tIYmpJaFUzbDFYWS1rbjVucFJsaWZTQ1pRWjk3NWlfanF0dUQ0S21qUlZ6MFNtWkMyVHA2TEHSAeMBQVVfeXFMUDhzTkFHVmtIQ2tHZ0UxZGJfWDREdHlmempISnFlTjczRXYzZUpoWWdnLVhES3VhX1FQOTVGRHFMdU9yVzFBcVZzLS10eWl4RTdhMVhlcGJxVV9QblNOcHdWc2wtU1J5aFNNLUMyNkthTTl3RTFRMHAzOUF1T3lPYU5LQ0hqd29QQWVCdlZhWGJpQlh6RzFGQVM4M1VxM09OemNBbk1oZmQwcFJidkZ5anpyRUp4WjdFaFNMZ0t2SGU2UXhtYk95Q0NHUk5WLWxObGtrVzRHd0ZLTkFkQWxYbWZkRms?oc=5"
+    },
+    {
+     "outlet": "BW Disrupt",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5"
+    },
+    {
+     "outlet": "OfficeChai",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oeGR5T2VtTGNaNXVVejdVSi1LMmtObXFwNWlrNmhzaHNtZHhNMkJCZGFNN3p2NHdhaXpRaTktLWVjU25MNUtNZ09NMjd4eDA?oc=5"
+    }
+   ],
+   "published": "2026-12-01T17:00:07+00:00",
+   "sensitive": false,
+   "score": 13.18
   },
   {
    "id": "23e1127cc4",
@@ -3828,7 +3852,7 @@
    "deck": "India's government led a $27 million seed round for Bengaluru startup Soket AI, combining public compute resources with private capital to build foundation models for the Global South.",
    "type": "",
    "details": {},
-   "source": "news.lavx.hu, MLQ.ai, Livemint, NewsBytes (1 Dec, 6:21 PM IST)",
+   "source": "news.lavx.hu, MLQ.ai, Livemint, TOKENPOST (1 Dec, 6:21 PM IST)",
    "label": "multi",
    "sources": [
     {
@@ -3844,13 +3868,13 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN21HX2p1UUo4VXNFUVFWYXBjSlVqNS1EanNYd21sRUlnQWExR3hkWWp1bHM4SWI2UUpvYUdXS0NhN0RPSzdraUg1R1NONmZPRnYySjhjWkJNSklxU3N3bWIyNUFFdVNMODhLRUJPZEJrWmJLMldJei04UkhVRlloY2pvUDkwSXZudHJKYnl6WTJUNzVrbFVUQ21uV0FqQlJIM1lweENqVG5vaHM2NjhLOXVTTEpVaGI4NUhTTGt4a193S0Fpd2xsY2ZYTU1TQQ?oc=5"
     },
     {
-     "outlet": "NewsBytes",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEQ0eEk2a2NnMFY0V3M5SEp5eVphVk93dGVJdDRwSW9rZ1A5WG9sQy1iSGFZNXRER2pzMjlwUm5NcTFjQVpoamVoa01hRDhFOFB0eHZ1akZYbDNmdmxTQU1Pd2pOUU9EYnJYMlNwcEJCNWdla19KN2hxSUx0Q05nRDM4ckxDeVJVdFJ2QmJKZU9uOGx5ckNxTXZIN1g1anJGOC1tZUs5Ykt3dHNudklUNmcwZXdlZ0FUTlE?oc=5"
+     "outlet": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VYkU0UUtDSEhDMG5ua3hpOXBpaU9fSTE5X3JRR2d0cVQxWjRQcW9GajBucGlGb2Jhd1RlUkxGeE5YRmU3NmlQcUxYeUpWSWJUV29sTXZydzNFRm8?oc=5"
     }
    ],
    "published": "2026-12-01T12:51:00+00:00",
    "sensitive": false,
-   "score": 8.91
+   "score": 8.84
   },
   {
    "id": "58af76bf70",
@@ -3858,27 +3882,27 @@
    "kicker": "Startups",
    "headline": "Startup news and updates: Daily roundup (December 02, 2026)",
    "sub": "",
-   "card": "YourStory brings you the latest developments across sectors. Featured stories Warren Buffett passes away Warren Buffett, the legendary investor who built Berksh",
+   "card": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Wednesday, December 02, 2026.",
    "full": [],
    "why": "",
-   "deck": "YourStory brings you the latest developments across sectors. Featured stories Warren Buffett passes away Warren Buffett, the legendary investor who built Berksh",
+   "deck": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Wednesday, December 02, 2026.",
    "type": "",
    "details": {},
-   "source": "Dailyhunt, Nasscom (2 Dec, 4:38 PM IST)",
+   "source": "YourStory.com, Nasscom (2 Dec, 5:02 PM IST)",
    "label": "multi",
    "sources": [
     {
-     "outlet": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQd2dlRFY3Wjc0ZXppWWRGLXp5aGNqaEFkVWxERWQ0VjN0SE5ad0RHYUY1dTVESnR4aHhVWTFsLTZ1RHVacFNxaUhidjBORnRjQ1lrdzd2RFZTSUR3dGZobVp1T2JYZHNpZk5MakgyY0ZTLXRHdllEM0d4ajN0YW8wbVZGdkdZSldzOGdqc1Y2ampXZ2pLTEYxdlNwQVVDRzlkblV5eG1ndnF0bGJiNGFOZmdxdlQwcnJUU2FrdzVwdFRvQ0xDNmRodGtkbHJhVnJKdi1YVXBhel80a05oWWlPTjlSSVZhazA4ZjEyTlZlaGV1YUVFOHFkREVLd05VTXNWTHdmU3BwdGIzVDlWRVhwWTJsOHlNdmpUcTVfOUNmYjI2Q1NfaUtZOExrMFB4YTY1TURUOUh2X1hweVE1UGlsMWpaSTg?oc=5"
+     "outlet": "YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3RrYmN4WFctS3RVb1ZMeTdJbXBpUlhmQXFyY0N3bHB0VmZ4aUNmNUpWSXlVVjY1U0hldEdBck4zVmVocWU5ZDFwNjFlVG55c01mODVBXzFSOFpRaUl5MU9oY2U0YzlfdUdQYlJBQng5TG5IY0tVLTJnVzJQTU9yWU5YMl9mQjRJQUhLZUtB?oc=5"
     },
     {
      "outlet": "Nasscom",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRERzQXJmc1JZSjhEeFI1WXNOQkhOZ1hMTi1KU2ZWRG9LZGY4Uzg2LWZ6WlNpYkdwazdqUWJlQ1pqamhHN1g0cGlQZzhybWVvNjhQQnQtTnFWQ0xsUi1oZ1hlQXZwa3VsZjhzVkc2WDdlSlRQeWY0MjZQU3dWWmlCMGZBSHFDNW1zWlRPSUtTSFRZZ3g0d1cwVnVtZFNLem1WLVJYQVVCZUpLcS1RTHc?oc=5"
     }
    ],
-   "published": "2026-12-02T11:08:49+00:00",
+   "published": "2026-12-02T11:32:14+00:00",
    "sensitive": false,
-   "score": 6.77
+   "score": 6.73
   },
   {
    "id": "6d287a6ee5",
@@ -3906,37 +3930,37 @@
    ],
    "published": "2026-12-01T16:42:37+00:00",
    "sensitive": false,
-   "score": 5.23
+   "score": 5.16
   },
   {
-   "id": "91a8d89b4a",
+   "id": "61abdb0222",
    "topic": "startups",
    "kicker": "Startups",
-   "headline": "Baaz Raises $5 Million in Series B First Close Led by BIG Capital",
+   "headline": "VedaNova Raises $200,000 in Pre-Seed Funding at $3 Million Valuation",
    "sub": "",
-   "card": "Gurugram-based electric mobility startup Baaz has raised $5 million (approximately ₹45.2 crore) in the first close of its Series B funding round, led by BIG",
+   "card": "Integrated healthcare startup VedaNova has raised $200,000 in a pre-seed funding round at a valuation of $3 million. The round was led by Mumbai-based Vsure",
    "full": [],
    "why": "",
-   "deck": "Gurugram-based electric mobility startup Baaz has raised $5 million (approximately ₹45.2 crore) in the first close of its Series B funding round, led by BIG",
+   "deck": "Integrated healthcare startup VedaNova has raised $200,000 in a pre-seed funding round at a valuation of $3 million. The round was led by Mumbai-based Vsure",
    "type": "",
    "details": {},
-   "source": "Indian Startup Times (2 Dec, 7:18 PM IST)",
+   "source": "Indian Startup Times (2 Dec, 7:42 PM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "Indian Startup Times",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazJqYm5LTFJpMGlYMG5xX3hmYmx2aGRBdHdCVHpDbWJKT0dDNzdWOWUyTGpCeFRiRzBoN3ZtemxzTGVTd1J2WG9DNjBJTFlndXpmdjAyR0xwcUNjSjBEeG1kUDNmY25KN3NjbkV3R04zaVhwdlFjOEloZWtDWEdWYzlEV190Mkgtb2puNC1GT0RHLUswY01pZWtRWlZYSDRXSzRKendLUGc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPellQU0dzYVZpdW0tZm5OaDhLeVRWSUV2bXhZLXhxTWI0bF84M2M1SVp1ODc1eGFac285bEJsbDUtaUpfaTRTSTY1TlhpX1AxZUpsVVk5LWpaN0MwT3FtaTFlM21TQTBDVVM2N0MybDhGaEx5WERsR2dSODcwbG5ueXNxekxRS1NHU3hYN3AtM08tUUlGNlN3MVhScG1xZkhxUmp5TzlsWllGUQ?oc=5"
     }
    ],
-   "published": "2026-12-02T13:48:39+00:00",
+   "published": "2026-12-02T14:12:12+00:00",
    "sensitive": false,
-   "score": 4.99
+   "score": 4.95
   },
   {
-   "id": "2870257cd8",
-   "topic": "startups",
-   "kicker": "Startups",
-   "headline": "Secret Alchemist Raises $6 Million in Funding Round Led by Unilever Ventures and DSG Consumer Partners",
+   "id": "ed0a2b41be",
+   "topic": "stocks",
+   "kicker": "Stocks · Markets",
+   "headline": "Sensex Today Tanks 538 Points | Nifty Below 26,000 | Nifty Auto Index Down 1.96%",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -3944,53 +3968,29 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "Indian Startup Times (2 Dec, 6:54 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "Indian Startup Times",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd2ctLTRmUmpjc2xWYzRsN2l0ZENGUTRHMkRWWTExRTFKU0dqaV9DYV80aXE2UTg2NjNhODZaeE82YmEySk5EcGYzX3BWOEd4T1Y0TWFEaWZockRtVndMeTFFNTVFRXpKa2R4X1RhWjl4OWhzTmpQX1M5dTZzUDhGQWpRelJTM2VjaGd6c2k1SGFCNDFkZXpSM0wtXzZUZHc2TnAxenZKaFc1dDZSTVJUNWZwc2NjT1lDY0Q5NGVlek16VFJPQU9TTWVDUndyeXNjenlvR2treVBmdw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T13:24:06+00:00",
-   "sensitive": false,
-   "score": 4.95
-  },
-  {
-   "id": "3193dacbb5",
-   "topic": "stocks",
-   "kicker": "Stocks · Markets",
-   "headline": "Sensex crashes 852 points, Nifty slips below 25,700 as oil prices surge",
-   "sub": "",
-   "card": "Sensex plunges 852 points to 83,631 while Nifty falls 223 points to 25,670 as rising crude oil prices trigger selling in IT, aviation and oil-related stocks. | One of India",
-   "full": [],
-   "why": "",
-   "deck": "Sensex plunges 852 points to 83,631 while Nifty falls 223 points to 25,670 as rising crude oil prices trigger selling in IT, aviation and oil-related stocks. | One of India",
-   "type": "",
-   "details": {},
-   "source": "Indiablooms, Equitymaster, ET Now, CNBC TV18 (2 Dec, 5:52 PM IST)",
+   "source": "Equitymaster, Telegraph India, Univest, Moneycontrol.com (1 Dec, 4:22 PM IST)",
    "label": "multi",
    "sources": [
     {
-     "outlet": "Indiablooms",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemM3UnJQMWw5VjFTTDJVRDRwX3Utb2xTaC1NN0pZanFkSk96TVZpdzlyM3JJbjdEazVMUTFDa292YWJFUGE3bjRhZHJpQ1FhclppM0R5Z0pxX3FBVDVzRUYyZGcxamttOWRfdXoxamE0TndNWWtTSmZ2UlRiaVdnU1d3N3F4RkE1QjdDUndEVGFZVzdaWDRUOFEzX2hyUDRiallPSmxtdE42a1BwYW5oellQZw?oc=5"
-    },
-    {
      "outlet": "Equitymaster",
-     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMndUbm9zbVEtUmpoeU4yTjhjV0p5NUxaRGI4dFlOekptS3FTTWhfNE1KX1VPTmZnQjhpZXZtQzlRc2xycFpmQzU0aS1YQzh0R2tJTWxwQnd2WHhOU0V3eUxObklBVWx4ZS1rX0RUaWRQc05KbFJxMFMyUFF2d3JZV243UFJlMUVobzFkYTY4NHdDaHo1aXBzMVNmMFQxMS1ZZFU2SVBCYkNZLUN3MEthU2JwZmJNZHJxa09rUFZJQlpSclpsWGNQRXRNa0N0OVpLNUZsMFdmRU1NM1UtSzNYb1hpUnRQczlPcHJzOWc1aGllLXpSWUFzbVpHdTRvMnlobDgyOHhfc1BldXJPZFhfWFRFV3g0R0pTR1BLRXRYanROOXE2eVI4RkxxM05id2V5OVVnSFpnSWlmdGM3RnFVdENJb1NUMVpLYm10WGhtY2VFZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDZWeF9fb0xyQjVwN2ZlLWJEOFgtUkRIVVBJSk9VQVlNZ2ExMURQc1RwM05PaWtnR2VnTkFtdi16OGZoSzVlNW1PcV9tN29yTFFLTjZ3OURQUXotMlNjY3Fjc19wUjgtR0xMejZFZ3pRdHBZdWc1SVpWQWJJR0VBYXV5ZGJpbWgwUHVXNUp3VHBRMUtRLTZDRURJWklqX3JxVVcxenZoWDVLdGZKdGoxaTdzdldnODBTTy1Pb0JNM0lsLWdYcXYzSHJ3R0ZFOVh5ZEE?oc=5"
     },
     {
-     "outlet": "ET Now",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0tyTnJkb0tOcnRSVFRsaUhTWXd6NEhwc1ZuUHI2MHBnRXhLSUxqTkx4bHQ2TGpzclhfeEF6eWdvcE9CMGhCSUlvMWNkR2syZHc4MnJVUHB5S3R5cFVmLTBfMHhxVVl3XzY3TXZkRmo1TXRCVW96QWhaZEdIVDFhWlBuaTVWUzZWZURmaDBsbkFvT2xpNzBfUWFyRmJDUGNEcUkyaE8yRVVoVEJtZFJIeXBXYWtvaXVtZm9WTl8tRkI3cWpBbWJHelNCY0FpV2l2T2Z2VHJtMERRTzU00gHiAUFVX3lxTE1ndGFfTm5ic2p5RzJDMS1NWlFVeWszWWFnQ1RvaHBCNi1GWDd6TnBPR21ITEU2RDNpWHVvS3pNdTV4YmpxQUxJX1pxZTJiWkxySjVFX1RXQW5lcEhRT1ZRTGFZZS1xYUNwbU5kY2NXb2F3dS1LNEJkemduQkI1amRLY0o0V3hZaVpEXzNfNGlpY2VDN052SUtpM3RVcFpGdHBmVWxVM1ZUNzJuS1ZBRjVqZUZFbVFVczZabVM1RWc5dXpUV1FuWnc5QjFlS0VnWFJ5eDh5QUd6QVlONHdpSGZTWXc?oc=5"
+     "outlet": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkRCTjdQdWNtSmJ4aC1JRmRGRnhCSWU1M0w0dEtxZ2ZtQXBtZVhKdVFIVFFUUUZoNFY2bW1sR2ZwNGJ5d3N0M3JnSF9DdlY3RVZyLThyWWpUZU9sTlhsVGwyWktCV3F2WFF4Z19WSGZhbVBUTFlPb0VCWkk2UTQ3RFYzdGp4d0xLV1hWOHhTV1ZYRkNVMUZ5YmFHRXBTTF96MTNmSWRKcHVvOVVYQ05HYVNpTVJ2OGhfVGZHNFZBSFBIQnPSAcgBQVVfeXFMTndTX2VtdDhCMzlWcDdNUjZQRlVwTVVKMk05OERDbGJSMkxxLW5LT0ZrNzFxR052RWFnd055SXVUNGUycVRhdUNtTnVwZlVWdW9xbm5QeUJDczlSRlRkSmU4anl3VVBvRG53MlpXNHh6dTYyLUxZS24wLXlzN3JHaC1uQThMMHhpVHNfM2x2dE9SM3c4YVBaTXFkbnV4Y09rOWpSaU40blUwOEFqVUdBeUxuOUh1RDlqSjdlM256VXZtVkdVTjNfUzg?oc=5"
     },
     {
-     "outlet": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQW1VVFBxLVg3R1c0R0REQkJ1WUJPRUY3Q01HSWItSmxFQWk1M1kzMU5mSUthUDRsbkVuMnNKUWxNWFIxcktiUW1kTWZTeXRLYzFlZ0NPalhXUldMRG5KUkphVzJKRTlLRnBpMEhjVm5KZVlNVUtveTlWVXg1WDlUWkdNcmg5SV9SbGtXVTdFdUZrcHMzWDBjb3ByZFBobER1MFdKTEs4QXRiTDZrTVBUb2VCaWN3Z2p5YnA0aUN2RnBjQkRRRHI0SGxmdGRHZ2RFMUo40gHTAUFVX3lxTE1BbVVUUHEtWDdHVzRHRERCQnVZQk9FRjdDTUdJYi1KbEVBaTUzWTMxTmZJS2FQNGxuRW4yc0pRbE1YUjFyS2JRbWRNZlN5dEtjMWVnQ09qWFdSV0xEbkpSSmFXMkpFOUtGcGkwSGNWbkplWU1VS295OVZVeDVYOVRaR01yaDlJX1Jsa1dVN0V1RmtwczNYMGNvcHJkUGhsRHUwV0pMSzhBdGJMNmtNUFRvZUJpY3dnanlicDRpQ3ZGcGNCRFFEcjRIbGZ0ZEdnZEUxSjg?oc=5"
+     "outlet": "Univest",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcF9xSlFkVVQtbi1BNGdLdThJX3JlaXZqSHFPZEdJa2lVcVJ4Z3Y1MGZCQ2V6cndxejZDVEo4VTlLMW5ZTHFGM1lNU2Y5ZG5sMkxGZ2U3blhVZzBaZnZ6Wlc2aHV4WXc2ZXJYUVZ6U3NYSTY3VlFPRlJDVXU2NXhWMlNyN2RXbzlBMDZFS2wwNU5RMzFCLVhqQ1JMaFRhU1dGYnJ0dFBDMEQxc1k2QTl6ZDVYTVVJX0J1cjg5T3dleFJ4cFU?oc=5"
+    },
+    {
+     "outlet": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLUQxM1JJWm83Q0ozaE1PSWd0RXJweDduckxIM0RkelFJaVJjd2hhakdSN01IV25NcXFZX2RNc3dOUnFDT0E2Sy1lLVdPU1M3TDhtSGM3aXBBYldid1JhMnBsUXJwZFh0NnBNdmIwUGpLcnZuRFltN3VZOUFteWJDQVpoSTN4N1lyZUNaNFpLYTRNUENraWQxTWwzOW84LUx0MDQ3bTQ1WHZQclhFbG9ZVzlXVGV0UmRVTVdZaHpMUV9heHRTcGk3Slc5UmdPLUxpYnlsUVZLSDlLWFNnUzdhLUlMRUstWko0UlBJYTlVd3ZETDAycEE2YQ?oc=5"
     }
    ],
-   "published": "2026-12-02T12:22:58+00:00",
+   "published": "2026-12-01T10:52:35+00:00",
    "sensitive": false,
-   "score": 18.87
+   "score": 18.67
   },
   {
    "id": "96633f3472",
@@ -3998,10 +3998,10 @@
    "kicker": "Stocks · Markets",
    "headline": "Stock Market Today, December 2: Sensex Falls 740 Points, Nifty Slips Below 25,750; IT and FMCG Stocks Drag",
    "sub": "",
-   "card": "Indian stock markets opened sharply lower on Wednesday, December 2, as selling pressure weighed on benchmark indices. The BSE Sensex and NSE Nifty 50 exte…",
+   "card": "Read the full report at the source.",
    "full": [],
    "why": "",
-   "deck": "Indian stock markets opened sharply lower on Wednesday, December 2, as selling pressure weighed on benchmark indices. The BSE Sensex and NSE Nifty 50 exte…",
+   "deck": "",
    "type": "",
    "details": {},
    "source": "theopenpress.in, News18, Outlook Money, Firstpost (2 Dec, 6:44 PM IST)",
@@ -4026,43 +4026,43 @@
    ],
    "published": "2026-12-02T13:14:38+00:00",
    "sensitive": false,
-   "score": 16.94
+   "score": 16.87
   },
   {
-   "id": "ed0a2b41be",
+   "id": "3193dacbb5",
    "topic": "stocks",
    "kicker": "Stocks · Markets",
-   "headline": "Sensex Today Tanks 538 Points | Nifty Below 26,000 | Nifty Auto Index Down 1.96%",
+   "headline": "Sensex crashes 852 points, Nifty slips below 25,700 as oil prices surge",
    "sub": "",
-   "card": "Read the full report at the source.",
+   "card": "Sensex plunges 852 points to 83,631 while Nifty falls 223 points to 25,670 as rising crude oil prices trigger selling in IT, aviation and oil-related stocks. | One of India",
    "full": [],
    "why": "",
-   "deck": "",
+   "deck": "Sensex plunges 852 points to 83,631 while Nifty falls 223 points to 25,670 as rising crude oil prices trigger selling in IT, aviation and oil-related stocks. | One of India",
    "type": "",
    "details": {},
-   "source": "Equitymaster, Telegraph India, Livemint, Rediff.com (1 Dec, 4:22 PM IST)",
+   "source": "Indiablooms, Equitymaster, ET Now, CNBC TV18 (2 Dec, 5:52 PM IST)",
    "label": "multi",
    "sources": [
     {
+     "outlet": "Indiablooms",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemM3UnJQMWw5VjFTTDJVRDRwX3Utb2xTaC1NN0pZanFkSk96TVZpdzlyM3JJbjdEazVMUTFDa292YWJFUGE3bjRhZHJpQ1FhclppM0R5Z0pxX3FBVDVzRUYyZGcxamttOWRfdXoxamE0TndNWWtTSmZ2UlRiaVdnU1d3N3F4RkE1QjdDUndEVGFZVzdaWDRUOFEzX2hyUDRiallPSmxtdE42a1BwYW5oellQZw?oc=5"
+    },
+    {
      "outlet": "Equitymaster",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDZWeF9fb0xyQjVwN2ZlLWJEOFgtUkRIVVBJSk9VQVlNZ2ExMURQc1RwM05PaWtnR2VnTkFtdi16OGZoSzVlNW1PcV9tN29yTFFLTjZ3OURQUXotMlNjY3Fjc19wUjgtR0xMejZFZ3pRdHBZdWc1SVpWQWJJR0VBYXV5ZGJpbWgwUHVXNUp3VHBRMUtRLTZDRURJWklqX3JxVVcxenZoWDVLdGZKdGoxaTdzdldnODBTTy1Pb0JNM0lsLWdYcXYzSHJ3R0ZFOVh5ZEE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFhlRTQzV09fQ2lNazhzN2I1N1I0cHlub1ZVWlBEblRpWHlrUmFSSTJ2RjlvZEhvamFRbTdBMUZ1VVl6NE95VGxabklBV2NPNjVva1dna29xMHJINU9rS1F2dmdvX3pUU0o1S0dqUFlVMk1qMWxndWFaOU5HWXNXTXFsMmJkaUIwS1padGExSkxTekFSWmgzNEp5M0wwMGdHY1UzWWk1eFlta19VTU5TSldQcHhJa1RXRENRaDNNUkkweW82cXNvZnhNLVRmRVR1ZDU4YjB3UHlvTk9hcTVMMEdfV2RvUTRVY29VNXR3?oc=5"
     },
     {
-     "outlet": "Telegraph India",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkRCTjdQdWNtSmJ4aC1JRmRGRnhCSWU1M0w0dEtxZ2ZtQXBtZVhKdVFIVFFUUUZoNFY2bW1sR2ZwNGJ5d3N0M3JnSF9DdlY3RVZyLThyWWpUZU9sTlhsVGwyWktCV3F2WFF4Z19WSGZhbVBUTFlPb0VCWkk2UTQ3RFYzdGp4d0xLV1hWOHhTV1ZYRkNVMUZ5YmFHRXBTTF96MTNmSWRKcHVvOVVYQ05HYVNpTVJ2OGhfVGZHNFZBSFBIQnPSAcgBQVVfeXFMTndTX2VtdDhCMzlWcDdNUjZQRlVwTVVKMk05OERDbGJSMkxxLW5LT0ZrNzFxR052RWFnd055SXVUNGUycVRhdUNtTnVwZlVWdW9xbm5QeUJDczlSRlRkSmU4anl3VVBvRG53MlpXNHh6dTYyLUxZS24wLXlzN3JHaC1uQThMMHhpVHNfM2x2dE9SM3c4YVBaTXFkbnV4Y09rOWpSaU40blUwOEFqVUdBeUxuOUh1RDlqSjdlM256VXZtVkdVTjNfUzg?oc=5"
+     "outlet": "ET Now",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0tyTnJkb0tOcnRSVFRsaUhTWXd6NEhwc1ZuUHI2MHBnRXhLSUxqTkx4bHQ2TGpzclhfeEF6eWdvcE9CMGhCSUlvMWNkR2syZHc4MnJVUHB5S3R5cFVmLTBfMHhxVVl3XzY3TXZkRmo1TXRCVW96QWhaZEdIVDFhWlBuaTVWUzZWZURmaDBsbkFvT2xpNzBfUWFyRmJDUGNEcUkyaE8yRVVoVEJtZFJIeXBXYWtvaXVtZm9WTl8tRkI3cWpBbWJHelNCY0FpV2l2T2Z2VHJtMERRTzU00gHiAUFVX3lxTE1ndGFfTm5ic2p5RzJDMS1NWlFVeWszWWFnQ1RvaHBCNi1GWDd6TnBPR21ITEU2RDNpWHVvS3pNdTV4YmpxQUxJX1pxZTJiWkxySjVFX1RXQW5lcEhRT1ZRTGFZZS1xYUNwbU5kY2NXb2F3dS1LNEJkemduQkI1amRLY0o0V3hZaVpEXzNfNGlpY2VDN052SUtpM3RVcFpGdHBmVWxVM1ZUNzJuS1ZBRjVqZUZFbVFVczZabVM1RWc5dXpUV1FuWnc5QjFlS0VnWFJ5eDh5QUd6QVlONHdpSGZTWXc?oc=5"
     },
     {
-     "outlet": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZkZ1S3BHWDdET0JhS3VtV20xbVVCN2NpZnBoU2xtRlAySDdMOC1MVk1tY3lYOEdvZmlaVXZvLXVhMzY4ck5xNTgzQTFJY0ZQNGU2bDRaaE0xWnZic25oN1JFcnVrTmFpV2ZUMEJqS1BhXzBhdUpLVFZlN0VrR3YwYUlhMjhmbzFtOXJxNkFiX0pzRWtNdzZpOGowWmREMEphNEJOVUZZdDV4SWFOYlpjM1UycmtiMlNack5nQ3VIZHpWYzlyYTZFazVPc1ViYmJKeF9ES29rY2MwZnFRbDRnZURHaWs2VW5sbHdxRTI4VW9MZDB4SW9vSGh6T3c0OW9UU3NDUVFuQUR5LUtlWXfSAZMCQVVfeXFMUHNpTEQ5RmhmZVIzSGNRMmFTZ1ViaDlURUZxX2ZpMDFhNXF6X1lVTnlhWTQ5eTE1RUpWdGZUYkc2T0hjR2NIN3UzdmxVVjI0NDdFdm5wLThBYmRLXzctOHJkMkUzWUQ4TklPbW9rbjlOcmQwbTNkRV9Nc1B3OWpqRk1USXJDM1hXOXRYSHJoYktnVWJOUzdpeDBxeXlKRVNzdmtLdGN3bDkxLTRWVEM2ak5Kb09hV05Ed3g2cWhCZ2FnRXhTRzhkejI3RGd2WVkzRnRjTk5UY1FBT0dFdTFyOV9TTUhoOW1JeUtBclVUZm93amV4Y1JhYjhfdWItUGJCaEtzeWl2RTM4cTRPaEdoRThfUzg?oc=5"
-    },
-    {
-     "outlet": "Rediff.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQzFQeDlxRDBxNGh4V05QRlp0RHdkSG1ySzlnemhPTTkya0N0b1N3T1dHQWxZYmtQTzNhYzBLdXVPUnAzRHhac1QteTZEVDczUjdWbG9DQktlTkJHQ0tJUzZZNmtTeXRDeDV0aFUzc0VyZ0tEWGszQmtUNFo3WjdJNlY3ajZ1b2xpdWRrNkFhdXVldnA4LVczcnJ4QU9BaHZuUkgtX1ZNVVBhNEpsRUpHVXdjaHd2d3NLYnhIRlI0X3lBNHRpY3Q4Tm9obFBpc1Rp0gHTAUFVX3lxTE1uWGtEMUExRGx2YlBLRUFtYmUtVEQ3NTk4UHhvalJQc2twLWx0VEQwaEdCSmZERkNSLU9zLVNFbDA4Nzh6UEFrSFJCVG1iRmk4RUJNMy1MTVI1SmVNbUNZWGU2ak1lMUgzckF6U3BKVkc0Zlp2MjBBdVZWWDh1Sk9NMEg0WWZUZVRSUHd6czhBS0JMdXg5UUsxd29QcEQtWUhTcV92RmFrRlVRM3VaN2xVbTZtN1VqM3BGbmFQbzZsMlRfRnlPM0QwWEJTR0xXalhoaXc?oc=5"
+     "outlet": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeDh6ZFVKNkMzNmxQQ3V3TEZTZVFINUJoYVVPQU5WczBwbnowZWRjOGZJWDhMQ1o0MXBPSFNHQTAwZGkycVhXNFEtdks5Q1Y5X01GLWhMZjh6VjM5aFgzR1BWUFQzaXl0ZEE4VGxxRWMtV1hrUzduZGtTRTRaVFo4bGZvTmxPdTdDUzItLWdFTno5TzJGRnFvMVE3M0NLMHdFMDNUSHlUMm9JSHk1RmdYbWVQb0tsMzl4TjdlTUJpMUFRTnR6R2x5dDMwYUpyd9IB0wFBVV95cUxNQW1VVFBxLVg3R1c0R0REQkJ1WUJPRUY3Q01HSWItSmxFQWk1M1kzMU5mSUthUDRsbkVuMnNKUWxNWFIxcktiUW1kTWZTeXRLYzFlZ0NPalhXUldMRG5KUkphVzJKRTlLRnBpMEhjVm5KZVlNVUtveTlWVXg1WDlUWkdNcmg5SV9SbGtXVTdFdUZrcHMzWDBjb3ByZFBobER1MFdKTEs4QXRiTDZrTVBUb2VCaWN3Z2p5YnA0aUN2RnBjQkRRRHI0SGxmdGRHZ2RFMUo4?oc=5"
     }
    ],
-   "published": "2026-12-01T10:52:35+00:00",
+   "published": "2026-12-02T12:22:58+00:00",
    "sensitive": false,
-   "score": 12.74
+   "score": 16.8
   },
   {
    "id": "0389a6adc7",
@@ -4093,12 +4093,12 @@
     },
     {
      "outlet": "Rediff.com",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQUJoVVhrb0thRFpmV194ZktRYjNYeDd5U0tZX0NlSjQzcUdPUlRnU1AwR2pjbmtGaDdUc2VVN0dvUmFXTEZ6a29iZUtOaHJJTzNlZE5JMU9CeEtsajZmYXBqZWRpa2hET0FWenBzVGFJMThBVWdNM1VGdjhIbGpFczZsUUFvUTlIcXpYb2NJNmdab2s2UzliZlZzY2lTS0UwWnI3U2hOTG56OVp3ejN0eHNQOGV1UkFKRW8xM2FGQ2xVWmM2ck9Ua0pCcHRaNGcxR0xEaHhhNkhzOWhpOWp1bmRIONIB5gFBVV95cUxOWmtkM2p0czZjNXJTU1lMWGNjUFlNeDJkM2V5UVpiT3c3ZlczeDc5Sjl4VGVvLVpfUHlSbi0xOGtaTVpQOFlubXFKRi03NTdQSkdETHVnQlRKNExpY3ZYQ3dEZ09qdmc3azhfNXpHN1lfaE05YlFLQXlRMmlwXzM0SnpEZDZVTHZXZF9UOTR3Rjc0a1Vta1ViRTdkYnB6YWVzRFZuS2xaS1UzSWh0eERTMWtNQmxhWkR5TjI0cGJBcXFDYTVmYVhYWVhaOFdEaWYzY01BSUk3SWJGT3lrLVRqRFROQmx2UQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWmtkM2p0czZjNXJTU1lMWGNjUFlNeDJkM2V5UVpiT3c3ZlczeDc5Sjl4VGVvLVpfUHlSbi0xOGtaTVpQOFlubXFKRi03NTdQSkdETHVnQlRKNExpY3ZYQ3dEZ09qdmc3azhfNXpHN1lfaE05YlFLQXlRMmlwXzM0SnpEZDZVTHZXZF9UOTR3Rjc0a1Vta1ViRTdkYnB6YWVzRFZuS2xaS1UzSWh0eERTMWtNQmxhWkR5TjI0cGJBcXFDYTVmYVhYWVhaOFdEaWYzY01BSUk3SWJGT3lrLVRqRFROQmx2UdIB5gFBVV95cUxOWmtkM2p0czZjNXJTU1lMWGNjUFlNeDJkM2V5UVpiT3c3ZlczeDc5Sjl4VGVvLVpfUHlSbi0xOGtaTVpQOFlubXFKRi03NTdQSkdETHVnQlRKNExpY3ZYQ3dEZ09qdmc3azhfNXpHN1lfaE05YlFLQXlRMmlwXzM0SnpEZDZVTHZXZF9UOTR3Rjc0a1Vta1ViRTdkYnB6YWVzRFZuS2xaS1UzSWh0eERTMWtNQmxhWkR5TjI0cGJBcXFDYTVmYVhYWVhaOFdEaWYzY01BSUk3SWJGT3lrLVRqRFROQmx2UQ?oc=5"
     }
    ],
    "published": "2026-12-02T06:42:24+00:00",
    "sensitive": false,
-   "score": 12.4
+   "score": 14.32
   },
   {
    "id": "8179c8fb5c",
@@ -4112,16 +4112,12 @@
    "deck": "Sensex tumbles over 1,200 points and Nifty slips below 25,600 amid broad-based selling across sectors. IT, FMCG, and financial stocks lead losses as investors await RBI's monetary policy decision.",
    "type": "",
    "details": {},
-   "source": "Fortune India, Bhaskar English, Business Standard, The Times of India (2 Dec, 11:09 AM IST)",
+   "source": "Fortune India, Business Standard, The Times of India, News18 (2 Dec, 11:09 AM IST)",
    "label": "multi",
    "sources": [
     {
      "outlet": "Fortune India",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzF3Nk5sY2xRaGt0MkpZQ2JtSldIVnBtQzNUaW02eXBidVRLQjBKeEN2OVdYajdjMWo3bXRsUFlKTWhsbHlwUDBUbzZOcDdSN2RHRGNjYWRNNXR4Si14eXZCRVJWdjNudVprYTF3Y19OdFF5U0V4djZpMWVqMWhCd3kxVV9xYzc3YzVhQXpEdGhRWUkzX1RuMm05azE0c3BsbVRuWkNkUXk4Y0JMc0VYemlyLVVweFphWG1WcE15VWgyRTNFLWVR0gHUAUFVX3lxTE40VUxzUW5vdmpKNm1zQkF3Q18wOWhUaVBOaW1FOEUyMy1mMTF3UGRoZ2FWZkZORVZXcVNYNjg0OThjYnloSDFpT2phbHV2RFNMLXVrNmt2OEg5TDBtY0ZWd2VuVXhuaGNrSWhtNXRPX3JkYmpoQklJUnp2ZjJrSlZZeUNtV3pZaUlpU0pRdkZITFdESy1zY0JTTzI1SGJMMGVkM1U1bnNQb18zVVcweGpaa3hMY09LbE0tUks3RHBfX2cyQnlEQ2U1dURoR3FVMmM2UU9p?oc=5"
-    },
-    {
-     "outlet": "Bhaskar English",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFAxdWRUYWVFVGVKNDBwc3YxalVVaTdkY1c1djRrRlY3eVRQNjZxdE1pOHZNRzB0dzRPV2ttT3ZUWHRtbW94SmZKYThCVUFZM1VvV2drUWxMN1o0WXhuQ1JFVVdrYjRiWWRWZVdPTzFmQk9abHk3M3pjdXQtMjdrWDJrS1E4cUE1LXRPWE1vV3pKRF9nc0JwTmgtRExJLVhobTZ3RlRCWGxVVy1jaTBLYUg5dmx4cXYtWDNZ0gHAAUFVX3lxTE5yM2FPTFJyeUNPYTFWMTJPVnNxdUhZMHFKeUpJT2JmNzBjUXVtRWxVSWJXSkZBaGJmNmxmWVg5Mnc4VlU3aEtYcTVOLXlMWlRFUkNnd2RCdy1nYVN3Q0tQQTl1Z0JFNVpqV1AzeTlwNGY2bnFlRkpUNEJxZ3d6QXgzYzZmcTlfbVVUQ0xzc3BicDJ2M1lDZ0h1amx3QU9Rdl9zRTllX1dfdEU1bnRsREU1TXEzLWExZ0Vlb1k4M0xnZQ?oc=5"
     },
     {
      "outlet": "Business Standard",
@@ -4130,11 +4126,15 @@
     {
      "outlet": "The Times of India",
      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5"
+    },
+    {
+     "outlet": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdHhrMTMwWFFoSW9XYWdNdEltREZya2FLZm1VS2FlTmwwdzV3V2RWdjlkLXg5YXloeXd5TFpNUnlqSjlySWJpaWlqV0s5bUpTYmhyX0h6UFV3X3JXVkl1OTFVQTNWMXNUVzRXQ0MyN2E3MDRId0dIYmFLMmx6NWx0MlhLN3JTeEtlMFFvbXNLU3RMVVpYeks1NmdxRV91LUZ6dEhIbURlb25qVHNxaEFpQ3o2SDJIRlRISDduc0dVY20zQmdsUlozV0EzdjNTX0pHZnhUYThxZXI5OEpDMEFaQjZ6VG4yV1BpazVkaU9R0gHzAUFVX3lxTE53NlF6WUpkeGJMWVNkRUZpajRuZmxzaVZLUTAwXzNYY211V09yNGtQMGx5U1RyT1Nmb2pDRXJhOEVHODVFeWJ1ZjNnMm93anRlLWVaUFpxSU1nZlRNQ2xiLVlYRDRkWlktMXNvVnhfM1JYcnpSRFFvQndnUWxycklwY0hWeXBScVhQZVV6LTktOHdEXzdNV2I3cGNwY1o0SWlGX3g0TGJqR3lid1ZqMFhEYm9UNWpHcWJITWRNX3N0WktPTEppZndNVWJtbXRycm9TeHZFdTNobHowZm95cXl4cWtrbmVkWWFtemVsV1Q3UkxLbw?oc=5"
     }
    ],
    "published": "2026-12-02T05:39:44+00:00",
    "sensitive": false,
-   "score": 12.31
+   "score": 10.24
   },
   {
    "id": "067f9c1d83",
@@ -4162,7 +4162,31 @@
    ],
    "published": "2026-12-02T06:07:09+00:00",
    "sensitive": false,
-   "score": 6.35
+   "score": 6.27
+  },
+  {
+   "id": "4c7163644f",
+   "topic": "tennis",
+   "kicker": "Tennis",
+   "headline": "World Team Tennis was a huge hit in its heyday. Can it thrive in the modern game?",
+   "sub": "",
+   "card": "Read the full report at the source.",
+   "full": [],
+   "why": "",
+   "deck": "",
+   "type": "",
+   "details": {},
+   "source": "The New York Times (2 Dec, 1:53 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3lWOEpzemY5dmFXdFhxd0RiXzU3RHBEMGNpX3dOclVETThzNldmOHp3N3RmOFVhOFRabURLQW1hdXM0ZVBTbGhISGgyN2k5OHJnYzlQVlY2OTdCbG9CUFhIdHNnZmxkSXBPeklEZThHNFJCaWlUT0lhS3F3a0JRLU0xbHlld09UVmdlVGRtcDFrU1Nvb2FRQjBB?oc=5"
+    }
+   ],
+   "published": "2026-12-02T08:23:00+00:00",
+   "sensitive": false,
+   "score": 4.46
   },
   {
    "id": "1a4bf935a9",
@@ -4186,7 +4210,7 @@
    ],
    "published": "2026-12-02T07:30:00+00:00",
    "sensitive": false,
-   "score": 4.46
+   "score": 4.39
   },
   {
    "id": "592f363d67",
@@ -4210,7 +4234,7 @@
    ],
    "published": "2026-12-02T07:25:46+00:00",
    "sensitive": false,
-   "score": 4.46
+   "score": 4.38
   },
   {
    "id": "1fa519ebd5",
@@ -4234,135 +4258,7 @@
    ],
    "published": "2026-12-01T14:14:18+00:00",
    "sensitive": false,
-   "score": 3.02
-  },
-  {
-   "id": "def5ffca5e",
-   "topic": "tennis",
-   "kicker": "Tennis",
-   "headline": "Binaghi: Italy built a system instead of waiting for tennis talent",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "懂球帝 (1 Dec, 6:34 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TMGJUTld1M1BubEJjeE5fMGlrZXppVldkQnlOOVFFRERKUjV1Ry1IelZBamVFQXpiNGRjcGFYUkNXckpaRDl1ZndNUWkwREU?oc=5"
-    }
-   ],
-   "published": "2026-12-01T13:04:00+00:00",
-   "sensitive": false,
-   "score": 2.93
-  },
-  {
-   "id": "b2c691ecca",
-   "topic": "travel",
-   "kicker": "Travel",
-   "headline": "Conrad Maldives Rangali Island wins four honours at World Travel Awards 2026",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "Hotelier India, Passionate In Marketing (2 Dec, 12:45 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "Hotelier India",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjJiQUVna2dGcElwUFZWa2tlZWZZZXRDZW9Ob0d4OUlEd204MHJ4TVg2S1pEOXp1eXhRV3Y0cWdPcFhtSlBsb1lJUnNCc1JiTkRYTFNZNE1wdEVpVUN4elFadnVIOG1yNjBYTTk2LVBDUnVCSnFGVUdCVkV4Q2J2N0RfdDdtc1ZMQjR1RU02cmVlVlRpRGY3NnRMa1k5MWYtdnZ5RmQ0WjM0Rm5LV201UjY0NExKbnFw?oc=5"
-    },
-    {
-     "outlet": "Passionate In Marketing",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaC1ROUd3ZmpzWV9SdXBEeUJadFdzR2FXVGJmQmdmcElDaEJhMmJCS183RFhVMHpzUXNnWE82T2JWcEZFdTE1ZFNnQjJ6MGR1UUZFajB1OU0tVnhmYjlicFJMclh4OVFGd1BzbkhxNGtMSGVFc25EbDNsX1BmS2JnSWNZS1pHMVl4RFlvTWZ5X3l6bW05a0U2SVhLZXFiWmxBRC1BUEs5WnEwdE1JYkhUeVZjS0xtUWR0aWgw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T07:15:14+00:00",
-   "sensitive": false,
-   "score": 6.44
-  },
-  {
-   "id": "793595b27f",
-   "topic": "travel",
-   "kicker": "Travel",
-   "headline": "This remote Arunachal Pradesh village just got Northeast India's first astro-tourism observatory, and...",
-   "sub": "",
-   "card": "Discover the newly inaugurated astro-tourism observatory in Arunachal Pradesh, offering a unique blend of stargazing, astronomy, and local cultural heritage in the pristine Dibang Valley.",
-   "full": [],
-   "why": "",
-   "deck": "Discover the newly inaugurated astro-tourism observatory in Arunachal Pradesh, offering a unique blend of stargazing, astronomy, and local cultural heritage in the pristine Dibang Valley.",
-   "type": "",
-   "details": {},
-   "source": "Moneycontrol.com, ET TravelWorld (2 Dec, 12:25 PM IST)",
-   "label": "multi",
-   "sources": [
-    {
-     "outlet": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNNmxCRzJpUGpUNWpEdlN1dTlrMmhjM3ZlN21CLThyLVpKTnF0a1hnYS1HdFFPSk1BTjBFYUVHczdMdjViVVZKRDh3TWtjM3hFRTY3UE5NZmdiT3FYMXhtTDg3V3NPQkJBdU1GYm42ZWxlNTNzMEFxRjlpekZTUS1KMExfaWsyRXd2YzctSzhEbzVLWFZvT0lDZzhQenVhUDV4MXNlTjNIMFE5TVc1OGx5ZXgwSDc1UDRXSmtNNXplaG1jMFVYTmxqbGJGRnpIOWJScldIdXZRdlJSbDZGWS1uQlRodDJ6WktRSmw4T3ladGpsMWlva21CUEt1bFRvSWNjdlhZb2R6dU1RNW9tRi1hODU2d0dDWjZGRU1Ea3doTzBaWVBOSXJfNnUzU3h4SVBvSzJJaW42UXdjV1R2SWNvaWtJTGxLamPSAcwCQVVfeXFMT0dNSjRmOGh3SnJWVjAzVXBzMHl6U1QtUjJKYzNDZXBwMzRqOU1QU1BodFVjV24tQzVwRllHcDR5UHdndU5MMjljQjhCOUJrOG94dFFjVWVLVFEySzRHa0ViQ1JsZzVBLWRxNmh5RjFTX1o3ZFpVN1NjeVRBSkdCRmx0TFpkb0sycmNDZ2pSamhXRWsxaGpXZ2ZQZ2t6UEFubEpyNkc0b2RId3U2cDN4eXlIZFRDUnc3alJhdWY1RVZOc0R3MXRmMzk1R2NpSnR4SndncHhiRGhLd29pVkdmd25NbTlTalFmVTB3a1YzY2d0Q3VNUGZpMVdscWdvejBldF9MME9qVzhOUUlGMmJ3VjJjWXVxb1A3Y1dkWFQ3cDRjTnZpWVFCbFVya3VxeERjTVhYU0ZiN1RjamxpaGVlZXk2UDBMel9sN0dHMmM?oc=5"
-    },
-    {
-     "outlet": "ET TravelWorld",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOandxRVN3U2p0NTlFRng0MUd5Um9PYVdxMG9Ybmk5R01mV183aUJzdmhLbnRwX2k1YjhId1FtbFRxbHhpdW5MLU1lZ21nUk9Vc3JWd2JmRTgycEFUVG9FdHpUUHhrSWhJbEJkZGpUR3cyQXFqQm9KcTNZSE9McE15bkJDeEV1ektkbWw1YnYyVGxmWXdEclh3bnQyOGEtX2xGcWMwSEZORW9IN0d4NzJXLU5Tc0ZiRm5PRmxRMlVNLTlTN2EyWUJYTnViUS1MODlUTjIzTDlOZ0tMcE9VcVdRd2xKUWZSMnEyMWdmeTJR0gHuAUFVX3lxTE5qd3FFU3dTanQ1OUVGeDQxR3lSb09hV3Ewb1huaTlHTWZXXzdpQnN2aEtudHBfaTViOEh3UW1sVHFseGl1bkwtTWVnbWdST1VzclZ3YmZFODJwQVRUb0V0elRQeGtJaElsQmRkalRHdzJBcWpCb0pxM1lIT0xwTXluQkN4RXV6S2RtbDVidjJUbGZZd0RyWHdudDI4YS1fbEZxYzBIRk5Fb0g3R3g3MlctTlNzRmJGbk9GbFEyVU0tOVM3YTJZQlhOdWJRLUw4OVROMjNMOU5nS0xwT1VxV1F3bEpRZlIycTIxZ2Z5MlE?oc=5"
-    }
-   ],
-   "published": "2026-12-02T06:55:22+00:00",
-   "sensitive": false,
-   "score": 6.41
-  },
-  {
-   "id": "53e308066d",
-   "topic": "travel",
-   "kicker": "Travel",
-   "headline": "Emirates Opens New Travel Store in Amman, Jordan",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "https://safariindia.com/ (2 Dec, 4:29 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "https://safariindia.com/",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iemhJaEZEVUU3MUJvdDd6aU1iUUhMREh4ZThWVTRIVlE1LUN3M3Yzc18zbHV0c3BOQ2t1ZjFyZThpOTViTzVWQlMteVY2R3pUSEEtTzVpazdLdm1ibHBLckVvcTJkWjhNTGJsMTdpNG5pT0U?oc=5"
-    }
-   ],
-   "published": "2026-12-02T10:59:15+00:00",
-   "sensitive": false,
-   "score": 4.75
-  },
-  {
-   "id": "4eec97ac9c",
-   "topic": "travel",
-   "kicker": "Travel",
-   "headline": "Cricketer Ajinkya Rahane goes ‘Off-Duty in New Zealand’ in Tourism New Zealand’s new campaign",
-   "sub": "",
-   "card": "Read the full report at the source.",
-   "full": [],
-   "why": "",
-   "deck": "",
-   "type": "",
-   "details": {},
-   "source": "Passionate In Marketing (2 Dec, 4:18 PM IST)",
-   "label": "single",
-   "sources": [
-    {
-     "outlet": "Passionate In Marketing",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXk2MUloT2ZYVWtyOVZuQVVydGNFdkhlRzR2NkdBdXdNS1pma1Y4T0NnNjJsckwxWEVoNmhuck1XUEVRdGhOU3RsQzl5SGg5S3AxdDFKYzMwOUJuU29DN0lQTm0zT2ZJVGNUdUNvT05JbUlOUFJWUlR2LWtOdVNQTVdWX2ZTdnF5RUNLWmFXVVh5RXNGSVp2SHFvektzdWIxYjF3YUp0V3ZaaGdLZ29aSFFWRk9RZEZLU3lBMWpYRWZHVmdiS0g1dw?oc=5"
-    }
-   ],
-   "published": "2026-12-02T10:48:37+00:00",
-   "sensitive": false,
-   "score": 4.74
+   "score": 2.95
   },
   {
    "id": "207dc02640",
@@ -4370,23 +4266,131 @@
    "kicker": "Travel",
    "headline": "India reclaims top spot in Nepal tourism arrivals",
    "sub": "",
+   "card": "India regained its position as Nepal’s largest source market for foreign tourists in November, a month after the United States overtook it for the",
+   "full": [],
+   "why": "",
+   "deck": "India regained its position as Nepal’s largest source market for foreign tourists in November, a month after the United States overtook it for the",
+   "type": "",
+   "details": {},
+   "source": "TravelBiz Monitor, ET TravelWorld (2 Dec, 3:45 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "TravelBiz Monitor",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmdNekxLczNuZHZKYnRfYlhacG1yMW92NVZKRFEtTElHaDVyZ0lBY2tQVmNOYWsyLUhNWXFWQmh4aWNmSnhLX2NOTTVxa0k3azByZlEwTHV1SGZMTDhQRHkzRVhHdjh3WUlYX0t6azVBVzFLQVpENmVHeFVQOUtneHZobUJvaHZGUUtPV3ZmTWZaZ2VpVmc?oc=5"
+    },
+    {
+     "outlet": "ET TravelWorld",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaHRyM1drSWRvejd6V0NzRlI2UkFBU203MFpLR2RoME9hWjZISjYzTFZTWU9EMC1yTHMyRnZkRXpHN2xiY1hfTjNJdnBZWFlwNTdJSmowbk9vSTlsUUwzT3NYX1QwejAyVnNRM1lnYkEtX0pNaXBiMTI0bkxoNEs2ZUlOeDY3Sk1kdjJIdEIxMnJoeDV1dDZvZWd4cVVYXzBSdHlHMWJEUURGck52YmhReHFEcWVDblJubGlJMUptX2VTMkdZTUhwYVVFRDRvLXdqeXlBODZqTUPSAd4BQVVfeXFMTUN3ZEszN0I3dHA3TEVRWG1RcnlubmVSZEFqTGMtalBNU0pFYThYSktnb3VYbGFQbmRvLTNhT2t5QzFNZldZQUJyQzRXS1EzWFpRZXRTeFhfYzN6ckFzNVlkZDBiQ3c5TmFXM0YzZ0s2WjE1SEdYZFFmRzZfazVmSTlEQ241Y1pLLXdBZDNCcmxOQkZvUTZwSFJFY1F6ZE5qVEVRUUdmVkppLXRNTExIaGtnejFsTTN1bGZRY0VsYWlVRmpWSXY0X3NfdWxLd0RRY09yajluVU1RbWl6Q25B?oc=5"
+    }
+   ],
+   "published": "2026-12-02T10:15:23+00:00",
+   "sensitive": false,
+   "score": 6.62
+  },
+  {
+   "id": "b2c691ecca",
+   "topic": "travel",
+   "kicker": "Travel",
+   "headline": "Conrad Maldives Rangali Island wins four honours at World Travel Awards 2026",
+   "sub": "",
+   "card": "Mizoram Travel Fest 2026 opened in Aizawl on Tuesday, bringing together tourism stakeholders to discuss the state’s plans for culture, adventure and",
+   "full": [],
+   "why": "",
+   "deck": "Mizoram Travel Fest 2026 opened in Aizawl on Tuesday, bringing together tourism stakeholders to discuss the state’s plans for culture, adventure and",
+   "type": "",
+   "details": {},
+   "source": "Hotelier India, https://safariindia.com/ (2 Dec, 12:45 PM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "Hotelier India",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjJiQUVna2dGcElwUFZWa2tlZWZZZXRDZW9Ob0d4OUlEd204MHJ4TVg2S1pEOXp1eXhRV3Y0cWdPcFhtSlBsb1lJUnNCc1JiTkRYTFNZNE1wdEVpVUN4elFadnVIOG1yNjBYTTk2LVBDUnVCSnFGVUdCVkV4Q2J2N0RfdDdtc1ZMQjR1RU02cmVlVlRpRGY3NnRMa1k5MWYtdnZ5RmQ0WjM0Rm5LV201UjY0NExKbnFw?oc=5"
+    },
+    {
+     "outlet": "https://safariindia.com/",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CV0tDQUxjd2VjYUhRaDZycFJKSGE4VXhpbl8xRFZnMk5WdVNTNlJ1YS14bi1kSVJIVFZTNGpYdGRFQmJRcDBCMEh1LVNiSUlyWmxEaGRtVlczVnlTZDRlaERzekR4TFNFTVFyT2JHbGdTTk0?oc=5"
+    }
+   ],
+   "published": "2026-12-02T07:15:14+00:00",
+   "sensitive": false,
+   "score": 6.37
+  },
+  {
+   "id": "5b36ff1c0b",
+   "topic": "travel",
+   "kicker": "Travel",
+   "headline": "Arunachal Pradesh opens Northeast India’s first astro-tourism observatory",
+   "sub": "",
+   "card": "This astro-tourism observatory aims to put Dibang Valley on India's tourism map while creating opportunities for local communities",
+   "full": [],
+   "why": "",
+   "deck": "This astro-tourism observatory aims to put Dibang Valley on India's tourism map while creating opportunities for local communities",
+   "type": "",
+   "details": {},
+   "source": "Time Out Worldwide, ET TravelWorld (2 Dec, 9:25 AM IST)",
+   "label": "multi",
+   "sources": [
+    {
+     "outlet": "Time Out Worldwide",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWUUzVFZhYTVmdHFKb014ZlZPSDZpQUtsYkd4bndhZW42MU5pQ0t4M2R2bkhfSmNVdkcyZW9aRG9sLThuU1FaTzkxZHRwaG45TlNzMGVqcEM4NHU3Mm5MTV8xX1p1N1VUeGNoNDdEZWxHMFg5aEZFUFdxSGl6dVk0S0t6bE5jcUN3Q2NLQkR1RjBLXzhfOHhYZ0d5VEp2ZXFtdllRYjFESjBOaktCbldVdy1TM08?oc=5"
+    },
+    {
+     "outlet": "ET TravelWorld",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdXhxalV3M2dDYm1Ybjc1MEVMMVo3M0RZVEluR3E4Uk10SUdTSmkxd0RiNVRhbFZiQ2pYak45WDBSNFp5LVlfNjNIMkpzeVROdEJBYnpiR3BjUWFUS2ZMbTVTTy1oS3VGR0pOeTMyRXI0Z2xWVnZBNlY0VkRaNWJ6ZUhhaklaWDNFejRCQnp3T0JSM1VYejhzVVpOd293bXlZN3pwSUU4VENFSi1Wa3l1bjF2WklKbjVvQWdZSGRIeV92YnNoeS1yN3A4MV95d0p2RnlvbjlFdW91SVdCeU9BQTJoNGpua3Ux0gHuAUFVX3lxTE5qd3FFU3dTanQ1OUVGeDQxR3lSb09hV3Ewb1huaTlHTWZXXzdpQnN2aEtudHBfaTViOEh3UW1sVHFseGl1bkwtTWVnbWdST1VzclZ3YmZFODJwQVRUb0V0elRQeGtJaElsQmRkalRHdzJBcWpCb0pxM1lIT0xwTXluQkN4RXV6S2RtbDVidjJUbGZZd0RyWHdudDI4YS1fbEZxYzBIRk5Fb0g3R3g3MlctTlNzRmJGbk9GbFEyVU0tOVM3YTJZQlhOdWJRLUw4OVROMjNMOU5nS0xwT1VxV1F3bEpRZlIycTIxZ2Z5MlE?oc=5"
+    }
+   ],
+   "published": "2026-12-02T03:55:03+00:00",
+   "sensitive": false,
+   "score": 6.09
+  },
+  {
+   "id": "ee9b1c8db8",
+   "topic": "travel",
+   "kicker": "Travel",
+   "headline": "Andaman Islands position tourism as cultural diplomacy",
+   "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
    "why": "",
    "deck": "",
    "type": "",
    "details": {},
-   "source": "TravelBiz Monitor (2 Dec, 3:45 PM IST)",
+   "source": "TravelBiz Monitor (2 Dec, 3:43 PM IST)",
    "label": "single",
    "sources": [
     {
      "outlet": "TravelBiz Monitor",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmdNekxLczNuZHZKYnRfYlhacG1yMW92NVZKRFEtTElHaDVyZ0lBY2tQVmNOYWsyLUhNWXFWQmh4aWNmSnhLX2NOTTVxa0k3azByZlEwTHV1SGZMTDhQRHkzRVhHdjh3WUlYX0t6azVBVzFLQVpENmVHeFVQOUtneHZobUJvaHZGUUtPV3ZmTWZaZ2VpVmc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEx2SXRDQjZVOUV1ZTVza1VGQzVzQUtVbmhnd3lkMnpTSmdGZFdvQllhemNaMlF5TndVZTJBZXM0YXVuWjM5LV9LQVdxcGloci1BbzQzRzFrZ0lPX3VLVTJ4bzJXUFY3ZXJUNEEycWxPVjJFMkhtV0xyT1N4cm9GcktxbU9wWFh2MnZyMmxvS3o3UGRwQTFzX0ZOX3E?oc=5"
     }
    ],
-   "published": "2026-12-02T10:15:23+00:00",
+   "published": "2026-12-02T10:13:24+00:00",
    "sensitive": false,
-   "score": 4.69
+   "score": 4.62
+  },
+  {
+   "id": "aa74625e4b",
+   "topic": "travel",
+   "kicker": "Travel",
+   "headline": "Global Tourism Brands Need Patience & A Long-term Strategy In India",
+   "sub": "",
+   "card": "Read the full report at the source.",
+   "full": [],
+   "why": "",
+   "deck": "",
+   "type": "",
+   "details": {},
+   "source": "Everything Experiential (2 Dec, 2:50 PM IST)",
+   "label": "single",
+   "sources": [
+    {
+     "outlet": "Everything Experiential",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGMxOThmQUt5dVF0Ti1ZQkY2MmNPZHFkQnVoR0doanRrVEwtTUFreVRvekVVekpHTlZHdHBZT2tBREVFcXJteVNNaTdDSGxQcHZMc0plVXN3Q3RMSFY0eWJkUXI0YUhYeDZJMDNmTDJWLVZYcnEzcFFZTUtJVG94ZkNnNW1FYTZybGVPb3hwWURVZm00eHhwU1V6WUJoakhPdmpObXotZ0V3dmRqenlacnNuR3E3QQ?oc=5"
+    }
+   ],
+   "published": "2026-12-02T09:20:28+00:00",
+   "sensitive": false,
+   "score": 4.54
   },
   {
    "id": "67c8f388d4",
@@ -4418,7 +4422,7 @@
    ],
    "published": "2026-12-02T07:00:39+00:00",
    "sensitive": false,
-   "score": 8.42
+   "score": 8.35
   },
   {
    "id": "0154bafdd5",
@@ -4442,7 +4446,7 @@
    ],
    "published": "2026-12-02T11:32:47+00:00",
    "sensitive": false,
-   "score": 4.8
+   "score": 4.73
   },
   {
    "id": "ee80a3e2a5",
@@ -4466,7 +4470,7 @@
    ],
    "published": "2026-12-02T10:33:34+00:00",
    "sensitive": false,
-   "score": 4.72
+   "score": 4.64
   },
   {
    "id": "4d9fcc1a47",
@@ -4490,7 +4494,7 @@
    ],
    "published": "2026-12-02T10:31:27+00:00",
    "sensitive": false,
-   "score": 4.71
+   "score": 4.64
   },
   {
    "id": "9a173e9b19",
@@ -4514,7 +4518,7 @@
    ],
    "published": "2026-12-02T09:40:01+00:00",
    "sensitive": false,
-   "score": 4.64
+   "score": 4.57
   },
   {
    "id": "f26d3e5539",
@@ -4522,13 +4526,13 @@
    "kicker": "World Affairs",
    "headline": "At least 125,000 files stolen from Global Affairs Canada",
    "sub": "",
-   "card": "Officials have blamed ‘malicious actors’ using AI-enabled tools, but further details have yet to be released.",
+   "card": "A cyberattack targeting Canada's federal government digital systems has compromised at least 125,000 records, affecting around 4,600 individuals and o",
    "full": [],
    "why": "",
-   "deck": "Officials have blamed ‘malicious actors’ using AI-enabled tools, but further details have yet to be released.",
+   "deck": "A cyberattack targeting Canada's federal government digital systems has compromised at least 125,000 records, affecting around 4,600 individuals and o",
    "type": "",
    "details": {},
-   "source": "CBC, Al Jazeera, CTV News, Radio-Canada (2 Dec, 1:48 PM IST)",
+   "source": "CBC, Views Bangladesh, Nacionale, Al Jazeera (2 Dec, 1:48 PM IST)",
    "label": "multi",
    "sources": [
     {
@@ -4536,55 +4540,59 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iN29LSTNHcHNVZThMQlNXaGdQODBNMWZrYnFrQWxDVUJmX053UHVsdjhDN3M0YnoyR0xUSHRpLXVRQU55cHc2UjZfcHBpZHdBVmV6MXhza2NMZw?oc=5"
     },
     {
+     "outlet": "Views Bangladesh",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWktkZDgwWFhyMlpyQ3o1eHdFb1dxS1JnV0d6Z2cwaWhMS1k5dUV1NlBUNmFJY19qV1Q0SDVNWW04UTBRSkpaZGtmN2ZHc1BDWVFXRzByV3JqZllMdHFyZDQ4UlJJdUY3UWpUaldRb0stUDJiMXRTYXhJV1Ayc3lVLXFhNzBFYkRjcE1IZDJaMXBsQlVyNHlENE9HZUsxWjVtR0ZESGRjX3lUZw?oc=5"
+    },
+    {
+     "outlet": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdlFUOHVHRlRPOEVzaVBRMU5ZUFo5RjVVVDdiOFZ0MjJlZW0ydHN2X201dWVNUXF2NGtXRlJ2WUU2OW5UZ09BVnFONmQwckhhUDdVd0VUYTVVQWV3dmw0VUR4ckdQMUR4U081ZkpxRk42OTJ2UlBaNU9XYjU0T3k5X3FNeWNhY3Q5QmlYVmhYbUtLeF92eGwtdUFPeG9tNlRhY0VaSW5XU1JHanBMVkh4ZjM4UkxZdw?oc=5"
+    },
+    {
      "outlet": "Al Jazeera",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW5scG9uWjBFZFIwWmRfS0dTX2lxbzRFRFFRcFRMLTQ4cEp4SmU5RFhHVU9FX1NmU1IwZVlwRUNLT003d29UMjRUZUhkaTFVQmdXMkdkSl9EM1BqVEVBR0p0TTZrY1p5cWlqQWc5RV9XUWVkLVYxM0N3WmNTM0RpUkFheXM5ZUtTTmpCYnp6d1hBM1BYeF8zMVU1eUxZdUE5dnNrTS1BbEJfbGc0aGwzOThrSdIBuAFBVV95cUxOMVRFbzF5czhjdllEQ1FObXl0VmViLTZHYW1YbEJtXzdWM2lhVXUtUWJTT0s0d2FzLTlVM3c1d1c2ZjA2NUhQNUdjcTBlSjkzLXpsdnAxRy01Y0RsTHNqZjdtalpnb1dkbmliUFFKRno1SFJCNzdEQVVjSFNRTmFkS0tzNWVmaFRoY0lOWU9BUWlpMzdIN0dta2hVcTdENEttYW9JLUI4Yjl5cFRaNkVOWjdSNkctRjBF?oc=5"
-    },
-    {
-     "outlet": "CTV News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakVHTWxxVDJpMVVqQWZKTFgxaVFDdHAwbk1VeHpCQ0ROZEowWHlEbGtDWENDUV9aczczUXJ6ck5ESks5WWtnMWlYWFowMG5YdWd4OTBVNGd6VHZwcHlVWUVsU0xBWUQ0Z21SdVJEOTA5WnpuX3ZaOFVGenFQc0hxbGpuak80OTdmckNBX19NY3BNYXVwRWI0MjJ4SnZjUElWRlVLT05GbkFHTmRP?oc=5"
-    },
-    {
-     "outlet": "Radio-Canada",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdWR4MXlyUGVQNnNWb0xOTG1qQVpmbUJjcVJndDVDRWtLZXNnYUJwSHhYV0JnS3h4Y0NhcmgwakpncVAyaXBfQk5KbkRJUUpGRVdXR0JXZ0plSnZGYm45WFFzUkFLYTN0VWdJWTcwR2hNdURvXy16SDF5MTdPb0NmR3MxdzAwbWVNQk80RXVjRVJ4UHhNZGFQM0llQTRoSE56dmxWUk5kbjZRVDdqM3BvQ1d5enV2elFSeWd2am5XSXYwdlItY1B6TlAwa250THNvZmpZZQ?oc=5"
     }
    ],
    "published": "2026-12-02T08:18:40+00:00",
    "sensitive": false,
-   "score": 10.53
+   "score": 14.46
   },
   {
-   "id": "740d98c474",
+   "id": "9a23cfe590",
    "topic": "world",
    "kicker": "World Affairs",
-   "headline": "AIIA Welcomes Six Fellows for 2026 - Australian Institute of International Affairs",
+   "headline": "Canada Reports Breach of 125000 Global Affairs Files",
    "sub": "",
-   "card": "The Australian Institute of International Affairs (AIIA) is pleased to announce the appointment of six Fellows for 2026. This year’s Fellows have strengthened Australia’s engagement with the world…",
+   "card": "Canada says cyberattacks compromised up to 125000 Global Affairs documents, affecting approximately 4600 individuals and organizations.",
    "full": [],
    "why": "",
-   "deck": "The Australian Institute of International Affairs (AIIA) is pleased to announce the appointment of six Fellows for 2026. This year’s Fellows have strengthened Australia’s engagement with the world through diplomacy [...]",
+   "deck": "Canada says cyberattacks compromised up to 125000 Global Affairs documents, affecting approximately 4600 individuals and organizations.",
    "type": "",
    "details": {},
-   "source": "Australian Institute of International Affairs, Ipsos (2 Dec, 12:30 PM IST)",
+   "source": "Demokratis.co.id, Peradaban.id, Limapagi (2 Dec, 12:48 PM IST)",
    "label": "multi",
    "sources": [
     {
-     "outlet": "Australian Institute of International Affairs",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWlpdS1FSEpLRFpHeXRpUDVzMU14cl9FSWFwMVQxWTBOOC1vdXAzSm5kRGFRc1A4RUd1dWd0TmlLWm5ObllMTEktWkVYeV80WUQ4SmNZcWJ1TWxrcHBEbnMtYllzS3ZMMktmaTFpYm90MUl1bWR4WjlWc0FxdXNMSkpROHo4QTNaQWs1ZlhzRjhYZjA?oc=5"
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XczMzNHlqNHN1UnVhOEN2TVM0cUYzOWVFSHJfUG1OTThUT2E1UXkwX1ZUenhic1pPcW1rWHBlQUlDcjlsSlE1VDZqVHN5ZUNadXhpcXY0dGcwNUtsRi16ZWprSElQeV9HS3lKS09n?oc=5"
     },
     {
-     "outlet": "Ipsos",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yZ1prV0JNLTN6Z3ZtdTJwdjl6OG9EUGhTb0ZQWTczNmpmQzdaR25YMlBQRThzWDYyLUlITjlLMHI2NjEtRGRCWVZjU19Fbm5lVVFtNkpUaVFpTi1OcmZieFNNWWQtT3VNR3IzdjFoQWNQeHhYSEJv?oc=5"
+     "outlet": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeXFrSXViaDJkaGppVE9SZGplMFZ2OUZnbWlsbGlSUEdId3pRT3paWERwUE9OalN2SzE2aS0zcGdaUFc5enRBR1FWS2dXemxyOFBxMUJ1aVg4ZUYyVENITW5TMktvYnhsbUE?oc=5"
+    },
+    {
+     "outlet": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPQmRucFlUNjZ0MU5ET3BqWVdqblRBdWg3V2lpMm41MV81R3BCcU1WVjhGYkk2Y1hvQ0hBYzl0VHpyT3JHYXlxTV8wT3ZNVURyNHlUUWtBU0ExMmRVM09VLVNldWJyc3I3SUhUX2ZwMnFCUUdWSHc?oc=5"
     }
    ],
-   "published": "2026-12-02T07:00:53+00:00",
+   "published": "2026-12-02T07:18:25+00:00",
    "sensitive": false,
-   "score": 6.42
+   "score": 8.37
   },
   {
-   "id": "0ef272fe9d",
+   "id": "a3aeabe12b",
    "topic": "world",
    "kicker": "World Affairs",
-   "headline": "Japan's Article 9: Why Japan's Constitution Renounces War",
+   "headline": "Newsmax Expands in Argentina, Israel as Global Distribution Grows",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -4592,17 +4600,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "Diplomacy and Law (2 Dec, 5:29 PM IST)",
+   "source": "Akron Beacon Journal (2 Dec, 7:00 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "Diplomacy and Law",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tbWExbzlJRlZhRkRYb1BLeGx1cTBJUW9OMkd0cS1TOUx3WWYxcS0zOUQxNHZGUUlLeE9nMjFEdldNcC1sMGJlY0cybDZWZGp3WWdzQ3dMVnp3M3VidGo0b3h3?oc=5"
+     "outlet": "Akron Beacon Journal",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEF0UWIyZ184OHJJZFhDUkRxcGZMVzJCWnozOFNNQjBneTIxY2NvdVdZcldZMG5TOU5EWDFiSWJVbVE2NDZtZUlhWGg2TFRiam1YMFJIQnVMeWJaaXBWWnVKakNCYmk2ekxrWHZsUFNDNjlXVkt4X0p5OWJzWUtMU2NYeVJzVHBUMzhjVnBUYnZKY0NodGJGemU4d3N5a3AwTUV1VTRTZ01aeGRQYnExX2UzV1NaclQtekVjNDNlQQ?oc=5"
     }
    ],
-   "published": "2026-12-02T11:59:54+00:00",
+   "published": "2026-12-02T13:30:15+00:00",
    "sensitive": false,
-   "score": 4.84
+   "score": 4.89
   },
   {
    "id": "8e00195500",
@@ -4626,13 +4634,13 @@
    ],
    "published": "2026-12-02T17:01:41+05:30",
    "sensitive": false,
-   "score": 4.8
+   "score": 4.73
   },
   {
-   "id": "9993f1e99f",
+   "id": "31bde35386",
    "topic": "world",
    "kicker": "World Affairs",
-   "headline": "10th Global Technology Summit 2026 Begins in New Delhi",
+   "headline": "A world free of nuclear weapons: Kazakhstan outlines its priorities at the UN",
    "sub": "",
    "card": "Read the full report at the source.",
    "full": [],
@@ -4640,17 +4648,17 @@
    "deck": "",
    "type": "",
    "details": {},
-   "source": "Utkarsh Classes (2 Dec, 4:33 PM IST)",
+   "source": "DKNews.kz (2 Dec, 4:44 PM IST)",
    "label": "single",
    "sources": [
     {
-     "outlet": "Utkarsh Classes",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObEdUYlBRLUt3VmdMeEg3ODJENDJWVXptWmhBb0RHN1BLRlg2dDExa2FLYTJ5azc4VGZxV0VlUDNmRnUxb3NlVkhScGx1YWpqMGw2ZU9DQXZDaGRpcjVFWjZEd3hyREZlU0l0ODhFSVFQdXlBZUhxUWRFOVFxYkdlRkIwS1k2LUxxb0dFMkdWTzV3NXNuNmRZNFRKMTB4ZmZEOS1tMnJ1VkNGUVExNkkyT1habkFBU2xsYUE4dEhNWQ?oc=5"
+     "outlet": "DKNews.kz",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmpZZXdUbnNVLXNJU09oREZ0Tk9jTHQtbEJIWWowa1VZOVJ4VWNPWmp2RUpSdjYtME9LMzVYY21uT1d2LTNjcVlKRXFrOWhtWjhQZnFWWnBnemxJOFVyTjFsYS00NHRzR2MwY1JSS3liWXhwX2UyNHdkR2lBc0o5SW5taUhKblRQc3N6eEhSYUFCX21hTUhJZWhzUVZsaUNZ?oc=5"
     }
    ],
-   "published": "2026-12-02T11:03:05+00:00",
+   "published": "2026-12-02T11:14:00+00:00",
    "sensitive": false,
-   "score": 4.76
+   "score": 4.7
   }
  ]
 }
