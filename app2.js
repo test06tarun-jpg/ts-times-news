@@ -1,4 +1,5 @@
 let EDITION={date:'Wednesday, 11 November 2026',stamp:'Updated 5:45 pm IST',sample:true};
+let MARKETS=[],PENDING=null;
 /* Main heads, each with narrow sub-interests. Readers can ask for more under "Anything else". */
 const HEADS=[
  {id:'biz',name:'Business & Markets',c:'var(--biz)',subs:[

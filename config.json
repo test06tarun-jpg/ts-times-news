@@ -3,5 +3,21 @@
   "max_per_topic": 5,
   "snippet_chars": 160,
   "similarity": 0.5,
-  "timezone_offset_minutes": 330
+  "timezone_offset_minutes": 330,
+  "deck_chars": 420,
+  "enrich_limit": 90,
+  "enrich_budget_seconds": 150,
+  "resolve_google_links": true,
+  "ai_max_per_run": 40,
+  "ai_monthly_max_calls": 3000,
+  "markets": [
+    {
+      "name": "SENSEX",
+      "symbol": "^BSESN"
+    },
+    {
+      "name": "NIFTY 50",
+      "symbol": "^NSEI"
+    }
+  ]
 }
